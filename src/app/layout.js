@@ -1,6 +1,10 @@
+"use client"
 import "../app/assets/css/tailwind.css"
 import '../app/assets/css/materialdesignicons.min.css';
 import { Poppins } from 'next/font/google'
+import { I18nextProvider } from "react-i18next";
+import i18n from "./translate/i18n";
+import { useEffect } from "react";
 
 const poppins = Poppins({ 
   subsets: ['latin'],
@@ -9,14 +13,24 @@ const poppins = Poppins({
  })
 
 export const metadata = {
-  title: 'Dennis - Next Js Personal Portfolio Template',
-  description: 'Dennis - Next Js Personal Portfolio Template',
+  title: 'sergiodm - Next Js Personal Portfolio Template',
+  description: 'sergiodm - Next Js Personal Portfolio Template',
 }
 
 export default function RootLayout({ children }) {
+
+  useEffect(() => {
+    const userLanguage = navigator.language;
+    i18n.changeLanguage(userLanguage);
+  }, []);
+
   return (
     <html lang="en">
-      <body className={`${poppins.variable} font-poppins text-base text-black dark:text-white dark:bg-slate-900 `}>{children}</body>
+      <body className={`${poppins.variable} font-poppins text-base text-black dark:text-white dark:bg-slate-900 `}>
+      <I18nextProvider i18n={i18n}>
+        {children}
+      </I18nextProvider>
+      </body>
     </html>
   )
 }
