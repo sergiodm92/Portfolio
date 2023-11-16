@@ -1,6 +1,8 @@
 'use client'
 import React,{useEffect} from "react";
 import dynamic from 'next/dynamic'
+import HeroTwo from "./components/HeroTwo";
+import HeroThree from "./components/HeroThree";
 
 const Navbar = dynamic(() => import('./components/Navbar'));
 const HeroOne = dynamic(() => import('./components/HeroOne'));

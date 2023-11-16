@@ -1,52 +1,80 @@
+import { SiExpress } from "react-icons/si"; 
+import { SiFastapi } from "react-icons/si"; 
+import { SiFirebase } from "react-icons/si"; 
+import { GrReactjs } from "react-icons/gr"; 
+import { FaPython } from "react-icons/fa"; 
+import { SiJavascript } from "react-icons/si"; 
+import { SiTypescript } from "react-icons/si"; 
+import { FaNode } from "react-icons/fa"; 
+import { IoLogoJavascript } from "react-icons/io"; 
 import * as Icon from 'react-feather';
+
+
+
 export const expertiseData = [
     {
-        title:'Developing',
-        Icon: Icon.Monitor
+        title:'Front End',
+        Icon: <IoLogoJavascript/>
     },
     {
-        title:'Mac OS',
-        Icon: Icon.StopCircle
+        title:'Back End',
+        Icon: <IoLogoJavascript/>
     },
     {
-        title:'Cinema',
-        Icon: Icon.Video
+        title:'Javascript',
+        Icon: <SiJavascript style={{scale:1.6}} />
     },
     {
-        title:'Coffee',
-        Icon: Icon.Coffee
+        title:'Typescript',
+        Icon: <SiTypescript style={{scale:1.6}} />
     },
     {
-        title:'Music',
-        Icon: Icon.Music
+        title:'Node.js',
+        Icon: <FaNode  style={{scale:2}}/>
     },
     {
-        title:'Games',
-        Icon: Icon.Watch
+        title:'Express',
+        Icon: <SiExpress style={{scale:2}}/>
     },
     {
-        title:'Designing',
-        Icon: Icon.Box
+        title:'Python',
+        Icon: <FaPython style={{scale:2}}/>
     },
     {
-        title:'Sports',
-        Icon: Icon.Target
+        title:'FastAPI',
+        Icon: <SiFastapi style={{scale:2}}/>
     },
     {
-        title:'Painting',
-        Icon: Icon.PenTool
+        title:'FastAPI',
+        Icon: <SiFastapi style={{scale:2}}/>
     },
     {
-        title:'Reading',
-        Icon: Icon.Book
+        title:'FastAPI',
+        Icon: <SiFastapi style={{scale:2}}/>
     },
     {
-        title:'Android',
-        Icon: Icon.Smartphone
+        title:'FastAPI',
+        Icon: <SiFastapi style={{scale:2}}/>
     },
     {
-        title:'Other Activity',
-        Icon: Icon.Activity
+        title:'React',
+        Icon: <GrReactjs style={{scale:2}} />
+    },
+    {
+        title:'Next.js',
+        Icon: <IoLogoJavascript/>
+    },
+    {
+        title:'MongoDB',
+        Icon: <IoLogoJavascript/>
+    },
+    {
+        title:'Firebase',
+        Icon: <SiFirebase style={{scale:2}}/>
+    },
+    {
+        title:'SQL',
+        Icon: <IoLogoJavascript/>
     },
 ]
 export const servicesData = [

@@ -11,7 +11,7 @@ export default function Footer(){
                 <div className="grid lg:grid-cols-12 md:grid-cols-3 grid-cols-1 items-center">
                     <div className="lg:col-span-3 md:text-start text-center">
                         <Link href="#" className="text-[22px] focus:outline-none">
-                            <Image src="/images/logo-light.png" width={96} height={20} className="mx-auto md:me-auto md:ms-0" alt=""/>
+                            <span>sergio_dm_code</span>
                         </Link>
                     </div>
 

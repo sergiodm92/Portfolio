@@ -4,6 +4,8 @@ import Link from "next/link";
 import Image from "next/image";
 import {expertiseData} from "../Data/data"
 import CountUp from 'react-countup';
+import { IoLogoJavascript } from "react-icons/io"; 
+
 
 export default function AboutUs(){
     
@@ -45,7 +47,7 @@ export default function AboutUs(){
 
             <div className="container md:mt-24 mt-16">
                 <div className="grid grid-cols-1 pb-8 text-center">
-                    <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">Hobbies & Expertise</h3>
+                    <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">Technologies & Skills</h3>
 
                     <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
                 </div>
@@ -57,7 +59,9 @@ export default function AboutUs(){
                             <div className="flex group shadow shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900" key={index}>
                             <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
                                 <div className="rotate-45">
-                                   <Icon className="h-5 w-5"/>
+                                   {/* <IoLogoJavascript></IoLogoJavascript>
+                                    */}
+                                    {item.Icon}
                                 </div>
                             </div>
                             <div className="flex-1">
