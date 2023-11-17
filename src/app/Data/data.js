@@ -153,19 +153,22 @@ export const project = [
 ]
 export const blogData = [
     {
-        image:"/images/blog/01_giglink.jpg",
-        title:'Giglink: Tailwind CSS NFT Marketplace Template',
-        desc:'The phrasal sequence of the is now so that many campaign and benefit'
+        image:"/images/pages/bsp.png",
+        title:'Bussiness Shop',
+        desc:'The phrasal sequence of the is now so that many campaign and benefit',
+        link: "https://www.businessshop.ai/"
     },
     {
-        image:"/images/blog/01_techwind.jpg",
-        title:'Techwind: Tailwind CSS Multipurpose Template',
-        desc:'The phrasal sequence of the is now so that many campaign and benefit'
+        image:"/images/pages/monbasa.png",
+        title:'Monbasa',
+        desc:'The phrasal sequence of the is now so that many campaign and benefit',
+        link: "https://www.monbasacantera.com/"
     },
     {
-        image:"/images/blog/01_upwind.jpg",
-        title:'Upwind: Tailwind CSS Landing Page Template',
-        desc:'The phrasal sequence of the is now so that many campaign and benefit'
+        image:"/images/pages/blackfrida.png",
+        title:'Black Frida',
+        desc:'The phrasal sequence of the is now so that many campaign and benefit',
+        link: "https://www.blackfrida.com.mx"
     },
 ]
 export const review = [

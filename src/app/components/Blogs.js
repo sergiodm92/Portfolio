@@ -10,7 +10,7 @@ export default function Blogs(){
         <section className="relative md:py-24 py-16" id="blog">
         <div className="container">
             <div className="grid grid-cols-1 pb-8 text-center">
-                <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">Blogs or News</h3>
+                <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">Public Websites</h3>
 
                 <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
             </div>
@@ -22,7 +22,7 @@ export default function Blogs(){
                         <Image src={item.image} alt="" height={0} width={0} sizes="100vw" style={{height:"auto", width:"100%"}}/>
                                                      
                         <div className="content p-6">
-                            <Link href="" className="text-[17px] hover:text-amber-500 dark:text-white dark:hover:text-amber-500 transition duration-500 ease-in-out font-medium h5">{item.title}</Link>
+                            <Link href={item.link} className="text-[17px] hover:text-amber-500 dark:text-white dark:hover:text-amber-500 transition duration-500 ease-in-out font-medium h5">{item.title}</Link>
                             <p className="text-slate-400 mt-3 text-[15px]">{item.desc}</p>
                             
                             <div className="mt-5">

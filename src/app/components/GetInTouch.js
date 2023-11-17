@@ -1,10 +1,14 @@
 'use client'
-import React from "react";
+import React, { use } from "react";
 import Link from "next/link";
 import * as Unicons from '@iconscout/react-unicons'
+import { useEffect } from "react";
+
+
 
 
 export default function GetInTouch(){
+ 
     return(
         <section className="relative md:py-24 py-16 bg-gray-50 dark:bg-slate-800" id="contact">
         <div className="container">
