@@ -1,60 +1,46 @@
-import { SiExpress } from "react-icons/si"; 
-import { SiFastapi } from "react-icons/si"; 
-import { SiFirebase } from "react-icons/si"; 
-import { GrReactjs } from "react-icons/gr"; 
-import { FaPython } from "react-icons/fa"; 
-import { SiJavascript } from "react-icons/si"; 
-import { SiTypescript } from "react-icons/si"; 
-import { FaNode } from "react-icons/fa"; 
-import { IoLogoJavascript } from "react-icons/io"; 
+import * as IconSi from 'react-icons/si';
 import * as Icon from 'react-feather';
+import { DiPostgresql } from "react-icons/di"; 
+import { DiMongodb } from "react-icons/di"; 
+import { BsDisplay } from "react-icons/bs"; 
+import { TbBrandNextjs } from "react-icons/tb"; 
+import { BiServer } from "react-icons/bi"; 
+import { GrReactjs } from "react-icons/gr"; 
 
 
 
 export const expertiseData = [
     {
         title:'Front End',
-        Icon: <IoLogoJavascript/>
+        Icon: <BsDisplay style={{scale:1.6}}/>
     },
     {
         title:'Back End',
-        Icon: <IoLogoJavascript/>
+        Icon: <BiServer style={{scale:1.6}}/>
     },
     {
         title:'Javascript',
-        Icon: <SiJavascript style={{scale:1.6}} />
+        Icon: <IconSi.SiJavascript style={{scale:1.6}} />
     },
     {
         title:'Typescript',
-        Icon: <SiTypescript style={{scale:1.6}} />
+        Icon: <IconSi.SiTypescript style={{scale:1.6}} />
     },
     {
         title:'Node.js',
-        Icon: <FaNode  style={{scale:2}}/>
+        Icon: <IconSi.SiNodedotjs  style={{scale:2}}/>
     },
     {
         title:'Express',
-        Icon: <SiExpress style={{scale:2}}/>
+        Icon: <IconSi.SiExpress style={{scale:2}}/>
     },
     {
         title:'Python',
-        Icon: <FaPython style={{scale:2}}/>
+        Icon: <IconSi.SiPython style={{scale:2}}/>
     },
     {
         title:'FastAPI',
-        Icon: <SiFastapi style={{scale:2}}/>
-    },
-    {
-        title:'FastAPI',
-        Icon: <SiFastapi style={{scale:2}}/>
-    },
-    {
-        title:'FastAPI',
-        Icon: <SiFastapi style={{scale:2}}/>
-    },
-    {
-        title:'FastAPI',
-        Icon: <SiFastapi style={{scale:2}}/>
+        Icon: <IconSi.SiFastapi style={{scale:2}}/>
     },
     {
         title:'React',
@@ -62,51 +48,63 @@ export const expertiseData = [
     },
     {
         title:'Next.js',
-        Icon: <IoLogoJavascript/>
+        Icon: <TbBrandNextjs style={{scale:2}}/>
     },
     {
         title:'MongoDB',
-        Icon: <IoLogoJavascript/>
+        Icon: <DiMongodb style={{scale:2}}/>
     },
     {
         title:'Firebase',
-        Icon: <SiFirebase style={{scale:2}}/>
+        Icon: <IconSi.SiFirebase style={{scale:2}}/>
     },
     {
-        title:'SQL',
-        Icon: <IoLogoJavascript/>
+        title:'PostgreSQL',
+        Icon: <IconSi.SiPostgresql style={{scale:2}}/>
+    },
+    {
+        title:'GitHub',
+        Icon: <IconSi.SiGithub style={{scale:2}}/>
+    },
+    {
+        title:'HTML5',
+        Icon: <IconSi.SiHtml5 style={{scale:2}}/>
+    },
+    {
+        title:'CSS3',
+        Icon: <IconSi.SiCss3 style={{scale:1.8}}/>
     },
 ]
 export const servicesData = [
     {
-        title:'UX / UI Design',
+        title:'Web Apps Development',
         desc:'The phrasal sequence of the is now so that many campaign and benefit',
-        Icon: Icon.Airplay
+        Icon: Icon.Code
     },
     {
-        title:'Ios App Designer',
+        title:'Create responsive Apps',
         desc:'The phrasal sequence of the is now so that many campaign and benefit',
         Icon: Icon.Aperture
     },
     {
-        title:'Photography',
-        desc:'The phrasal sequence of the is now so that many campaign and benefit',
-        Icon: Icon.Camera
-    },
-    {
-        title:'Graphic Designer',
-        desc:'The phrasal sequence of the is now so that many campaign and benefit',
-        Icon: Icon.Compass
-    },
-    {
         title:'Web Security',
         desc:'The phrasal sequence of the is now so that many campaign and benefit',
-        Icon: Icon.Settings
+        Icon: Icon.Shield
     },
     {
-        title:'Web Security',
+        title:'E-Commerce Solutions',
         desc:'The phrasal sequence of the is now so that many campaign and benefit',
-        Icon: Icon.Watch
+        Icon: Icon.ShoppingCart
+    },
+    {
+        title:'Sistem Analyst',
+        desc:'The phrasal sequence of the is now so that many campaign and benefit',
+        Icon: Icon.Search
+    },
+    {
+        title:'Data Analitycs',
+        desc:'The phrasal sequence of the is now so that many campaign and benefit',
+        Icon: Icon.BarChart2
     },
 
 ]
