@@ -1,12 +1,10 @@
 import * as IconSi from 'react-icons/si';
 import * as Icon from 'react-feather';
-import { DiPostgresql } from "react-icons/di"; 
 import { DiMongodb } from "react-icons/di"; 
 import { BsDisplay } from "react-icons/bs"; 
 import { TbBrandNextjs } from "react-icons/tb"; 
 import { BiServer } from "react-icons/bi"; 
 import { GrReactjs } from "react-icons/gr"; 
-
 
 
 export const expertiseData = [
@@ -73,6 +71,22 @@ export const expertiseData = [
     {
         title:'CSS3',
         Icon: <IconSi.SiCss3 style={{scale:1.8}}/>
+    },
+    {
+        title:'Sequelize',
+        Icon: <IconSi.SiSequelize style={{scale:2}}/>
+    },
+    {
+        title:'Bootstrap',
+        Icon: <IconSi.SiBootstrap style={{scale:2}}/>
+    },
+    {
+        title:'Redux',
+        Icon: <IconSi.SiRedux style={{scale:2}}/>
+    },
+    {
+        title:'React-Query',
+        Icon: <IconSi.SiReactquery style={{scale:1.8}}/>
     },
 ]
 export const servicesData = [

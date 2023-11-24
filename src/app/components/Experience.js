@@ -32,7 +32,7 @@ export default function Experience(){
                         <div className="mt-12 ms-8 md:ms-0 relative after:content-[''] after:absolute after:top-[9px] after:rounded-full after:z-10 after:w-2.5 after:h-2.5 after:bg-amber-500 md:after:mx-auto ltr:md:after:right-0 ltr:md:after:left-0 ltr:after:-left-9 rtl:md:after:left-0 rtl:md:after:right-0 rtl:after:-right-9 before:content-[''] before:absolute md:before:mx-auto ltr:md:before:right-0 ltr:md:before:left-0 ltr:before:-left-11 rtl:md:before:left-0 rtl:md:before:right-0 rtl:before:-right-11 before:rounded-full before:z-10 before:border-2 before:border-dashed before:border-gray-200 dark:before:border-gray-700 before:top-0 before:w-7 before:h-7 before:bg-white dark:before:bg-slate-900">
                             <div className="grid md:grid-cols-2">
                                 <div className="text-start md:ms-8 relative md:order-2">
-                                    <Image src="/images/logos/google-logo.png" className="rounded-full h-9 w-9 md:me-auto" alt="" height={0} width={0} sizes="100vw" style={{with:"100%", height:"auto"}}/>
+                                    <Image src="/images/logos/logo-bsp.png"  alt="" height={120} width={120}  style={{with:"auto", height:"auto"}}/>
                                     <h5 className="my-2 font-semibold text-lg">Bussines Shop</h5>
                                     <h6 className="text-sm mb-0">2023-2023(6 months)</h6>
                                 </div>

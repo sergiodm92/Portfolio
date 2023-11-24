@@ -10,7 +10,7 @@ const CTABanner = dynamic(() => import('../components/CTABanner'));
 const Experience = dynamic(() => import('../components/Experience'));
 const Projects = dynamic(() => import('../components/Projects'));
 const Clients = dynamic(() => import('../components/Clients'));
-const Blogs = dynamic(() => import('../components/Blogs'));
+const Blogs = dynamic(() => import('../components/PublicWebs'));
 const GetInTouch = dynamic(() => import('../components/GetInTouch'));
 const Footer = dynamic(() => import('../components/Footer'));
 const Switcher = dynamic(() => import('../components/Switcher'));

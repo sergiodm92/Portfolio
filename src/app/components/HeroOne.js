@@ -19,7 +19,7 @@ export default function HeroOne(){
                                 // Same substring at the start will only be typed out once, initially
                                 'Sergio David',
                                 1000, // wait 1s before replacing "Mice" with "Hamsters"
-                                'Full Developer Web Stack',
+                                'Full Stack Web Developer',
                                 1000,
                                 'Back-End',
                                 1000,
@@ -36,7 +36,7 @@ export default function HeroOne(){
                     
                         <div className="mt-6">
                             <Link href="" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white rounded-md">Hire Me</Link>
-                            <Link href="" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1">Download CV</Link>
+                            <Link href="/pdfs/cv.pdf" download="SergioDavidCV.pdf" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"> Download CV</Link>
                         </div>
                     </div>
 
@@ -68,3 +68,17 @@ export default function HeroOne(){
         </>
     )
 } 
+
+
+
+
+{/* <div className={styleHome.divButton}>
+<a
+  href={cv}
+  download="Sergio David - Full Stack Web Developer - CV 2022.pdf"
+>
+  <div>
+    <Button title={"Descargar CV.pdf"} />
+  </div>
+</a>
+</div> */}

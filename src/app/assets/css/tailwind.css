@@ -1522,6 +1522,7 @@ p{
 .navbar .navigation .navbar-nav .nav-link{
   display: block;
   padding: 0.75rem;
+  cursor: pointer;
   font-size: 15px;
   font-weight: 500;
   --tw-text-opacity: 1;

@@ -1,5 +1,5 @@
 'use client'
-import React,{useEffect} from "react";
+import React,{useEffect, useState} from "react";
 import dynamic from 'next/dynamic'
 import HeroTwo from "./components/HeroTwo";
 import HeroThree from "./components/HeroThree";
@@ -12,18 +12,20 @@ const CTABanner = dynamic(() => import('./components/CTABanner'));
 const Experience = dynamic(() => import('./components/Experience'));
 const Projects = dynamic(() => import('./components/Projects'));
 const Clients = dynamic(() => import('./components/Clients'));
-const Blogs = dynamic(() => import('./components/Blogs'));
+const PublicWebs = dynamic(() => import('./components/PublicWebs'));
 const GetInTouch = dynamic(() => import('./components/GetInTouch'));
 const Footer = dynamic(() => import('./components/Footer'));
 const Switcher = dynamic(() => import('./components/Switcher'));
 
 export default function Index(){
+    document.documentElement.classList.add('dark');
+    const [loading,setLoading] = useState(true)
     useEffect(() => {
         if (typeof window !== "undefined"){
             document.documentElement.setAttribute("dir", "ltr");
-            document.documentElement.classList.add('light');
         }
       }, []);
+
     return(
         <>
             <Navbar/>
@@ -34,7 +36,7 @@ export default function Index(){
             <Experience/>
             <Projects/>
             <Clients/>
-            <Blogs/>
+            <PublicWebs/>
             <GetInTouch/>
             <Footer/>
             <Switcher/>
