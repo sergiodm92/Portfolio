@@ -60,6 +60,10 @@ export const expertiseData = [
     Icon: <IconSi.SiPostgresql style={{ scale: 2 }} />,
   },
   {
+    title: "AWS",
+    Icon: <IconSi.SiAmazonaws style={{ scale: 1.8 }} />,
+  },
+  {
     title: "GitHub",
     Icon: <IconSi.SiGithub style={{ scale: 2 }} />,
   },
@@ -86,6 +90,19 @@ export const expertiseData = [
   {
     title: "React-Query",
     Icon: <IconSi.SiReactquery style={{ scale: 1.8 }} />,
+  },
+  {
+    title: "I18Next",
+    Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
+  },
+  {
+    title: "Insomnia",
+    Icon: <IconSi.SiInsomnia style={{ scale: 1.8 }} />,
+  },
+  
+  {
+    title: "Figma",
+    Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
   },
 ];
 export const servicesData = [

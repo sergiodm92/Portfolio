@@ -27,114 +27,100 @@ export default function Projects() {
                 <div className="container">
                     <div className="grid grid-cols-1 pb-8 text-center">
                         <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">My Work & Projects</h3>
-
                         <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
                     </div>
-
-                    <div className="grid lg:grid-cols-4 md:grid-cols-3 grid-cols-1 mt-8 gap-[30px]">
+                    <div className="grid lg:grid-cols-4 md:grid-cols-4 grid-cols-1 mt-4 gap-[30px]">
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "auto" }} src="/images/works/gestioncarnes.png" alt="" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/gestioncarnes.png" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">React App</Link>
                                 <span className="block text-sm text-slate-400">Don Alberto Gestión</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                                 <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
                                 <Link href="https://www.youtube.com/watch?v=Xgg6sWChzWs" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><IconSi.SiYoutube width={16} /></Link>
                                 <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><HiInformationCircle width={30} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/2.jpg" alt="" />
+                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/2.jpg" alt="" /> */}
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Landrick Theme</Link>
-                                <span className="block text-sm text-slate-400">Technology</span>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Next.js App</Link>
+                                <span className="block text-sm text-slate-400">Instituto del Norte Gestión</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                                 <Link href="#" onClick={() => handleCLick(1)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/3.jpg" alt="" />
+                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/3.jpg" alt="" /> */}
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Valexy Theme</Link>
-                                <span className="block text-sm text-slate-400">Landing</span>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Next.js App</Link>
+                                <span className="block text-sm text-slate-400">Invitación 15 años</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                                 <Link href="#" onClick={() => handleCLick(2)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/4.jpg" alt="" />
+                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/4.jpg" alt="" /> */}
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Superex Theme</Link>
-                                <span className="block text-sm text-slate-400">Digital</span>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Next.js App</Link>
+                                <span className="block text-sm text-slate-400">Invitación de casamiento</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                                 <Link href="#" onClick={() => handleCLick(3)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/5.jpg" alt="" />
+                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/5.jpg" alt="" /> */}
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Motos Theme</Link>
                                 <span className="block text-sm text-slate-400">Landing</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                                 <Link href="#" onClick={() => handleCLick(3)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/6.jpg" alt="" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/bsp1.png" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Giglink Theme</Link>
-                                <span className="block text-sm text-slate-400">Digital</span>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Bussiness Shop</Link>
+                                <span className="block text-sm text-slate-400">Crypto Shop</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
-                                <Link href="#" onClick={() => handleCLick(5)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><HiInformationCircle width={30} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/7.jpg" alt="" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/monbasa0.png" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Upwind Theme</Link>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Monbasa</Link>
                                 <span className="block text-sm text-slate-400">Landing</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
-                                <Link href="#" onClick={() => handleCLick(6)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><HiInformationCircle width={30} /></Link>
                             </div>
                         </div>
-
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} alt="" src="/images/works/8.jpg" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} alt="" src="/images/works/blackfrida3.png" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
-                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Techwind Theme</Link>
+                                <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">BlackFrida</Link>
                                 <span className="block text-sm text-slate-400">Multipurpose</span>
                             </div>
-
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
-                                <Link href="#" onClick={() => handleCLick(7)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
+                                <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><HiInformationCircle width={30} /></Link>
                             </div>
                         </div>
                     </div>
