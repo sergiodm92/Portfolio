@@ -25,6 +25,29 @@ const Wrapper = styled.div`
   align-items: center;
   height: 100vh;
   animation: ${rotateAnimation} 20s ease-in-out infinite;
+  @media screen and (max-width: 1600px) {
+    bottom: 10%;
+    left: 10%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 1279px) {
+    bottom: -10%;
+    left: 5%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 1023px) {
+    bottom: 28%;
+    left: 5%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 990px) {
+    bottom: 0%;
+    left: 0%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 875px) {
+    display: none
+  }
 `;
 
 const Circle = styled.div`

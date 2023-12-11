@@ -4,8 +4,10 @@ import Link from "next/link";
 import { TypeAnimation } from 'react-type-animation';
 import CountUp from 'react-countup';
 import Image from "next/image";
+import { useTranslation } from "react-i18next";
 
 export default function HeroOne(){
+    const {t} = useTranslation();
     return(
         <>
            <section className="relative pt-28 personal-wrapper overflow-hidden bg-amber-500/5" id="home">
@@ -32,11 +34,12 @@ export default function HeroOne(){
                             repeat={Infinity}
                         />
                         <span className="typewrite text-amber-500" data-period="2000" data-type='[ "Dennis Scott", "Website Designer", "Web Developer", "UI/UX Designer" ]'> <span className="wrap"></span> </span></h4>
-                        <p className="text-slate-400 max-w-xl">Obviously I am a Web Designer. Web Developer with over 2 years of experience. Experienced with all stages of the development.</p>
+                        <p className="text-slate-400 max-w-xl">{t("hero_subtitle")}</p>
                     
                         <div className="mt-6">
-                            <Link href="" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white rounded-md">Hire Me</Link>
-                            <Link href="/pdfs/cv.pdf" download="SergioDavidCV.pdf" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"> Download CV</Link>
+                            <Link href="" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white rounded-md">{t("hire_me")}</Link>
+                            <Link href="/pdfs/cv.pdf" download="SergioDavidCV.pdf" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1">{t("download_cv")}
+                             </Link>
                         </div>
                     </div>
 
@@ -49,12 +52,12 @@ export default function HeroOne(){
                                             className="counter-value"
                                             end={15}
                                             duration={2.75} /></span>+</span>
-                            <h6 className="text-sm text-slate-400 mt-1">Project Completed</h6>
+                            <h6 className="text-sm text-slate-400 mt-1">{t("projects_completed")}</h6>
                         </div>
 
                         <div className="absolute lg:top-80 md:top-56 top-48 ltr:md:-right-0 ltr:right-2 rtl:md:-left-0 rtl:left-2 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                             <h6 className="font-semibold">Full Stack</h6>
-                            <h6 className="text-sm text-slate-400 mt-1">2+ Years Experience</h6>
+                            <h6 className="text-sm text-slate-400 mt-1">{t("years_experience")}</h6>
                         </div>
                     </div>
                 </div>

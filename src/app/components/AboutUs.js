@@ -35,16 +35,15 @@ export default function AboutUs(){
                     </div>
                     <ReactIcon/>
                     <JavaScriptIcon/>
-
                     <div className="lg:col-span-7">
                         <div className="lg:ms-5">
                             <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">{t("about_title")}</h3>
 
                             <p className="text-slate-400 max-w-xl text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development cycle for dynamic web projects. The as opposed to using Content here, content here, making it look like readable English.</p>
-                            <p className="text-slate-400 max-w-xl text-[15px] mt-6">I am a professional web designer. My motive is to build a best web design with my all years of experience.</p>
+                            <p className="text-slate-400 max-w-xl text-[15px] mt-6">{t("about_paraph2")}</p>
                         
                             <div className="mt-6">
-                                <Link href="#project" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md me-2 mt-2">See Work</Link>
+                                <Link href="#project" className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md me-2 mt-2">{t("see_work")}</Link>
                             </div>
                         </div>
                     </div>
@@ -53,9 +52,8 @@ export default function AboutUs(){
 
             <div className="container md:mt-24 mt-16">
                 <div className="grid grid-cols-1 pb-8 text-center">
-                    <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">Technologies & Skills</h3>
-
-                    <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
+                    <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">{t("tech_title")}</h3>
+                    <p className="text-slate-400 max-w-xl mx-auto text-[15px]">{t("tech_paraph")}</p>
                 </div>
 
                 <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 mt-8 gap-[30px]">

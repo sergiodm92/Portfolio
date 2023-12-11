@@ -9,5 +9,15 @@
   "work_experience":"Work Experience",
   "about_title": "I am a Passionate Developer",
   "technologies": "Technologies",
-  "web_developer": "Web Developer"
+  "web_developer": "Web Developer",
+  "download_cv": "Download CV",
+  "hero_subtitle": "I like to craft a solid and scalable products, with great user experience.",
+  "hire_me": "Hire me",
+  "years_experience": "2+ Years Experience",
+  "projects_completed": "Project Completed",
+  "see_work": "See Work",
+  "about_paraph2": "I am always looking to improve my code so that it is cleaner and scalable.",
+  "tech_title": "Technologies & Skills",
+  "tech_paraph": "I constantly stay up to date with the latest technologies and updates."
+
 }

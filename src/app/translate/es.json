@@ -9,5 +9,16 @@
   "work_experience":"Experiencias de trabajo",
   "about_title": "Soy un desarrollador apasionado",
   "technologies": "Tecnologías",
-  "web_developer": "Dev Web"
+  "web_developer": "Dev Web",
+  "download_cv": "Descargar CV",
+  "hero_subtitle": "Me gusta crear productos sólidos y escalables, con una gran experiencia de usuario.",
+  "hire_me": "Contrátame",
+  "years_experience": "2+ Años de Experiencia",
+  "projects_completed": "Proyectos Completados",
+  "see_work": "Ver mis trabajos",
+  "about_paraph": "Busco siempre mejorar mi codigo para que sea mas limpio y escalable.",
+  "about_paraph2": "Busco siempre mejorar mi codigo para que sea mas limpio y escalable.",
+  "tech_title": "Tecnologías y habilidades",
+  "tech_paraph": "Me mantengo constantemente actualizado con las últimas tecnologías y actualizaciones."
+
 }

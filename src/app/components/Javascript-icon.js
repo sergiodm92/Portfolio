@@ -30,6 +30,29 @@ const Wrapper = styled.div`
   align-items: center;
   height: 100vh;
   animation: ${floatAnimation} 5s ease-in-out infinite;
+  @media screen and (max-width: 1600px) {
+    top: 10%;
+    left: 5%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 1279px) {
+    top: -10%;
+    left: 0%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 1023px) {
+    top: 30%;
+    left: 0%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 990px) {
+    top: 3%;
+    left: -8%;
+    scale: 0.5;
+  }
+  @media screen and (max-width: 875px) {
+    display: none
+  }
 `;
 
 
