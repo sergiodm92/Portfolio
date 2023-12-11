@@ -1,14 +1,15 @@
+"use client"
 import i18n from 'i18next';
 import { initReactI18next } from 'react-i18next';
-import translationEN from './en.json';
-import translationES from './es.json';
+import en from './en.json';
+import es from './es.json';
 
 const resources = {
-  en: {
-    translation: translationEN
-  },
   es: {
-    translation: translationES
+    translation: es
+  },
+  en: {
+    translation: en
   }
 };
 
@@ -16,11 +17,8 @@ i18n
   .use(initReactI18next) 
   .init({
     resources,
-    lng: 'es', 
-
-    interpolation: {
-      escapeValue: false, 
-    },
+    lng: "en"
   });
 
-  export default i18n;
+export default i18n;
+

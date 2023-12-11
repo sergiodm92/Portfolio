@@ -3,6 +3,8 @@ import React,{useEffect , useState} from 'react'
 import Link from 'next/link';
 import { animateScroll as scroll } from 'react-scroll';
 import * as Unicons from '@iconscout/react-unicons'
+import i18n from '../translate/i18n';
+
 
 export default function Switcher() {
     const [scrollToTops, setScrollToTops] = useState(false); 
@@ -20,6 +22,10 @@ export default function Switcher() {
               smooth: true,
           });
       }
+      const changeLanguage = () => {
+        const newLanguage = i18n.language === "es" ? "en" : "es";
+        i18n.changeLanguage(newLanguage);
+    };
 
     function changeMode(mode, event) {
         switch (mode) {
@@ -44,7 +50,8 @@ export default function Switcher() {
     }
     return (
         <>
-            <div className="fixed top-1/4 -right-3 z-50">
+        <div className="fixed top-1/4 -right-3 z-50 ">
+            <div className='flex'>
                 <span className="relative inline-block rotate-90">
                     <input type="checkbox" className="checkbox opacity-0 absolute" id="chk" onClick={(event) => changeMode('mode', event)} />
                     <label className="label bg-slate-900 dark:bg-white shadow dark:shadow-gray-800 cursor-pointer rounded-full flex justify-between items-center p-1 w-14 h-8" htmlFor="chk">
@@ -53,6 +60,17 @@ export default function Switcher() {
                         <span className="ball bg-white dark:bg-slate-900 rounded-full absolute top-[2px] left-[2px] w-7 h-7"></span>
                     </label>
                 </span>
+            </div>
+            <div className='flex mt-8'>
+                <span className="relative inline-block rotate-90">
+                    <input type="checkbox" className="checkbox opacity-0 absolute" id="lng" onClick={changeLanguage} />
+                    <label className="label bg-slate-900 dark:bg-white shadow dark:shadow-gray-800 cursor-pointer rounded-full flex justify-between items-center p-1 w-14 h-8" htmlFor="lng">
+                        <Unicons.UilGlobe width={18} className="text-[20px] text-yellow-500" />
+                        <Unicons.UilGlobe width={18} className="text-[20px] text-yellow-500" />
+                        <span className="ball bg-white dark:bg-slate-900 rounded-full absolute top-[2px] left-[2px] w-7 h-7"></span>
+                    </label>
+                </span>
+            </div>
             </div>
 
             <div className="fixed top-[40%] -right-3 z-50">

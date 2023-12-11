@@ -4,13 +4,12 @@ import Link from "next/link";
 import Image from "next/image";
 import {expertiseData} from "../Data/data"
 import CountUp from 'react-countup';
+import { useTranslation } from "react-i18next";
 
 
 export default function AboutUs(){
 
-
-
-
+    const {t} = useTranslation()
     
     return(
         <section className="relative md:py-24 py-16" id="about">
@@ -19,7 +18,7 @@ export default function AboutUs(){
                     <div className="lg:col-span-5 lg:px-8">
                         <div className="relative">
                             <div className="absolute inset-0 border dark:border-gray-800 rounded-full -mt-[10px] -ms-3 h-[100%] w-[100%] -z-1"></div>
-                            <Image src="/images/ab2.jpg"  alt="" height={0} width={0} sizes="100vw" style={{height:"auto", width:"100%"}}  className="rounded-full shadow-md shadow-gray-200 dark:shadow-gray-800"/>
+                            <Image src="/images/avatar2.png"  alt="" height={0} width={0} sizes="100vw" style={{height:"auto", width:"100%"}}  className="rounded-full shadow-md shadow-gray-200 dark:shadow-gray-800"/>
 
                             <div className="absolute lg:bottom-20 md:bottom-10 bottom-6 ltr:lg:-right-16 rtl:lg:-left-16 ltr:md:-right-8 rtl:md:-left-8 ltr:right-0 rtl:left-0 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                                 <h6 className="font-semibold">Web Desinger</h6>
@@ -35,7 +34,7 @@ export default function AboutUs(){
 
                     <div className="lg:col-span-7">
                         <div className="lg:ms-5">
-                            <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">I am a Passionate Web Designer</h3>
+                            <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">{t("about_title")}</h3>
 
                             <p className="text-slate-400 max-w-xl text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development cycle for dynamic web projects. The as opposed to using Content here, content here, making it look like readable English.</p>
                             <p className="text-slate-400 max-w-xl text-[15px] mt-6">I am a professional web designer. My motive is to build a best web design with my all years of experience.</p>
