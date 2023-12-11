@@ -1,4 +1,13 @@
 {
+  "home": "Inicio",
+  "about_me": "Sobre mi",
+  "experience": "Experiencia",
+  "projects": "Proyectos",
+  "contact": "Contacto",
+  "services": "Servicios",
+  "blog": "Blog",
   "work_experience":"Experiencias de trabajo",
-  "about_title": "Soy un desarrollador apasionado"
+  "about_title": "Soy un desarrollador apasionado",
+  "technologies": "Tecnologías",
+  "web_developer": "Dev Web"
 }

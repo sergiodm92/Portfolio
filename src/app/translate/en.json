@@ -1,4 +1,13 @@
 {
+  "home": "Home",
+  "about_me": "About me",
+  "experience": "Experience",
+  "projects": "Projects",
+  "services": "Services",
+  "contact": "Contact",
+  "blog": "Blog",
   "work_experience":"Work Experience",
-  "about_title": "I am a Passionate Developer"
+  "about_title": "I am a Passionate Developer",
+  "technologies": "Technologies",
+  "web_developer": "Web Developer"
 }

@@ -8,16 +8,13 @@ import i18n from '../translate/i18n';
 
 export default function Navbar() {
   let [stickyNavbar, setstickyNavbar] = useState(false);
+  const {t} = useTranslation();
 
   useEffect(() => {
     if (typeof window !== "undefined") {
       window.addEventListener("scroll", windowScroll);
     }
   });
-  const changeLanguage = (lng) => {
-    i18n.changeLanguage(lng);
-  };
-  
 
   function windowScroll() {
     setstickyNavbar(
@@ -30,10 +27,6 @@ export default function Navbar() {
         <Link href="/" className="navbar-brand md:me-8">
           <p className="inline-block">sergio_dm_code</p>
         </Link>
-        <div className="nav-icons flex items-center lg_992:order-2 ms-auto md:ms-8">
-          <button onClick={() => changeLanguage("en")}>EN</button>
-          <button onClick={() => changeLanguage("es")}>ES</button>
-        </div>
 
         <div className="nav-icons flex items-center lg_992:order-2 ms-auto md:ms-8">
           {/* <!-- Navbar Button --> */}
@@ -81,7 +74,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Home
+                {t("home")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -93,7 +86,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                About Me
+                {t("about_me")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -105,7 +98,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Services
+                {t("services")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -117,7 +110,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Experience
+                {t("experience")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -129,7 +122,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Projects
+                {t("projects")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -141,7 +134,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Blogs
+                {t("blog")}
               </Link1>
             </li>
             <li className="nav-item">
@@ -153,7 +146,7 @@ export default function Navbar() {
                 duration={500}
                 className="nav-link"
               >
-                Contact Me
+                {t("contact")}
               </Link1>
             </li>
           </ul>

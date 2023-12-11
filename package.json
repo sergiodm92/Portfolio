@@ -34,6 +34,7 @@
     "react-scroll": "^1.8.9",
     "react-select": "^5.7.3",
     "react-type-animation": "^3.1.0",
+    "styled-components": "^6.1.1",
     "tailwindcss": "3.3.3",
     "tiny-slider": "^2.9.4",
     "tiny-slider-react": "^0.5.7",
