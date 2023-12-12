@@ -1,5 +1,6 @@
 {
   "home": "Home",
+  "hi": "Hey! I am",
   "about_me": "About me",
   "experience": "Experience",
   "projects": "Projects",
@@ -17,6 +18,7 @@
   "projects_completed": "Project Completed",
   "see_work": "See Work",
   "about_paraph2": "I am always looking to improve my code so that it is cleaner and scalable.",
+  "about_paraph": "I am a full-stack developer with experience in independently developing projects from initial design to final implementation. Additionally, I have expertise in collaborating within multidisciplinary teams using agile methodologies, taking on roles in both frontend and backend development. I also had the opportunity to lead a team in a frontend project, where my main role involved guiding and supporting team members, as well as reviewing code.",
   "tech_title": "Technologies & Skills",
   "tech_paraph": "I constantly stay up to date with the latest technologies and updates."
 

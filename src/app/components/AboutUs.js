@@ -39,7 +39,7 @@ export default function AboutUs(){
                         <div className="lg:ms-5">
                             <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">{t("about_title")}</h3>
 
-                            <p className="text-slate-400 max-w-xl text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development cycle for dynamic web projects. The as opposed to using Content here, content here, making it look like readable English.</p>
+                            <p className="text-slate-400 max-w-xl text-[15px]">{t("about_paraph")}</p>
                             <p className="text-slate-400 max-w-xl text-[15px] mt-6">{t("about_paraph2")}</p>
                         
                             <div className="mt-6">

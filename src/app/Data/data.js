@@ -1,3 +1,6 @@
+import { AiFillCodeSandboxCircle } from "react-icons/ai"; 
+import { BsFiletypeJson } from "react-icons/bs"; 
+import { AiFillApi } from "react-icons/ai"; 
 import * as IconSi from "react-icons/si";
 import * as Icon from "react-feather";
 import { DiMongodb } from "react-icons/di";
@@ -48,6 +51,18 @@ export const expertiseData = [
     Icon: <TbBrandNextjs style={{ scale: 2 }} />,
   },
   {
+    title: "Nest.js",
+    Icon: <IconSi.SiNestjs style={{ scale: 2 }} />,
+  },
+  {
+    title: "JSON",
+    Icon: <BsFiletypeJson  style={{ scale: 2 }} />,
+  },
+  {
+    title: "Api REST",
+    Icon: <AiFillApi style={{ scale: 2 }} />,
+  },
+  {
     title: "MongoDB",
     Icon: <DiMongodb style={{ scale: 2 }} />,
   },
@@ -60,8 +75,12 @@ export const expertiseData = [
     Icon: <IconSi.SiPostgresql style={{ scale: 2 }} />,
   },
   {
-    title: "AWS",
-    Icon: <IconSi.SiAmazonaws style={{ scale: 1.8 }} />,
+    title: "POO",
+    Icon: <AiFillCodeSandboxCircle style={{ scale: 1.8 }} />,
+  },
+  {
+    title: "Git",
+    Icon: <IconSi.SiGit style={{ scale: 2 }} />,
   },
   {
     title: "GitHub",
