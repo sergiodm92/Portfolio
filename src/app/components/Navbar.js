@@ -1,9 +1,7 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import Link from "next/link";
 import { Link as Link1 } from "react-scroll";
 import { useTranslation } from 'react-i18next';
-import i18n from '../translate/i18n';
 
 
 export default function Navbar() {
@@ -24,9 +22,9 @@ export default function Navbar() {
   return (
     <nav className={`${stickyNavbar ? "is-sticky" : ""} navbar`} id="navbar">
       <div className="container flex flex-wrap items-center justify-between">
-        <Link href="/" className="navbar-brand md:me-8">
+        <Link1 href="/" className="navbar-brand md:me-8">
           <p className="inline-block">sergio_dm_code</p>
-        </Link>
+        </Link1>
 
         <div className="nav-icons flex items-center lg_992:order-2 ms-auto md:ms-8">
           {/* <!-- Navbar Button --> */}

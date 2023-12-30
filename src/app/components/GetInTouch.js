@@ -22,10 +22,8 @@ export default function GetInTouch(){
           message: "",
         };
         const onSubmit = async (values, { resetForm }) => {
-            // Handle your form submission logic here
             console.log(values);
-             // Obtén el elemento del formulario utilizando la prop 'ref' de Formik
-             const formElement = document.getElementById("tuFormularioId");
+            const formElement = document.getElementById("tuFormularioId");
             emailjs
             .sendForm(
               "service_3ns59e4",
@@ -39,7 +37,6 @@ export default function GetInTouch(){
                 alert("mensaje enviado correctamente")
               }
             });
-                 // Reset the form after submission
             resetForm();
           };
  

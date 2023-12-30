@@ -20,6 +20,7 @@ export default function Index(){
         if (typeof window !== "undefined"){
             document.documentElement.setAttribute("dir", "ltr");
             document.documentElement.classList.add('light');
+            
         }
       }, []);
     return(

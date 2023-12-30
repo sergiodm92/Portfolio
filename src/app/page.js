@@ -18,11 +18,10 @@ const Footer = dynamic(() => import('./components/Footer'));
 const Switcher = dynamic(() => import('./components/Switcher'));
 
 export default function Index(){
-    document.documentElement.classList.add('dark');
-    const [loading,setLoading] = useState(true)
     useEffect(() => {
         if (typeof window !== "undefined"){
             document.documentElement.setAttribute("dir", "ltr");
+            document.documentElement.classList.add('dark');
         }
       }, []);
 
