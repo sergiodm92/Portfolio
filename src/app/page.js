@@ -1,21 +1,19 @@
 'use client'
-import React,{useEffect, useState} from "react";
+import React,{useEffect} from "react";
 import dynamic from 'next/dynamic'
-import HeroTwo from "./components/HeroTwo";
-import HeroThree from "./components/HeroThree";
 
-const Navbar = dynamic(() => import('./components/Navbar'));
-const HeroOne = dynamic(() => import('./components/HeroOne'));
-const AboutUs = dynamic(() => import('./components/AboutUs'));
-const Services = dynamic(() => import('./components/Service'));
-const CTABanner = dynamic(() => import('./components/CTABanner'));
-const Experience = dynamic(() => import('./components/Experience'));
-const Projects = dynamic(() => import('./components/Projects'));
-const Clients = dynamic(() => import('./components/Clients'));
-const PublicWebs = dynamic(() => import('./components/PublicWebs'));
-const GetInTouch = dynamic(() => import('./components/GetInTouch'));
-const Footer = dynamic(() => import('./components/Footer'));
-const Switcher = dynamic(() => import('./components/Switcher'));
+const Navbar = dynamic(() => import('./components/Navbar'),{ssr:false});
+const HeroOne = dynamic(() => import('./components/HeroOne'),{ssr:false});
+const AboutUs = dynamic(() => import('./components/AboutUs'),{ssr:false});
+const Services = dynamic(() => import('./components/Service'),{ssr:false});
+const CTABanner = dynamic(() => import('./components/CTABanner'),{ssr:false});
+const Experience = dynamic(() => import('./components/Experience'),{ssr:false});
+const Projects = dynamic(() => import('./components/Projects'),{ssr:false});
+const Clients = dynamic(() => import('./components/Clients'),{ssr:false});
+const PublicWebs = dynamic(() => import('./components/PublicWebs'),{ssr:false });
+const GetInTouch = dynamic(() => import('./components/GetInTouch'),{ssr:false });
+const Footer = dynamic(() => import('./components/Footer'),{ssr:false});
+const Switcher = dynamic(() => import('./components/Switcher'),{ssr:false});
 
 export default function Index(){
     useEffect(() => {
@@ -23,8 +21,7 @@ export default function Index(){
             document.documentElement.setAttribute("dir", "ltr");
             document.documentElement.classList.add('dark');
         }
-      }, []);
-
+    }, []);
     return(
         <>
             <Navbar/>

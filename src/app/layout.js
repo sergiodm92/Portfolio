@@ -1,4 +1,4 @@
-"use client"
+'use client'
 import "../app/assets/css/tailwind.css"
 import '../app/assets/css/materialdesignicons.min.css';
 import { Poppins } from 'next/font/google'

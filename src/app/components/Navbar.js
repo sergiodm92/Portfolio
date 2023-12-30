@@ -1,10 +1,10 @@
-"use client";
 import React, { useEffect, useState } from "react";
 import { Link as Link1 } from "react-scroll";
 import { useTranslation } from 'react-i18next';
 
 
 export default function Navbar() {
+
   let [stickyNavbar, setstickyNavbar] = useState(false);
   const {t} = useTranslation();
 

@@ -1,4 +1,3 @@
-'use client'
 import { HiInformationCircle } from "react-icons/hi"; 
 import React, { useState } from "react";
 import Link from "next/link";

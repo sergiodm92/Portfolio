@@ -1,4 +1,3 @@
-'use client'
 import React,{useEffect , useState} from 'react'
 import Link from 'next/link';
 import { animateScroll as scroll } from 'react-scroll';
@@ -24,6 +23,7 @@ export default function Switcher() {
       }
       const changeLanguage = () => {
         const newLanguage = i18n.language === "es" ? "en" : "es";
+        localStorage.setItem("language",newLanguage)
         i18n.changeLanguage(newLanguage);
     };
 

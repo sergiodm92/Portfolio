@@ -1,13 +1,17 @@
-"use client";
-import React from "react";
+import React, { useState } from "react";
 import { Link as Link1 } from "react-scroll";
 import { TypeAnimation } from "react-type-animation";
 import CountUp from "react-countup";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
+import Link from "next/link";
 
 export default function HeroOne() {
   const { t } = useTranslation();
+  const [language, setLanguage] = useState("es");
+  if (localStorage.getItem("language") !== language) {
+    setLanguage(localStorage.getItem("language"));
+  }
   return (
     <>
       <section
@@ -55,13 +59,13 @@ export default function HeroOne() {
                 >
                   {t("hire_me")}
                 </Link1>
-                <Link1
-                  href="/pdfs/cv.pdf"
-                  download="SergioDavidCV.pdf"
-                  className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"
-                >
-                  {t("download_cv")}
-                </Link1>
+                  <Link
+                    href={language === "es" ?"/pdfs/cv.pdf":"/pdfs/cvenglish.pdf"}
+                    target="_blank"
+                    className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"
+                  >
+                    {t("download_cv")}
+                  </Link>
               </div>
             </div>
 
@@ -112,17 +116,4 @@ export default function HeroOne() {
       </div>
     </>
   );
-}
-
-{
-  /* <div className={styleHome.divButton}>
-<a
-  href={cv}
-  download="Sergio David - Full Stack Web Developer - CV 2022.pdf"
->
-  <div>
-    <Button title={"Descargar CV.pdf"} />
-  </div>
-</a>
-</div> */
 }
