@@ -7,11 +7,13 @@ import '../../../node_modules/react-18-image-lightbox/style.css';
 import Image from "next/image";
 import { imagesWorksArray as images}  from "../Data/data";
 import * as IconSi from "react-icons/si";
+import { useTranslation } from "react-i18next";
 
 export default function Projects() {
     const [photoIndex, setActiveIndex] = useState(0);
     const [isOpen, setOpen] = useState(false);
     const [project, setProject] = useState(0);
+    const {t} = useTranslation()
 
 
     const handleCLick = (index) => {
@@ -20,13 +22,15 @@ export default function Projects() {
         setOpen(!isOpen);
     }
 
+    //My Work & Projects
+
     return (
         <>
             <section className="relative md:py-24 py-16" id="project">
                 <div className="container">
                     <div className="grid grid-cols-1 pb-8 text-center">
-                        <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">My Work & Projects</h3>
-                        <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
+                        <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">{t("works_and_projects")}</h3>
+                        <p className="text-slate-400 max-w-xl mx-auto text-[15px]">{t("works_and_projects_description")}</p>
                     </div>
                     <div className="grid lg:grid-cols-4 md:grid-cols-4 grid-cols-1 mt-4 gap-[30px]">
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
