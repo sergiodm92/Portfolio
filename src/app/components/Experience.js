@@ -3,7 +3,37 @@ import Image from "next/image";
 import { useTranslation } from "react-i18next";
 
 export default function Experience(){
-const {t} = useTranslation()
+const {t} = useTranslation();
+
+const now = new Date();
+const dateStartBussinessShop = new Date('05-01-2023')
+const dateStartFreelance = new Date('07-01-2021')
+
+const calculateMonths = (startDate, endDate) => {
+    // Convert the difference from milliseconds to months
+    let monthDifference = (endDate.getFullYear() - startDate.getFullYear()) * 12;
+    monthDifference -= startDate.getMonth();
+    monthDifference += endDate.getMonth();
+
+    // Adjust if the difference is negative
+    if (endDate.getDate() < startDate.getDate()) {
+        monthDifference--;
+    }
+
+    // Handle the case when monthDifference is less than 12
+    if (monthDifference < 12) {
+        return monthDifference + ' months';
+    } else {
+        const years = Math.floor(monthDifference / 12);
+        const remainingMonths = monthDifference % 12;
+        if (remainingMonths === 0) {
+            return years + ' year' + (years > 1 ? 's' : '');
+        } else {
+            return years + ' year' + (years > 1 ? 's' : '') + ' and ' + remainingMonths + ' month' + (remainingMonths > 1 ? 's' : '');
+        }
+    }
+}
+
     return(
         <section className="relative md:py-24 py-16 bg-gray-50 dark:bg-slate-800" id="experience">
             <div className="container">
@@ -21,7 +51,7 @@ const {t} = useTranslation()
                                 <div className="md:text-end md:me-8 relative">
                                     <Image src="/images/logos/freelance.jpg" className="rounded-full h-9 w-9 md:ms-auto" alt="" height={0} width={0} sizes="100vw" style={{with:"100%", height:"auto"}}/>
                                     <h5 className="my-2 font-semibold text-lg">Freelance</h5>
-                                    <h6 className="text-sm mb-0">2021-now</h6>
+                                    <h6 className="text-sm mb-0">2021-now({calculateMonths(dateStartFreelance,now)})</h6>
                                 </div>
 
                                 <div className="ltr:float-left rtl:float-right text-start md:ms-8 mt-6 md:mt-0">
@@ -36,7 +66,7 @@ const {t} = useTranslation()
                                 <div className="text-start md:ms-8 relative md:order-2">
                                     <Image src="/images/logos/logo-bsp.png"  alt="" height={120} width={120}  style={{with:"auto", height:"auto"}}/>
                                     <h5 className="my-2 font-semibold text-lg">Bussines Shop</h5>
-                                    <h6 className="text-sm mb-0">04/2023-12/2023(8 months)</h6>
+                                    <h6 className="text-sm mb-0">06/2023-now({calculateMonths(dateStartBussinessShop,now)})</h6>
                                 </div>
                                 <div className="ltr:float-left rtl:float-right md:text-end md:me-8 mt-6 md:mt-0 md:order-1">
                                     <h5 className="title mb-1 font-semibold">Full Stack Developer</h5>

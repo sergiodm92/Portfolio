@@ -47,7 +47,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/2.jpg" alt="" /> */}
+                        <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/gestionin.jpg" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Next.js App</Link>
@@ -73,7 +73,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/4.jpg" alt="" /> */}
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "100%" }} src="/images/works/bspay.jpg" alt="BSPay" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">BSPay Landing</Link>
@@ -86,7 +86,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/5.jpg" alt="" /> */}
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "100%" }} src="/images/works/bspbroker.jpg" alt="broker" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Broker Landing</Link>
@@ -99,7 +99,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/bsp1.png" alt="" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "100%" }} src="/images/works/bsp1.png" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Bussiness Shop</Link>
@@ -112,7 +112,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/monbasa0.png" alt="" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "100%" }} src="/images/works/monbasa0.png" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Monbasa</Link>
@@ -125,7 +125,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} alt="" src="/images/works/blackfrida3.png" />
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "100%", width: "100%" }} alt="" src="/images/works/blackfrida3.png" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">BlackFrida</Link>
