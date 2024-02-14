@@ -1,40 +1,42 @@
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import dynamic from "next/dynamic";
-const TinySlider = dynamic(() => import('tiny-slider-react'),{ ssr: false });
-import '../../../node_modules/tiny-slider/dist/tiny-slider.css';
+import Slider from "react-slick";
 
 import { review } from "../Data/data";
 
-const settings = {
-    lazyload: true,
-    controls: false,
-    mouseDrag: true,
-    loop: true,
-    rewind: true,
-    autoplay: true,
-    autoplayButtonOutput: false,
-    autoplayTimeout: 3000,
-    navPosition: "bottom",
-    speed: 400,
-    gutter: 12,
-    responsive: {
-        992: {
-            items: 3
-        },
-
-        767: {
-            items: 2
-        },
-
-        320: {
-            items: 1
-        },
-    },
-}
 export default function Clients(){
-   
+
+    const settings = {
+        lazyload: true,
+        infinite: true,
+        slidesToShow: 3,
+        slidesToScroll: 1,
+        autoplay: true,
+        autoplaySpeed: 3000,
+        arrows: false,
+        responsive: [
+            {
+                breakpoint: 992,
+                settings: {
+                    slidesToShow: 3
+                }
+            },
+            {
+                breakpoint: 767,
+                settings: {
+                    slidesToShow: 2
+                }
+            },
+            {
+                breakpoint: 320,
+                settings: {
+                    slidesToShow: 1
+                }
+            }
+        ]
+    };
+
     return(
         <section className="relative md:py-24 py-16 bg-gray-50 dark:bg-slate-800" id="testi">
             <div className="container">
@@ -44,11 +46,11 @@ export default function Clients(){
                     <p className="text-slate-400 max-w-xl mx-auto text-[15px]">Obviously I am a Web Designer. Web Developer with over 7 years of experience. Experienced with all stages of the development.</p>
                 </div>
                 <div className="grid relative grid-cols-1 mt-8">
-                    <div className="tiny-three-item">
-                        <TinySlider settings={settings}>
+                    <div className="slick-slider">
+                        <Slider {...settings}>
                             {
                                 review.map((item, index) => (
-                                    <div className="tiny-slide" key={index}>
+                                    <div className="slick-slide" key={index}>
                            
                                         <div className="customer-testi">
                                             <div className="content relative rounded shadow shadow-gray-200 dark:shadow-gray-800 m-2 p-6 bg-white dark:bg-slate-900">
@@ -73,8 +75,7 @@ export default function Clients(){
                                     </div>
                                 ))
                             }
-                        </TinySlider>
-
+                        </Slider>
                     </div>
                 </div>
             </div>
