@@ -22,6 +22,12 @@ export default function Projects() {
         setOpen(!isOpen);
     }
 
+    const handleCLickModal = (index) => {
+        setActiveIndex(index)
+        setProject(index)
+        setOpen(!isOpen);
+    }
+
     //My Work & Projects
 
     return (
@@ -60,7 +66,7 @@ export default function Projects() {
                             </div>
                         </div>
                         <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
-                            {/* <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/3.jpg" alt="" /> */}
+                            <Image height={0} width={0} sizes="100vw" style={{ height: "auto", width: "100%" }} src="/images/works/wedding.jpg" alt="" />
                             <div className="absolute inset-0 opacity-0 group-hover:opacity-100 bg-gradient-to-b to-slate-900 from-transparent transition-all duration-500"></div>
                             <div className="absolute bottom-0 opacity-0 group-hover:opacity-100 m-6 transition-all duration-500">
                                 <Link href="#!" className="text-white hover:text-amber-500 font-semibold transition-all duration-500">Next.js App</Link>
@@ -68,7 +74,8 @@ export default function Projects() {
                             </div>
                             <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
                             <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilCamera width={16} /></Link>
-                                <Link href="https://www.youtube.com/watch?v=Xgg6sWChzWs" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><IconSi.SiYoutube width={16} /></Link>
+                            <Link href="https://wedding-invitation-front.vercel.app/invitation/demo" target="_blank" className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><Unicons.UilLink width={16} /></Link>
+                                
                                 <Link href="#" onClick={() => handleCLick(0)} className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"><HiInformationCircle width={30} /></Link>
                             </div>
                         </div>
