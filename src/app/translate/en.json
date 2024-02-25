@@ -57,5 +57,14 @@
   "ServiceSix": {
     "title": "Backend Services ",
     "description": "My backend services form the backbone of your applications, providing robust functionality and seamless integration. I specialize in developing scalable and reliable backend solutions to support your business needs."
-  }
+  },
+  "Experiences": {
+    "title": "Work Experience",
+    "subtitle": "Explore My Professional Journey",
+    "freelance": "I developed various projects independently, such as landing pages, business management software, and invitation cards for weddings and birthdays.",
+    "bussinesShop": "I worked on various projects within the Bussines Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
+    "branak": "I collaborated on troubleshooting and development for an English teaching platform known as Branak.",
+    "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems."
+}
+
 }

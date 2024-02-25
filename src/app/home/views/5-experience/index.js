@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React from "react";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
@@ -52,12 +52,11 @@ export const Experience = () => {
       <div className="container">
         <div className="grid grid-cols-1 pb-8 text-center">
           <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
-            {t("work_experience")}
+            {t("Experiences.title")}
           </h3>
 
           <p className="text-slate-400 max-w-xl mx-auto text-[15px]">
-            Obviously I am a Web Designer. Web Developer with over 7 years of
-            experience. Experienced with all stages of the development.
+            {t("Experiences.subtitle")}
           </p>
         </div>
 
@@ -86,8 +85,7 @@ export const Experience = () => {
                     Full Stack Developer
                   </h5>
                   <p className="mt-3 mb-0 text-slate-400 text-[15px]">
-                    The generated injected humour, or non-characteristic words
-                    etc. Cum sociis natoque penati
+                    {t("Experiences.freelance")}
                   </p>
                 </div>
               </div>
@@ -113,9 +111,7 @@ export const Experience = () => {
                     Full Stack Developer
                   </h5>
                   <p className="mt-3 mb-0 text-slate-400 text-[15px]">
-                    The generated injected humour, or non-characteristic words
-                    etc. Cum sociis natoque penatibus et magnis dis parturient
-                    montes, nascetur ridiculus mus. Donec quam felis,
+                    {t("Experiences.bussinesShop")}
                   </p>
                 </div>
               </div>
@@ -142,7 +138,7 @@ export const Experience = () => {
                     Jr. Front-End Developer
                   </h5>
                   <p className="mt-3 mb-0 text-slate-400 text-[15px]">
-                    Experience
+                    {t("Experiences.branak")}
                   </p>
                 </div>
               </div>
@@ -169,8 +165,7 @@ export const Experience = () => {
                     Jr. Full Stack developer
                   </h5>
                   <p className="mt-3 mb-0 text-slate-400 text-[15px]">
-                    Create components, edit styles, translate pages, create
-                    functions in backend, resolve bugs.{" "}
+                    {t("Experiences.globalLogic")}
                   </p>
                 </div>
               </div>
