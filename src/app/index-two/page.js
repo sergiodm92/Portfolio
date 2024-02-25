@@ -2,18 +2,18 @@
 import React, { useEffect } from "react";
 import dynamic from "next/dynamic";
 
-const Navbar = dynamic(() => import("../components/Navbar"),{ssr:false});
-const HeroTwo = dynamic(() => import("../components/HeroTwo"),{ssr:false});
-const AboutUs = dynamic(() => import("../components/AboutUs"),{ssr:false});
-const Services = dynamic(() => import("../components/Service"),{ssr:false});
-const CTABanner = dynamic(() => import("../components/CTABanner"),{ssr:false});
-const Experience = dynamic(() => import("../components/Experience"),{ssr:false});
-const Projects = dynamic(() => import("../components/Projects"),{ssr:false});
-const Clients = dynamic(() => import("../components/Clients"),{ssr:false});
-const Blogs = dynamic(() => import("../components/PublicWebs"),{ssr:false});
-const GetInTouch = dynamic(() => import("../components/GetInTouch"),{ssr:false});
-const Footer = dynamic(() => import("../components/Footer"),{ssr:false});
-const Switcher = dynamic(() => import("../components/Switcher"),{ssr:false});
+const Navbar = dynamic(() => import("../common/navbar/Navbar"),{ssr:false});
+const HeroTwo = dynamic(() => import("../others-components/HeroTwo"),{ssr:false});
+const AboutUs = dynamic(() => import("../home/views/2-About-us"),{ssr:false});
+const Services = dynamic(() => import("../home/views/3-Services"),{ssr:false});
+const CTABanner = dynamic(() => import("../home/views/4-Banner"),{ssr:false});
+const Experience = dynamic(() => import("../home/views/5-experience"),{ssr:false});
+const Projects = dynamic(() => import("../home/views/6-projects"),{ssr:false});
+const Clients = dynamic(() => import("../home/views/7-clients"),{ssr:false});
+const Blogs = dynamic(() => import("../home/views/8-blog"),{ssr:false});
+const GetInTouch = dynamic(() => import("../home/views/9-contact"),{ssr:false});
+const Footer = dynamic(() => import("../common/footer/Footer"),{ssr:false});
+const Switcher = dynamic(() => import("../common/swich/Switcher"),{ssr:false});
 
 export default function Index() {
   useEffect(() => {

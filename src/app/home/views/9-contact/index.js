@@ -1,3 +1,4 @@
+"use client"
 import React from "react";
 import Link from "next/link";
 import { Formik, Form, Field, ErrorMessage } from "formik";
@@ -15,7 +16,7 @@ const validationSchema = Yup.object({
   message: Yup.string().required("Message is required"),
 });
 
-export default function GetInTouch() {
+export const Contact = () => {
   const { t } = useTranslation();
 
   const initialValues = {
@@ -203,4 +204,4 @@ export default function GetInTouch() {
       </div>
     </section>
   );
-}
+};

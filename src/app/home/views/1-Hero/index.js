@@ -1,3 +1,4 @@
+"use client"
 import React, { useState } from "react";
 import { Link as Link1 } from "react-scroll";
 import { TypeAnimation } from "react-type-animation";
@@ -6,7 +7,7 @@ import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import Link from "next/link";
 
-export default function HeroOne() {
+export const Hero = () => {
   const { t } = useTranslation();
   const [language, setLanguage] = useState("es");
   if (localStorage.getItem("language") !== language) {

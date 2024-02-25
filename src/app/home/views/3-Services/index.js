@@ -1,8 +1,9 @@
+"use client"
 import React from "react";
 import Link from "next/link";
-import {servicesData} from "../Data/data"
+import {servicesData} from "../../../Data/data"
 import * as Unicons from "@iconscout/react-unicons"
-export default function Services(){
+export const Services = () =>{
     return(
         <section className="relative md:py-24 py-16 bg-gray-50 dark:bg-slate-800" id="service">
         <div className="container">

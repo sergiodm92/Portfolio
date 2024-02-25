@@ -1,9 +1,10 @@
+"use client"
 import React from 'react';
 import styled, { keyframes } from 'styled-components';
 import Image from "next/image";
 
 // Importa el SVG del logo de JavaScript
-import JavaScriptLogo from '../assets/images/node-js.svg';
+import JavaScriptLogo from '../../../../assets/images/node-js.svg';
 
 const rotateAnimation = keyframes`
   100% {
