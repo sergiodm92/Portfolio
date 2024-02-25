@@ -19,8 +19,8 @@ const HomeContainer = () => {
       <Banner />
       <Experience />
       <Projects />
-      <Clients />
-      <Blogs />
+      {/* <Clients /> */}
+      {/* <Blogs /> */}
       <Contact />
     </main>
   );

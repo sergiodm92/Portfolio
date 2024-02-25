@@ -7,7 +7,7 @@
   "contact": "Contacto",
   "services": "Servicios",
   "blog": "Blog",
-  "work_experience":"Experiencias de trabajo",
+  "work_experience": "Experiencias de trabajo",
   "about_title": "Soy un desarrollador apasionado",
   "technologies": "Tecnologías",
   "web_developer": "Dev Web",
@@ -24,6 +24,38 @@
   "works_and_projects": "Proyectos",
   "works_and_projects_description": "Proyectos desarrollados de manera freelance y otros proyectos públicos desarrollados en empresas.",
   "contact_me": "Contáctame",
-  "contact_me_description": "Puedes enviarme un mensaje a mi correo electrónico por aquí o escribirme a travez de mis redes sociales."
-
+  "contact_me_description": "Puedes enviarme un mensaje a mi correo electrónico por aquí o escribirme a travez de mis redes sociales.",
+  "Freelance": {
+    "title": "Servicios Freelance",
+    "description": "¡Hola! Soy un desarrollador Full Stack Freelance apasionado por la creación de soluciones digitales. Ofrezco servicios flexibles y personalizados para satisfacer tus necesidades de desarrollo web y más allá. Desde el desarrollo de aplicaciones web hasta la seguridad en línea, estoy aquí para ayudarte a alcanzar tus objetivos digitales de manera eficiente y profesional.",
+    "button": "Escríbeme"
+  },
+  "Services": {
+    "title": "Servicios Profesionales",
+    "subtitle": "Descubre Cómo Puedo Ayudarte a Alcanzar tus Metas Digitales"
+  },
+  "ServiceOne": {
+    "title": "Desarrollo de Aplicaciones Web",
+    "description": "Como desarrollador full stack, me especializo en crear aplicaciones web dinámicas y fáciles de usar, diseñadas para satisfacer tus necesidades específicas. Desde el concepto hasta la implementación, garantizo funcionalidad impecable y experiencias de usuario atractivas."
+  },
+  "ServiceTwo": {
+    "title": "Creación de Aplicaciones Responsivas",
+    "description": "Desarrollo aplicaciones responsivas que se adaptan perfectamente a diferentes dispositivos y tamaños de pantalla. Mi enfoque se centra en ofrecer un rendimiento consistente y accesibilidad, asegurando que tu aplicación llegue de manera efectiva a tu audiencia."
+  },
+  "ServiceThree": {
+    "title": "Seguridad Web",
+    "description": "Proteger tus activos en línea es primordial. Ofrezco soluciones de seguridad web integrales para proteger tus datos, aplicaciones y usuarios contra posibles amenazas y vulnerabilidades."
+  },
+  "ServiceFour": {
+    "title": "Soluciones E-Commerce",
+    "description": "Potencia tu negocio en línea con mis soluciones e-commerce personalizadas. Desde experiencias de compra intuitivas hasta pasarelas de pago seguras, capacito a las empresas para prosperar en el mercado digital."
+  },
+  "ServiceFive": {
+    "title": "Analisis de Sistemas",
+    "description": "Ofrezco experiencia en analizar, diseñar e implementar sistemas informáticos eficientes adaptados a los requisitos de tu negocio. Garantizo un rendimiento óptimo y escalabilidad para impulsar tu negocio hacia adelante."
+  },
+  "ServiceSix": {
+    "title": "Servicios de Backend",
+    "description": "Mis servicios de backend son el soporte de tus aplicaciones, brindando funcionalidad sólida e integración perfecta. Me especializo en desarrollar soluciones de backend escalables y confiables para satisfacer las necesidades de tu negocio."
+  }
 }

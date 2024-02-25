@@ -7,7 +7,7 @@
   "services": "Services",
   "contact": "Contact",
   "blog": "Blog",
-  "work_experience":"Work Experience",
+  "work_experience": "Work Experience",
   "about_title": "I am a Passionate Developer",
   "technologies": "Technologies",
   "web_developer": "Web Developer",
@@ -24,6 +24,38 @@
   "works_and_projects": "Works and projects",
   "works_and_projects_description": "Freelance-developed projects and other public projects carried out in companies.",
   "contact_me": "Contact me",
-  "contact_me_description": "You can send me a message to my email here or write to me through my social media."
-
+  "contact_me_description": "You can send me a message to my email here or write to me through my social media.",
+  "Freelance": {
+    "title": "Freelance Services",
+    "description": "Hello! I'm a passionate Freelance Full Stack Developer dedicated to crafting digital solutions. I offer flexible and customized services to meet your web development needs and beyond. From web application development to online security, I'm here to help you achieve your digital goals efficiently and professionally.",
+    "button": "Contact me"
+  },
+  "Services": {
+    "title": "Professional Services",
+    "subtitle": "Discover How I Can Help You Achieve Your Digital Goals"
+  },
+  "ServiceOne": {
+    "title": "Web Apps Development",
+    "description": "As a full stack developer, I specialize in crafting dynamic and user-friendly web applications tailored to meet your specific needs. From concept to deployment, I ensure seamless functionality and engaging user experiences."
+  },
+  "ServiceTwo": {
+    "title": "Create Responsive Apps",
+    "description": "I develop responsive applications that adapt seamlessly across various devices and screen sizes. My focus is on delivering consistent performance and accessibility, ensuring your app reaches your audience effectively."
+  },
+  "ServiceThree": {
+    "title": "Web Security",
+    "description": "Protecting online assets is paramount. I offer comprehensive web security solutions to safeguard your data, applications, and users against potential threats and vulnerabilities."
+  },
+  "ServiceFour": {
+    "title": "E-Commerce Solutions",
+    "description": "Elevate your online business with my tailored e-commerce solutions. From intuitive shopping experiences to secure payment gateways, I empower businesses to thrive in the digital marketplace."
+  },
+  "ServiceFive": {
+    "title": "System Analyst",
+    "description": "I offer expertise in analyzing, designing, and implementing efficient IT systems tailored to your business requirements. I ensure optimal performance and scalability to drive your business forward."
+  },
+  "ServiceSix": {
+    "title": "Backend Services ",
+    "description": "My backend services form the backbone of your applications, providing robust functionality and seamless integration. I specialize in developing scalable and reliable backend solutions to support your business needs."
+  }
 }

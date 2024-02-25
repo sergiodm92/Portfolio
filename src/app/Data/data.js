@@ -126,33 +126,33 @@ export const expertiseData = [
 ];
 export const servicesData = [
   {
-    title: "Web Apps Development",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceOne.title",
+    desc: "ServiceOne.description",
     Icon: Icon.Code,
   },
   {
-    title: "Create responsive Apps",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceTwo.title",
+    desc: "ServiceTwo.description",
     Icon: Icon.Aperture,
   },
   {
-    title: "Web Security",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceThree.title",
+    desc: "ServiceThree.description",
     Icon: Icon.Shield,
   },
   {
-    title: "E-Commerce Solutions",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceFour.title",
+    desc: "ServiceFour.description",
     Icon: Icon.ShoppingCart,
   },
   {
-    title: "Sistem Analyst",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceFive.title",
+    desc: "ServiceFive.description",
     Icon: Icon.Search,
   },
   {
-    title: "Data Analitycs",
-    desc: "The phrasal sequence of the is now so that many campaign and benefit",
+    title: "ServiceSix.title",
+    desc: "ServiceSix.description",
     Icon: Icon.BarChart2,
   },
 ];
