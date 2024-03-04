@@ -5,11 +5,11 @@ import Image from "next/image";
 import * as IconSi from "react-icons/si";
 import { useTranslation } from "react-i18next";
 
-export const CardProject = ({ project, handleCarousel, setTextInfo, setIsOpenInfo }) => {
+export const CardProject = ({ project, handleCarousel, setProject, setIsOpenInfo }) => {
   const { t } = useTranslation();
 
   const handleInfo = () => {
-    setTextInfo(project.info.text)
+    setProject(project)
     setIsOpenInfo(true)
     return;
   };

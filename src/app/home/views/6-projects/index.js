@@ -12,8 +12,9 @@ export const Projects = () => {
   const [photoIndex, setActiveIndex] = useState(0);
   const [isOpen, setIsOpen] = useState(false);
   const [isOpenInfo, setIsOpenInfo] = useState(false);
-  const [textInfo, setTextInfo] = useState("")
-  const [project, setProject] = useState(0);
+  const [project, setProject] = useState({});
+  const [projectPos, setProjectPos] = useState({});
+  
   const { t } = useTranslation();
 
   const handleCLick = (index) => {
@@ -37,7 +38,7 @@ export const Projects = () => {
   return (
     <>
       <section className="relative md:py-24 py-16" id="project">
-       {isOpenInfo && <Modal setIsOpen={setIsOpenInfo} text={textInfo}/>}
+       {isOpenInfo && <Modal setIsOpen={setIsOpenInfo} project={project}/>}
         <div className="container">
           <div className="grid grid-cols-1 pb-8 text-center">
             <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
@@ -54,7 +55,7 @@ export const Projects = () => {
                   key={"project number " + index}
                   project={project}
                   handleCarousel={handleCarousel}
-                  setTextInfo = {setTextInfo}
+                  setProject = {setProject}
                   setIsOpenInfo = {setIsOpenInfo}
                 />
               );
@@ -64,7 +65,7 @@ export const Projects = () => {
       </section>
       {isOpen && (
         <Lightbox
-          mainSrc={images[project][photoIndex]}
+          mainSrc={images[projectPos][photoIndex]}
           nextSrc={images[(photoIndex + 1) % images.length]}
           prevSrc={images[(photoIndex + images.length - 1) % images.length]}
           onCloseRequest={() => setOpen(false)}

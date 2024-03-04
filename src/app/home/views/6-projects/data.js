@@ -1,3 +1,14 @@
+import { AiFillCodeSandboxCircle } from "react-icons/ai";
+import { BsFiletypeJson } from "react-icons/bs";
+import { AiFillApi } from "react-icons/ai";
+import * as IconSi from "react-icons/si";
+import * as Icon from "react-feather";
+import { DiMongodb } from "react-icons/di";
+import { BsDisplay } from "react-icons/bs";
+import { TbBrandNextjs } from "react-icons/tb";
+import { BiServer } from "react-icons/bi";
+import { GrReactjs } from "react-icons/gr";
+
 export const projects = [
   {
     title: "Don Alberto Gestión",
@@ -15,7 +26,36 @@ export const projects = [
     info: {
       text: "don-alberto-description",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     carousel: {
       positionImage: "",
     },
@@ -36,7 +76,36 @@ export const projects = [
     info: {
       text: "norte-gestion-description",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     carousel: {
       positionImage: "",
     },
@@ -54,7 +123,36 @@ export const projects = [
     website: {
       link: "https://wedding-invitation-front.vercel.app/invitation/demo",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "invitation-description",
     },
@@ -75,7 +173,36 @@ export const projects = [
     website: {
       link: "https://www.businessshop.ai",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "business-shop-description",
     },
@@ -96,7 +223,36 @@ export const projects = [
     website: {
       link: "https://www.bspay.io/",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "bspay-description",
     },
@@ -118,7 +274,36 @@ export const projects = [
     website: {
       link: "https://www.bspbroker.io/",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "bspbroker-description",
     },
@@ -139,7 +324,36 @@ export const projects = [
     website: {
       link: "https://www.monbasacantera.com/",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "monbasa-description",
     },
@@ -160,7 +374,36 @@ export const projects = [
     website: {
       link: "https://www.blackfrida.com.mx/",
     },
-    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Express",
+        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+      },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: 2 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Firebase",
+        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+      },
+    ],
     info: {
       text: "blackfrida-description",
     },

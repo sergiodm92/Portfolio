@@ -15,6 +15,7 @@
 .modal {
     position: relative;
     display: flex;
+    flex-direction: column;
     width: 90%;
     height: 30vh;
     background-color: #353535;
@@ -66,6 +67,22 @@
 
 .close:hover::after {
     transform: translate(0, -50%) rotate(45deg); /* Al hacer hover, giran */
+}
+
+.skills{
+    display: flex;
+    gap: 20px;
+    padding-top: 2rem;
+}
+.cardskill{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    row-gap: 10px;
+    background-color: transparent;
+    color: white;
+    text-align: center;
 }
 
 @media (min-width: 1024px) {
