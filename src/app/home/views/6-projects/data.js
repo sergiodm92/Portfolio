@@ -13,8 +13,9 @@ export const projects = [
       link: "",
     },
     info: {
-      text: "Aplicación creada para la gestión de un frigorifico, el cual vende carne de cerdo, vaca y achuras",
+      text: "don-alberto-description",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     carousel: {
       positionImage: "",
     },
@@ -33,8 +34,9 @@ export const projects = [
       link: "",
     },
     info: {
-      text: "",
+      text: "norte-gestion-description",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     carousel: {
       positionImage: "",
     },
@@ -52,15 +54,16 @@ export const projects = [
     website: {
       link: "https://wedding-invitation-front.vercel.app/invitation/demo",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "invitation-description",
     },
     carousel: {
       positionImage: "",
     },
   },
   {
-    title: "Bussiness Shop",
+    title: "Business Shop",
     subtitle: "Landing page",
     image: {
       src: "/images/works/bsp1.png",
@@ -72,8 +75,9 @@ export const projects = [
     website: {
       link: "https://www.businessshop.ai",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "business-shop-description",
     },
     carousel: {
       positionImage: "",
@@ -92,8 +96,9 @@ export const projects = [
     website: {
       link: "https://www.bspay.io/",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "bspay-description",
     },
     carousel: {
       positionImage: "",
@@ -113,8 +118,9 @@ export const projects = [
     website: {
       link: "https://www.bspbroker.io/",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "bspbroker-description",
     },
     carousel: {
       positionImage: "",
@@ -133,8 +139,9 @@ export const projects = [
     website: {
       link: "https://www.monbasacantera.com/",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "monbasa-description",
     },
     carousel: {
       positionImage: "",
@@ -153,8 +160,9 @@ export const projects = [
     website: {
       link: "https://www.blackfrida.com.mx/",
     },
+    technologies:["JavaScript","React","Redux","Node.js","Express.js"],
     info: {
-      text: "",
+      text: "blackfrida-description",
     },
     carousel: {
       positionImage: "",

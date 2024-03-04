@@ -1,7 +1,6 @@
 "use client";
 import React, { useEffect } from "react";
 import styles from "./styles.module.css";
-import Image from "next/image";
 
 export const Modal = ({ text, setIsOpen }) => {
   const disableBodyScroll = () => {
@@ -23,14 +22,7 @@ export const Modal = ({ text, setIsOpen }) => {
   return (
     <div className={styles.modalContainer}>
       <div className={styles.modal}>
-        <div className={styles.close} onClick={() => setIsOpen(false)}>
-          <Image
-            src={"/images/close.svg"}
-            height={0}
-            width={0}
-            priority={true}
-          />
-        </div>
+        <div className={styles.close} onClick={() => setIsOpen(false)}/>
         <span>{text}</span>
       </div>
     </div>
