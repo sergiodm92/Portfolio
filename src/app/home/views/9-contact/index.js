@@ -191,7 +191,7 @@ export const Contact = () => {
 
                 <div className="flex-1 ms-6">
                   <h5 className="text-[17px] dark:text-white mb-2 font-medium">
-                    Location
+                    {t("location")}
                   </h5>
                   <p className="text-slate-400 text-[15px] mb-2">
                     Salta Argentina

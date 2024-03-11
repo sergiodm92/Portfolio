@@ -66,6 +66,7 @@
     "branak": "I collaborated on troubleshooting and development for an English teaching platform known as Branak.",
     "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems."
 },
+"location": "Location",
 "don-alberto-description": "It is a web application that allows managing the purchase of cattle and pigs, their slaughter, and the sale of meat and offal. It can save sellers, slaughterhouses, customers; allows viewing outstanding balances, both from customers and sellers; viewing available stock and a monthly profit balance.",
 "norte-gestion-description": "It is a web application that offers a comprehensive solution for the efficient management of funeral services. It allows managing the acquisition of coffins and other related products, simplifying the purchasing process. Additionally, it facilitates the creation of claim requests for each provided service, including detailed information such as plates and relevant data. The application offers the ability to send these requests for verification, ensuring they are correct before delivery to the corresponding cemetery. Likewise, it provides a real-time view of available stock in each branch, allowing precise control of resources.",
 "invitation-description": "Digital invitations for all kinds of events. They can be sent via WhatsApp and are personalized. They allow confirming attendance, setting a deadline for confirmation, seeing who confirmed and who did not, and downloading the PDF of the list of confirmed guests.",
