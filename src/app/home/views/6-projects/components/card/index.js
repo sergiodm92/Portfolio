@@ -15,7 +15,7 @@ export const CardProject = ({ project, handleCarousel, setProject, setIsOpenInfo
   };
 
   return (
-    <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
+    <div  className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
       <Image
         height={0}
         width={0}

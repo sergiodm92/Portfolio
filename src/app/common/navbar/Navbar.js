@@ -124,7 +124,7 @@ export default function Navbar() {
                 {t("projects")}
               </Link1>
             </li>
-            <li className="nav-item">
+            {/* <li className="nav-item">
               <Link1
                 to="blog"
                 activeClass="active"
@@ -135,7 +135,7 @@ export default function Navbar() {
               >
                 {t("blog")}
               </Link1>
-            </li>
+            </li> */}
             <li className="nav-item">
               <Link1
                 to="contact"

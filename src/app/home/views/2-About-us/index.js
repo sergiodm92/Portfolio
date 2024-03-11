@@ -24,7 +24,7 @@ export const AboutUs = () => {
                 height={0}
                 width={0}
                 sizes="100vw"
-                style={{ height: "auto", width: "100%" }}
+                style={{ height: "auto", width: "100%", aspectRatio:"455/512" }}
                 className="rounded-full shadow-md shadow-gray-200 dark:shadow-gray-800"
               />
               <div className="absolute lg:bottom-20 md:bottom-10 bottom-6 ltr:lg:-right-16 rtl:lg:-left-16 ltr:md:-right-8 rtl:md:-left-8 ltr:right-0 rtl:left-0 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
