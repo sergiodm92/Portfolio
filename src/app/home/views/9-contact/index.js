@@ -1,4 +1,4 @@
-"use client"
+"use client";
 import React from "react";
 import Link from "next/link";
 import { Formik, Form, Field, ErrorMessage } from "formik";
@@ -139,7 +139,7 @@ export const Contact = () => {
                     name="send"
                     className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white rounded-md h-11 justify-center flex items-center"
                   >
-                    Send Message
+                    {t("sendMessage")}
                   </button>
                 </Form>
               </Formik>
@@ -155,7 +155,7 @@ export const Contact = () => {
 
                 <div className="flex-1 ms-6">
                   <h5 className="text-[17px] dark:text-white mb-2 font-medium">
-                    Phone
+                    {t("phone")}
                   </h5>
                   <Link
                     href="tel:+152534-468-854"
