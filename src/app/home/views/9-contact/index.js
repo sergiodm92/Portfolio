@@ -93,7 +93,6 @@ export const Contact = () => {
                         className="text-red-500 text-sm mt-1"
                       />
                     </div>
-
                     <div className="lg:col-span-6 mb-5">
                       <Field
                         type="email"
@@ -109,7 +108,6 @@ export const Contact = () => {
                       />
                     </div>
                   </div>
-
                   <div className="grid grid-cols-1">
                     <div className="mb-5">
                       <Field

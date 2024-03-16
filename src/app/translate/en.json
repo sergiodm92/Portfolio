@@ -70,6 +70,7 @@
 "Name": "Name",
 "Email": "Email",
 "Subject":"Subject",
+"SendMessage": "Send",
 "Send": "Send",
 "Phone": "Phone",
 "Location": "Location",
