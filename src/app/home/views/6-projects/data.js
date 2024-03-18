@@ -9,6 +9,8 @@ import { TbBrandNextjs } from "react-icons/tb";
 import { BiServer } from "react-icons/bi";
 import { GrReactjs } from "react-icons/gr";
 
+const scale_1 = 1.2
+
 export const projects = [
   {
     title: "Don Alberto Gestión",
@@ -29,31 +31,47 @@ export const projects = [
     technologies: [
       {
         title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
       {
         title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+        Icon: <IconSi.SiNodedotjs style={{ scale: scale_1 }} />,
       },
       {
         title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+        Icon: <IconSi.SiExpress style={{ scale: scale_1 }} />,
       },
       {
         title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
       },
       {
         title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        Icon: <IconSi.SiRedux style={{ scale: scale_1 }} />,
       },
       {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
       },
       {
         title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        Icon: <IconSi.SiFirebase style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Api REST",
+        Icon: <AiFillApi style={{ scale: 2 }} />,
+      },
+      {
+        title: "GitHub",
+        Icon: <IconSi.SiGithub style={{ scale: 2 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
       },
     ],
     carousel: {
@@ -78,32 +96,48 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        Icon: <IconSi.SiRedux style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Python",
+        Icon: <IconSi.SiPython style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "FastAPI",
+        Icon: <IconSi.SiFastapi style={{ scale: scale_1 }} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
       },
       {
         title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        Icon: <IconSi.SiFirebase style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Api REST",
+        Icon: <AiFillApi style={{ scale: 2 }} />,
+      },
+      {
+        title: "GitHub",
+        Icon: <IconSi.SiGithub style={{ scale: 2 }} />,
       },
     ],
     carousel: {
@@ -111,7 +145,7 @@ export const projects = [
     },
   },
   {
-    title: "Invitación 15 años",
+    title: "Invitaciónes de fiestas",
     subtitle: "Invitation page",
     image: {
       src: "/images/works/wedding.jpg",
@@ -125,32 +159,44 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        title: "Python",
+        Icon: <IconSi.SiPython style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "FastAPI",
+        Icon: <IconSi.SiFastapi style={{ scale: scale_1 }} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: 0.9 }} />,
+      },
+      {
+        title: "Api REST",
+        Icon: <AiFillApi style={{ scale: 2 }} />,
+      },
+      {
+        title: "GitHub",
+        Icon: <IconSi.SiGithub style={{ scale: 2 }} />,
       },
       {
         title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        Icon: <IconSi.SiFirebase style={{ scale: 1}} />,
       },
     ],
     info: {
@@ -176,31 +222,89 @@ export const projects = [
     technologies: [
       {
         title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Bootstrap",
+        Icon: <IconSi.SiBootstrap style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "business-shop-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Business Shop",
+    subtitle: "Admin Panel",
+    image: {
+      src: "/images/works/bsp1.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.businessshop.ai",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Bootstrap",
+        Icon: <IconSi.SiBootstrap style={{ scale: scale_1 }} />,
       },
     ],
     info: {
@@ -225,32 +329,40 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: 1.8 }} />,
       },
     ],
     info: {
@@ -276,32 +388,40 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
       },
     ],
     info: {
@@ -327,32 +447,24 @@ export const projects = [
     technologies: [
       {
         title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
-      },
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
     ],
     info: {
       text: "monbasa-description",
@@ -377,32 +489,368 @@ export const projects = [
     technologies: [
       {
         title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Node.js",
-        Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Express",
-        Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-      },
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: 2 }} />,
-      },
-      {
-        title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
         title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
       },
       {
-        title: "Firebase",
-        Icon: <IconSi.SiFirebase style={{ scale: 2 }} />,
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Crypto Risk Landing",
+    subtitle: "Landing page",
+    image: {
+      src: "/images/works/cryptorisk.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.cryptorisk.club/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Bootstrap",
+        Icon: <IconSi.SiBootstrap style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Crypto Risk Dashboard",
+    subtitle: "Dapp",
+    image: {
+      src: "/images/works/cryptoriskdapp.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://dapp.cryptorisk.club/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Crypto Risk Admin Panel",
+    subtitle: "Landing page",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Movie App",
+    subtitle: "Landing page",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Chat App",
+    subtitle: "Chat aplication",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "The Cat API",
+    subtitle: "Landing page",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "ToDo list app",
+    subtitle: "SPA",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
+    ],
+    info: {
+      text: "blackfrida-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Weather App",
+    subtitle: "SPA",
+    image: {
+      src: "/images/works/blackfrida3.png",
+      alt: "",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.blackfrida.com.mx/",
+    },
+    technologies: [
+      {
+        title: "Javascript",
+        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Figma",
+        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+      },      
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      }
     ],
     info: {
       text: "blackfrida-description",

@@ -35,6 +35,14 @@ export const expertiseData = [
     Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
   },
   {
+    title: "JWT",
+    Icon: <IconSi.SiJsonwebtokens style={{ scale: 2 }} />,
+  },
+  {
+    title: "Socket.io",
+    Icon: <IconSi.SiSocketdotio style={{ scale: 2 }} />,
+  },
+  {
     title: "Python",
     Icon: <IconSi.SiPython style={{ scale: 2 }} />,
   },
@@ -73,6 +81,10 @@ export const expertiseData = [
   {
     title: "PostgreSQL",
     Icon: <IconSi.SiPostgresql style={{ scale: 2 }} />,
+  },
+  {
+    title: "MySQL",
+    Icon: <IconSi.SiMysql style={{ scale: 2 }} />,
   },
   {
     title: "POO",
@@ -115,10 +127,13 @@ export const expertiseData = [
     Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
   },
   {
+    title: "Tailwind CSS",
+    Icon: <IconSi.SiTailwindcss style={{ scale: 1.8 }} />,
+  },
+  {
     title: "Insomnia",
     Icon: <IconSi.SiInsomnia style={{ scale: 1.8 }} />,
   },
-  
   {
     title: "Figma",
     Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
