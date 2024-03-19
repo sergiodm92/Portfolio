@@ -1,12 +1,6 @@
-import { AiFillCodeSandboxCircle } from "react-icons/ai";
-import { BsFiletypeJson } from "react-icons/bs";
 import { AiFillApi } from "react-icons/ai";
 import * as IconSi from "react-icons/si";
-import * as Icon from "react-feather";
-import { DiMongodb } from "react-icons/di";
-import { BsDisplay } from "react-icons/bs";
-import { TbBrandNextjs } from "react-icons/tb";
-import { BiServer } from "react-icons/bi";
+
 import { GrReactjs } from "react-icons/gr";
 
 const scale_1 = 1.2
@@ -685,7 +679,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "movie-app-description",
     },
     carousel: {
       positionImage: "",
@@ -727,14 +721,14 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "chat-app-description",
     },
     carousel: {
       positionImage: "",
     },
   },
   {
-    title: "The Cat API",
+    title: "The Cat App",
     subtitle: "Landing page",
     image: {
       src: "/images/works/blackfrida3.png",
@@ -769,7 +763,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "the-cat-description",
     },
     carousel: {
       positionImage: "",
@@ -811,7 +805,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "todo-list-description",
     },
     carousel: {
       positionImage: "",
@@ -853,7 +847,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "weather-app-description",
     },
     carousel: {
       positionImage: "",
