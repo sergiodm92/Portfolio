@@ -1,6 +1,6 @@
-import { AiFillCodeSandboxCircle } from "react-icons/ai"; 
-import { BsFiletypeJson } from "react-icons/bs"; 
-import { AiFillApi } from "react-icons/ai"; 
+import { AiFillCodeSandboxCircle } from "react-icons/ai";
+import { BsFiletypeJson } from "react-icons/bs";
+import { AiFillApi } from "react-icons/ai";
 import * as IconSi from "react-icons/si";
 import * as Icon from "react-feather";
 import { DiMongodb } from "react-icons/di";
@@ -19,28 +19,29 @@ export const expertiseData = [
     Icon: <BiServer style={{ scale: 1.6 }} />,
   },
   {
+    title: "Api REST",
+    Icon: <AiFillApi style={{ scale: 2 }} />,
+  },
+
+  {
+    title: "POO",
+    Icon: <AiFillCodeSandboxCircle style={{ scale: 1.8 }} />,
+  },
+  {
+    title: "HTML5",
+    Icon: <IconSi.SiHtml5 style={{ scale: 2 }} />,
+  },
+  {
+    title: "CSS3",
+    Icon: <IconSi.SiCss3 style={{ scale: 1.8 }} />,
+  },
+  {
     title: "Javascript",
     Icon: <IconSi.SiJavascript style={{ scale: 1.6 }} />,
   },
   {
     title: "Typescript",
     Icon: <IconSi.SiTypescript style={{ scale: 1.6 }} />,
-  },
-  {
-    title: "Node.js",
-    Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
-  },
-  {
-    title: "Express",
-    Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
-  },
-  {
-    title: "JWT",
-    Icon: <IconSi.SiJsonwebtokens style={{ scale: 2 }} />,
-  },
-  {
-    title: "Socket.io",
-    Icon: <IconSi.SiSocketdotio style={{ scale: 2 }} />,
   },
   {
     title: "Python",
@@ -51,6 +52,22 @@ export const expertiseData = [
     Icon: <IconSi.SiFastapi style={{ scale: 2 }} />,
   },
   {
+    title: "Node.js",
+    Icon: <IconSi.SiNodedotjs style={{ scale: 2 }} />,
+  },
+  {
+    title: "Express",
+    Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+  },
+  {
+    title: "Sequelize",
+    Icon: <IconSi.SiSequelize style={{ scale: 2 }} />,
+  },
+  {
+    title: "Nest.js",
+    Icon: <IconSi.SiNestjs style={{ scale: 2 }} />,
+  },
+  {
     title: "React",
     Icon: <GrReactjs style={{ scale: 2 }} />,
   },
@@ -59,16 +76,24 @@ export const expertiseData = [
     Icon: <TbBrandNextjs style={{ scale: 2 }} />,
   },
   {
-    title: "Nest.js",
-    Icon: <IconSi.SiNestjs style={{ scale: 2 }} />,
+    title: "Redux",
+    Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
   },
   {
-    title: "JSON",
-    Icon: <BsFiletypeJson  style={{ scale: 2 }} />,
+    title: "React-Query",
+    Icon: <IconSi.SiReactquery style={{ scale: 1.8 }} />,
   },
   {
-    title: "Api REST",
-    Icon: <AiFillApi style={{ scale: 2 }} />,
+    title: "Bootstrap",
+    Icon: <IconSi.SiBootstrap style={{ scale: 2 }} />,
+  },
+  {
+    title: "Tailwind CSS",
+    Icon: <IconSi.SiTailwindcss style={{ scale: 1.8 }} />,
+  },
+  {
+    title: "I18Next",
+    Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
   },
   {
     title: "MongoDB",
@@ -87,8 +112,8 @@ export const expertiseData = [
     Icon: <IconSi.SiMysql style={{ scale: 2 }} />,
   },
   {
-    title: "POO",
-    Icon: <AiFillCodeSandboxCircle style={{ scale: 1.8 }} />,
+    title: "Socket.io",
+    Icon: <IconSi.SiSocketdotio style={{ scale: 2 }} />,
   },
   {
     title: "Git",
@@ -97,46 +122,6 @@ export const expertiseData = [
   {
     title: "GitHub",
     Icon: <IconSi.SiGithub style={{ scale: 2 }} />,
-  },
-  {
-    title: "HTML5",
-    Icon: <IconSi.SiHtml5 style={{ scale: 2 }} />,
-  },
-  {
-    title: "CSS3",
-    Icon: <IconSi.SiCss3 style={{ scale: 1.8 }} />,
-  },
-  {
-    title: "Sequelize",
-    Icon: <IconSi.SiSequelize style={{ scale: 2 }} />,
-  },
-  {
-    title: "Bootstrap",
-    Icon: <IconSi.SiBootstrap style={{ scale: 2 }} />,
-  },
-  {
-    title: "Redux",
-    Icon: <IconSi.SiRedux style={{ scale: 2 }} />,
-  },
-  {
-    title: "React-Query",
-    Icon: <IconSi.SiReactquery style={{ scale: 1.8 }} />,
-  },
-  {
-    title: "I18Next",
-    Icon: <IconSi.SiI18Next style={{ scale: 1.8 }} />,
-  },
-  {
-    title: "Tailwind CSS",
-    Icon: <IconSi.SiTailwindcss style={{ scale: 1.8 }} />,
-  },
-  {
-    title: "Insomnia",
-    Icon: <IconSi.SiInsomnia style={{ scale: 1.8 }} />,
-  },
-  {
-    title: "Figma",
-    Icon: <IconSi.SiFigma style={{ scale: 1.8 }} />,
   },
 ];
 export const servicesData = [
