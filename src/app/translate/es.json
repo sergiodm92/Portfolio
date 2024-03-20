@@ -66,6 +66,10 @@
     "branak": "Colaboré en el desarrollo y solución de problemas de una plataforma para la enseñanza de inglés conocida como Branak.",
     "globalLogic": "Me desempeñé en labores de mantenimiento para diversos clientes, resolviendo problemas tanto en el backend como en el frontend."
 },
+"weather-app-description": "Aplicaión realizada con fines educativos que muestra el cliima de diferentes paises y ciudades utilizando una API externa",
+"the-cat-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de gatos",
+"chat-app-description": "Aplicaión realizada con fines educativos, de un chat en vivo para utilizar la tecnologia de web socket",
+"movie-app-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de películas",
 "Message": "Mensaje",
 "Name": "Nombre",
 "Email": "Email",
