@@ -66,10 +66,6 @@
     "branak": "Colaboré en el desarrollo y solución de problemas de una plataforma para la enseñanza de inglés conocida como Branak.",
     "globalLogic": "Me desempeñé en labores de mantenimiento para diversos clientes, resolviendo problemas tanto en el backend como en el frontend."
 },
-"weather-app-description": "Aplicaión realizada con fines educativos que muestra el cliima de diferentes paises y ciudades utilizando una API externa",
-"the-cat-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de gatos",
-"chat-app-description": "Aplicaión realizada con fines educativos, de un chat en vivo para utilizar la tecnologia de web socket",
-"movie-app-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de películas",
 "Message": "Mensaje",
 "Name": "Nombre",
 "Email": "Email",
@@ -81,8 +77,14 @@
 "norte-gestion-description":"Es una Aplicación web que ofrece una solución integral para la gestión eficiente de servicios funerarios. Permite administrar la adquisición de ataúdes y otros productos relacionados, simplificando el proceso de compra. Además, facilita la creación de solicitudes de siniestro para cada servicio prestado, incluyendo información detallada como placas y datos relevantes. La aplicación ofrece la capacidad de enviar estas solicitudes para su verificación, asegurándose de que estén correctas antes de la entrega al cementerio correspondiente. Asimismo, proporciona una visión en tiempo real del stock disponible en cada sucursal, permitiendo un control preciso de los recursos.",
 "invitation-description":"Invitaciones digitales para todo tipo de eventos. Se pueden enviar por whatsapp y son personalizadas. Permiten confirmar asistencia, colocar una fecha limite para confirmar, ver quienes confirmaron y quienes no, y descargar el pdf de la lista de invitados confirmados.",
 "business-shop-description":"Página web de presentación de BusinessShop, una empresa que brinda un sistema de pagos a traves de criptoactivos, con su propia blockchain.",
-"bspay-description": "",
-"bspbroker-description": "",
+"bspay-description": "Pagina web de presentación de BsPay, aplicación que facilita al usuario compra y venta de activos digitales, incluidos los activos que pertenecen al ecosistema BSP.",
+"bspbroker-description": "Pagina web de presentación de BsBroker, broker en el cual el usuario puede hacer trading en activos digitales, forex, indices, materias primas, futuros, entre otros.",
 "monbasa-description": "Página web de presentación de MonBasa, una cantera mexicana líder en trituración y transporte de piedra.",
-"blackfrida-description":"Página web de presentación de Blackfrida."
+"blackfrida-description":"Página web de presentación de Blackfrida, una empresa ignovadora de diseño en la ciudad de Mexico.",
+"weather-app-description": "Aplicaión realizada con fines educativos que muestra el cliima de diferentes paises y ciudades utilizando una API externa",
+"the-cat-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de gatos",
+"chat-app-description": "Aplicaión realizada con fines educativos, sobre un chat en vivo para utilizar la tecnologia de web socket",
+"to-do-list-description": "Aplicación realizada con fines educativos, que permite al usuario crearse una cuenta y añadir tareas a una lista de tareas, ademas puede editarlas, marcarlas como terminadas y eliminarlas",
+"movie-app-description": "Aplicaión realizada con fines educativos que utiliza una API externa y renderiza cards de películas"
+
 }

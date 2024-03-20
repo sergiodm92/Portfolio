@@ -805,7 +805,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "todo-list-description",
+      text: "to-do-list-description",
     },
     carousel: {
       positionImage: "",
