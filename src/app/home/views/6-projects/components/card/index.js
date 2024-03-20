@@ -5,17 +5,22 @@ import Image from "next/image";
 import * as IconSi from "react-icons/si";
 import { useTranslation } from "react-i18next";
 
-export const CardProject = ({ project, handleCarousel, setProject, setIsOpenInfo }) => {
+export const CardProject = ({
+  project,
+  handleCarousel,
+  setProject,
+  setIsOpenInfo,
+}) => {
   const { t } = useTranslation();
 
   const handleInfo = () => {
-    setProject(project)
-    setIsOpenInfo(true)
+    setProject(project);
+    setIsOpenInfo(true);
     return;
   };
 
   return (
-    <div  className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
+    <div className="relative group overflow-hidden rounded-lg shadow shadow-slate-200 dark:shadow-gray-800">
       <Image
         height={0}
         width={0}
@@ -35,13 +40,15 @@ export const CardProject = ({ project, handleCarousel, setProject, setIsOpenInfo
         <span className="block text-sm text-slate-400">{project.subtitle}</span>
       </div>
       <div className="absolute z-10 opacity-0 group-hover:opacity-100 top-1/2 -translate-y-1/2 right-0 left-0 mx-auto text-center transition-all duration-500">
-        <Link
-          href="#"
-          onClick={() => handleCarousel(project.carousel.positionImage)}
-          className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"
-        >
-          <Unicons.UilCamera width={16} />
-        </Link>
+        {project.carousel.positionImage ? (
+          <Link
+            href="#"
+            onClick={() => handleCarousel(project.carousel.positionImage)}
+            className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"
+          >
+            <Unicons.UilCamera width={16} />
+          </Link>
+        ) : null}
         {project.youtube.link ? (
           <Link
             href={project.youtube.link}

@@ -643,214 +643,214 @@ export const projects = [
       positionImage: "",
     },
   },
-  {
-    title: "Movie App",
-    subtitle: "Landing page",
-    image: {
-      src: "/images/works/blackfrida3.png",
-      alt: "",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://www.blackfrida.com.mx/",
-    },
-    technologies: [
-      {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
-      },
-      {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
-      },      
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      }
-    ],
-    info: {
-      text: "movie-app-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
-  {
-    title: "Chat App",
-    subtitle: "Chat aplication",
-    image: {
-      src: "/images/works/blackfrida3.png",
-      alt: "",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://www.blackfrida.com.mx/",
-    },
-    technologies: [
-      {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
-      },
-      {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
-      },      
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      }
-    ],
-    info: {
-      text: "chat-app-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
-  {
-    title: "The Cat App",
-    subtitle: "Landing page",
-    image: {
-      src: "/images/works/blackfrida3.png",
-      alt: "",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://www.blackfrida.com.mx/",
-    },
-    technologies: [
-      {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
-      },
-      {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
-      },      
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      }
-    ],
-    info: {
-      text: "the-cat-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
-  {
-    title: "ToDo list app",
-    subtitle: "SPA",
-    image: {
-      src: "/images/works/blackfrida3.png",
-      alt: "",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://www.blackfrida.com.mx/",
-    },
-    technologies: [
-      {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
-      },
-      {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
-      },      
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      }
-    ],
-    info: {
-      text: "to-do-list-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
-  {
-    title: "Weather App",
-    subtitle: "SPA",
-    image: {
-      src: "/images/works/blackfrida3.png",
-      alt: "",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://www.blackfrida.com.mx/",
-    },
-    technologies: [
-      {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
-      },
-      {
-        title: "Figma",
-        Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
-      },      
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      }
-    ],
-    info: {
-      text: "weather-app-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
+  // {
+  //   title: "Movie App",
+  //   subtitle: "Landing page",
+  //   image: {
+  //     src: "/images/works/blackfrida3.png",
+  //     alt: "",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://www.blackfrida.com.mx/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "Javascript",
+  //       Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <GrReactjs style={{ scale: scale_1}} />,
+  //     },
+  //     {
+  //       title: "Figma",
+  //       Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+  //     },      
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     }
+  //   ],
+  //   info: {
+  //     text: "movie-app-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
+  // {
+  //   title: "Chat App",
+  //   subtitle: "Chat aplication",
+  //   image: {
+  //     src: "/images/works/blackfrida3.png",
+  //     alt: "",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://www.blackfrida.com.mx/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "Javascript",
+  //       Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <GrReactjs style={{ scale: scale_1}} />,
+  //     },
+  //     {
+  //       title: "Figma",
+  //       Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+  //     },      
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     }
+  //   ],
+  //   info: {
+  //     text: "chat-app-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
+  // {
+  //   title: "The Cat App",
+  //   subtitle: "Landing page",
+  //   image: {
+  //     src: "/images/works/blackfrida3.png",
+  //     alt: "",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://www.blackfrida.com.mx/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "Javascript",
+  //       Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <GrReactjs style={{ scale: scale_1}} />,
+  //     },
+  //     {
+  //       title: "Figma",
+  //       Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+  //     },      
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     }
+  //   ],
+  //   info: {
+  //     text: "the-cat-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
+  // {
+  //   title: "ToDo list app",
+  //   subtitle: "SPA",
+  //   image: {
+  //     src: "/images/works/blackfrida3.png",
+  //     alt: "",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://www.blackfrida.com.mx/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "Javascript",
+  //       Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <GrReactjs style={{ scale: scale_1}} />,
+  //     },
+  //     {
+  //       title: "Figma",
+  //       Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+  //     },      
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     }
+  //   ],
+  //   info: {
+  //     text: "to-do-list-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
+  // {
+  //   title: "Weather App",
+  //   subtitle: "SPA",
+  //   image: {
+  //     src: "/images/works/blackfrida3.png",
+  //     alt: "",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://www.blackfrida.com.mx/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "Javascript",
+  //       Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <GrReactjs style={{ scale: scale_1}} />,
+  //     },
+  //     {
+  //       title: "Figma",
+  //       Icon: <IconSi.SiFigma style={{ scale: scale_1 }} />,
+  //     },      
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     }
+  //   ],
+  //   info: {
+  //     text: "weather-app-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
 ];
