@@ -7,6 +7,7 @@ import { useTranslation } from "react-i18next";
 import { projects } from "./data";
 import { CardProject } from "./components/card";
 import { Modal } from "./components/modal";
+import ModalVideo from "react-modal-video";
 
 export const Projects = () => {
   const [photoIndex, setActiveIndex] = useState(0);
@@ -14,7 +15,9 @@ export const Projects = () => {
   const [isOpenInfo, setIsOpenInfo] = useState(false);
   const [project, setProject] = useState({});
   const [projectPos, setProjectPos] = useState({});
-  
+  const [isOpenVideo, setIsOpenVideo] = useState(false);
+  const [videoId, setVideoId] = useState("");
+
   const { t } = useTranslation();
 
   const handleCLick = (index) => {
@@ -32,13 +35,12 @@ export const Projects = () => {
   const handleCarousel = () => {
     return;
   };
- 
 
   //My Work & Projects
   return (
     <>
       <section className="relative md:py-24 py-16" id="project">
-       {isOpenInfo && <Modal setIsOpen={setIsOpenInfo} project={project}/>}
+        {isOpenInfo && <Modal setIsOpen={setIsOpenInfo} project={project} />}
         <div className="container">
           <div className="grid grid-cols-1 pb-8 text-center">
             <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
@@ -55,8 +57,10 @@ export const Projects = () => {
                   key={"project number " + index}
                   project={project}
                   handleCarousel={handleCarousel}
-                  setProject = {setProject}
-                  setIsOpenInfo = {setIsOpenInfo}
+                  setProject={setProject}
+                  setIsOpenInfo={setIsOpenInfo}
+                  setIsOpenVideo={setIsOpenVideo}
+                  setVideoId={setVideoId}
                 />
               );
             })}
@@ -77,6 +81,14 @@ export const Projects = () => {
           }
         />
       )}
+
+      <ModalVideo
+        channel="youtube"
+        autoplay
+        isOpen={isOpenVideo}
+        videoId={videoId}
+        onClose={() => setIsOpenVideo(false)}
+      />
     </>
   );
 };

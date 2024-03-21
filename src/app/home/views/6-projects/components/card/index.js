@@ -10,12 +10,20 @@ export const CardProject = ({
   handleCarousel,
   setProject,
   setIsOpenInfo,
+  setIsOpenVideo,
+  setVideoId,
 }) => {
   const { t } = useTranslation();
 
   const handleInfo = () => {
     setProject(project);
     setIsOpenInfo(true);
+    return;
+  };
+
+  const handleVideo = (videoId) => {
+    setVideoId(videoId);
+    setIsOpenVideo(true);
     return;
   };
 
@@ -50,12 +58,12 @@ export const CardProject = ({
           </Link>
         ) : null}
         {project.youtube.link ? (
-          <Link
-            href={project.youtube.link}
+          <div
+            onClick={() => handleVideo(project.youtube.link)}
             className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white btn-icon rounded-full lightbox"
           >
             <IconSi.SiYoutube width={16} />
-          </Link>
+          </div>
         ) : null}
         {project.website.link ? (
           <Link

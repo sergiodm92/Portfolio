@@ -1,3 +1,5 @@
+"use client"
+import { useState } from "react";
 import {
   Hero,
   AboutUs,
@@ -11,6 +13,7 @@ import {
 } from "../views";
 
 const HomeContainer = () => {
+
   return (
     <main>
       <Hero />
@@ -22,6 +25,7 @@ const HomeContainer = () => {
       {/* <Clients /> */}
       {/* <Blogs /> */}
       <Contact />
+
     </main>
   );
 };

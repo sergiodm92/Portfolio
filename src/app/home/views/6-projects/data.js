@@ -14,7 +14,7 @@ export const projects = [
       alt: "Don alberto gestión image",
     },
     youtube: {
-      link: "https://www.youtube.com/watch?v=Xgg6sWChzWs",
+      link: "Xgg6sWChzWs",
     },
     website: {
       link: "",
