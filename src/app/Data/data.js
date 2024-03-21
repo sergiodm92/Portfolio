@@ -84,6 +84,10 @@ export const expertiseData = [
     Icon: <IconSi.SiReactquery style={{ scale: 1.8 }} />,
   },
   {
+    title: "Material-UI",
+    Icon: <IconSi.SiMui style={{ scale: 1.8 }} />,
+  },
+  {
     title: "Bootstrap",
     Icon: <IconSi.SiBootstrap style={{ scale: 2 }} />,
   },

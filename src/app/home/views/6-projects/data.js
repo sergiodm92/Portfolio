@@ -1,6 +1,6 @@
 import { AiFillApi } from "react-icons/ai";
 import * as IconSi from "react-icons/si";
-
+import { DiMongodb } from "react-icons/di";
 import { GrReactjs } from "react-icons/gr";
 
 const scale_1 = 1.2
@@ -37,7 +37,7 @@ export const projects = [
       },
       {
         title: "React",
-        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+        Icon: <IconSi.SiReact style={{ scale: scale_1 }} />,
       },
       {
         title: "Redux",
@@ -80,7 +80,7 @@ export const projects = [
       alt: "",
     },
     youtube: {
-      link: "https://www.youtube.com/watch?v=Xgg6sWChzWs",
+      link: "",
     },
     website: {
       link: "",
@@ -95,7 +95,7 @@ export const projects = [
       },
       {
         title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
@@ -158,7 +158,7 @@ export const projects = [
       },
       {
         title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1}} />,
       },
       {
         title: "HTML5",
@@ -220,7 +220,7 @@ export const projects = [
       },
       {
         title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1}} />,
       },
       {
         title: "Redux",
@@ -255,10 +255,10 @@ export const projects = [
     },
   },
   {
-    title: "Business Shop",
-    subtitle: "Admin Panel",
+    title: "Business Shop Admin Panel",
+    subtitle: "Dashboard",
     image: {
-      src: "/images/works/bsp1.png",
+      src: "/images/works/adminpanel.png",
       alt: "",
     },
     youtube: {
@@ -269,20 +269,36 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
         title: "Next.js",
         Icon: <GrReactjs style={{ scale: scale_1}} />,
       },
       {
-        title: "Redux",
-        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+        title: "Material-UI",
+        Icon: <IconSi.SiMui style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: scale_1 }} />,
       },
       {
         title: "React-Query",
         Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Nest.js",
+        Icon: <IconSi.SiNestjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "MongoDB",
+        Icon: <IconSi.SiMongodb style={{ scale: scale_1 }} />,
       },
       {
         title: "Figma",
@@ -295,11 +311,7 @@ export const projects = [
       {
         title: "CSS3",
         Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Bootstrap",
-        Icon: <IconSi.SiBootstrap style={{ scale: scale_1 }} />,
-      },
+      }
     ],
     info: {
       text: "business-shop-admin-panel-description",
@@ -578,8 +590,24 @@ export const projects = [
         Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
       },
       {
-        title: "Next.js",
-        Icon: <GrReactjs style={{ scale: scale_1}} />,
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Bootstrap",
+        Icon: <IconSi.SiBootstrap style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
       },
       {
         title: "Figma",
@@ -603,9 +631,9 @@ export const projects = [
   },
   {
     title: "Crypto Risk Admin Panel",
-    subtitle: "Landing page",
+    subtitle: "Dashboard",
     image: {
-      src: "/images/works/blackfrida3.png",
+      src: "/images/works/adminpanel.png",
       alt: "",
     },
     youtube: {
@@ -616,12 +644,36 @@ export const projects = [
     },
     technologies: [
       {
-        title: "Javascript",
-        Icon: <IconSi.SiJavascript style={{ scale: scale_1 }} />,
+        title: "Typescript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
       },
       {
         title: "Next.js",
         Icon: <GrReactjs style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Material-UI",
+        Icon: <IconSi.SiMui style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "React-Query",
+        Icon: <IconSi.SiReactquery style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Redux",
+        Icon: <IconSi.SiRedux style={{ scale: scale_1}} />,
+      },
+      {
+        title: "Nest.js",
+        Icon: <IconSi.SiNestjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "MongoDB",
+        Icon: <DiMongodb style={{ scale: scale_1 }} />,
       },
       {
         title: "Figma",
