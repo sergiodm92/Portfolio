@@ -265,7 +265,7 @@ export const projects = [
       link: "",
     },
     website: {
-      link: "https://www.businessshop.ai",
+      link: "",
     },
     technologies: [
       {
@@ -302,7 +302,7 @@ export const projects = [
       },
     ],
     info: {
-      text: "business-shop-description",
+      text: "business-shop-admin-panel-description",
     },
     carousel: {
       positionImage: "",
@@ -553,7 +553,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "crypto-risk-landing-description",
     },
     carousel: {
       positionImage: "",
@@ -595,7 +595,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "crypto-risk-dapp-description",
     },
     carousel: {
       positionImage: "",
@@ -612,7 +612,7 @@ export const projects = [
       link: "",
     },
     website: {
-      link: "https://www.blackfrida.com.mx/",
+      link: "",
     },
     technologies: [
       {
@@ -637,7 +637,7 @@ export const projects = [
       }
     ],
     info: {
-      text: "blackfrida-description",
+      text: "crypto-risk-admin-panel-description",
     },
     carousel: {
       positionImage: "",
