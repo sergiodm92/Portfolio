@@ -1,5 +1,5 @@
 "use client"
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import {
   Hero,
   AboutUs,
@@ -14,18 +14,22 @@ import {
 
 const HomeContainer = () => {
 
+
   return (
     <main>
-      <Hero />
-      <AboutUs />
-      <Services />
-      <Banner />
-      <Experience />
-      <Projects />
-      {/* <Clients /> */}
-      {/* <Blogs /> */}
-      <Contact />
 
+        <>
+          <Hero />
+          <AboutUs />
+          <Services />
+          <Banner />
+          <Experience />
+          <Projects />
+          {/* <Clients /> */}
+          {/* <Blogs /> */}
+          <Contact />
+        </>
+      
     </main>
   );
 };

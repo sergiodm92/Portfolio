@@ -1,5 +1,5 @@
-"use client"
-import React, { useState } from "react";
+"use client";
+import React, { useEffect, useState } from "react";
 import { Link as Link1 } from "react-scroll";
 import { TypeAnimation } from "react-type-animation";
 import CountUp from "react-countup";
@@ -9,10 +9,13 @@ import Link from "next/link";
 
 export const Hero = () => {
   const { t } = useTranslation();
+
   const [language, setLanguage] = useState("es");
-  if (localStorage.getItem("language") !== language) {
-    setLanguage(localStorage.getItem("language"));
-  }
+  useEffect(() => {
+    if (localStorage.getItem("language") !== language) {
+      setLanguage(localStorage.getItem("language"));
+    }
+  }, [language]);
   return (
     <>
       <section
@@ -60,13 +63,15 @@ export const Hero = () => {
                 >
                   {t("hire_me")}
                 </Link1>
-                  <Link
-                    href={language === "es" ?"/pdfs/cv.pdf":"/pdfs/cvenglish.pdf"}
-                    target="_blank"
-                    className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"
-                  >
-                    {t("download_cv")}
-                  </Link>
+                <Link
+                  href={
+                    language === "es" ? "/pdfs/cv.pdf" : "/pdfs/cvenglish.pdf"
+                  }
+                  target="_blank"
+                  className="btn bg-amber-500/10 hover:bg-amber-500 border-amber-500/10 hover:border-amber-500 text-amber-500 hover:text-white rounded-md ms-1"
+                >
+                  {t("download_cv")}
+                </Link>
               </div>
             </div>
 
@@ -74,9 +79,12 @@ export const Hero = () => {
               <Image
                 height={0}
                 width={0}
-                
                 sizes="100vw"
-                style={{ height: "auto", width: "100%", aspectRatio:"516/535" }}
+                style={{
+                  height: "auto",
+                  width: "100%",
+                  aspectRatio: "516/535",
+                }}
                 src="/images/avatar.png"
                 alt=""
               />
@@ -118,7 +126,4 @@ export const Hero = () => {
       </div>
     </>
   );
-}
-
-
-
+};

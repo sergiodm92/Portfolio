@@ -7,6 +7,7 @@ import i18n from "../../translate/i18n";
 
 export default function Switcher() {
   const [scrollToTops, setScrollToTops] = useState(false);
+  const [language, setLanguage] = useState("");
   useEffect(() => {
     if (typeof window !== "undefined") {
       window.addEventListener("scroll", () => {
@@ -21,9 +22,14 @@ export default function Switcher() {
       smooth: true,
     });
   };
+  useEffect(() => {
+    if (language) {
+      localStorage.setItem("language", language);
+    }
+  }, [language]);
   const changeLanguage = () => {
     const newLanguage = i18n.language === "es" ? "en" : "es";
-    localStorage.setItem("language", newLanguage);
+    setLanguage(newLanguage);
     i18n.changeLanguage(newLanguage);
   };
 
@@ -49,7 +55,7 @@ export default function Switcher() {
   }
   return (
     <>
-      <div style={{position: "fixed", top:"5rem", right:"0"}}>
+      <div style={{ position: "fixed", top: "5rem", right: "0" }}>
         <div className="flex">
           <span className="relative inline-block rotate-90">
             <input
