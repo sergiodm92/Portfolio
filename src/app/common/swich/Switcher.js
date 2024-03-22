@@ -49,7 +49,7 @@ export default function Switcher() {
   }
   return (
     <>
-      <div className="fixed top-1/4 -right-3 z-50 ">
+      <div style={{position: "fixed", top:"5rem", right:"0"}}>
         <div className="flex">
           <span className="relative inline-block rotate-90">
             <input
@@ -98,23 +98,6 @@ export default function Switcher() {
             </label>
           </span>
         </div>
-      </div>
-
-      <div className="fixed top-[40%] -right-3 z-50">
-        <Link href="#" id="switchRtl" className="cursor-pointer">
-          <span
-            className="py-1 px-3 relative inline-block rounded-t-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow dark:shadow-gray-800 font-semibold rtl:block ltr:hidden"
-            onClick={(event) => changeMode("layout", event)}
-          >
-            LTR
-          </span>
-          <span
-            className="py-1 px-3 relative inline-block rounded-t-md -rotate-90 bg-white dark:bg-slate-900 shadow-md dark:shadow dark:shadow-gray-800 font-semibold ltr:block rtl:hidden"
-            onClick={(event) => changeMode("layout", event)}
-          >
-            RTL
-          </span>
-        </Link>
       </div>
 
       <Link

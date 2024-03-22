@@ -1,13 +1,12 @@
-"use client"
+"use client";
 import React, { useEffect, useState } from "react";
 import { Link as Link1 } from "react-scroll";
-import { useTranslation } from 'react-i18next';
-
+import { useTranslation } from "react-i18next";
 
 export default function Navbar() {
-
   let [stickyNavbar, setstickyNavbar] = useState(false);
-  const {t} = useTranslation();
+  const [isOpenMobile, setIsOpenMobile] = useState(false);
+  const { t } = useTranslation();
 
   useEffect(() => {
     if (typeof window !== "undefined") {
@@ -28,41 +27,34 @@ export default function Navbar() {
         </Link1>
 
         <div className="nav-icons flex items-center lg_992:order-2 ms-auto md:ms-8">
-          {/* <!-- Navbar Button --> */}
-          {/* <ul className="list-none menu-social mb-0">
-                    <li className="inline-flex">
-                        <Link1 href="" className="ms-1">
-                            <span className="login-btn-primary"><span className="btn btn-icon btn-sm rounded-full bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white"><Unicons.UilDribbble width={16}/></span></span>
-                            <span className="login-btn-light"><span className="btn btn-icon btn-sm rounded-full bg-gray-50 hover:bg-gray-200 dark:bg-slate-900 dark:hover:bg-gray-700 hover:border-gray-100 dark:border-gray-700 dark:hover:border-gray-700"><Unicons.UilDribbble width={16}/></span></span>
-                        </Link1>
-                        <Link1 href="" className="ms-1">
-                            <span className="login-btn-primary "><span className="btn btn-icon btn-sm rounded-full bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white"><Unicons.UilBehance width={16}/></span></span>
-                            <span className="login-btn-light "><span className="btn btn-icon btn-sm rounded-full bg-gray-50 hover:bg-gray-200 dark:bg-slate-900 dark:hover:bg-gray-700 hover:border-gray-100 dark:border-gray-700 dark:hover:border-gray-700"><Unicons.UilBehance width={16}/></span></span>
-                        </Link1>
-                        <Link1 href="" className="ms-1">
-                            <span className="login-btn-primary"><span className="btn btn-icon btn-sm rounded-full bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white"><Unicons.UilInstagram width={16}/></span></span>
-                            <span className="login-btn-light"><span className="btn btn-icon btn-sm rounded-full bg-gray-50 hover:bg-gray-200 dark:bg-slate-900 dark:hover:bg-gray-700 hover:border-gray-100 dark:border-gray-700 dark:hover:border-gray-700"><Unicons.UilInstagram width={16}/></span></span>
-                        </Link1>
-                    </li>
-                </ul> */}
-          {/* <!-- Navbar Collapse Manu Button --> */}
-          <button
-            data-collapse="menu-collapse"
-            type="button"
-            className="collapse-btn inline-flex items-center ms-2 text-dark dark:text-white lg_992:hidden"
-            aria-controls="menu-collapse"
-            aria-expanded="false"
-          >
-            <span className="sr-only">Navigation Menu</span>
-            <i className="mdi mdi-menu text-[24px]"></i>
-          </button>
+          {!isOpenMobile && (
+            <button
+              data-collapse="menu-collapse"
+              type="button"
+              className="collapse-btn inline-flex items-center ms-2 text-dark dark:text-white lg_992:hidden"
+              aria-controls="menu-collapse"
+              aria-expanded="false"
+              onClick={() => setIsOpenMobile(true)}
+            >
+              <span className="sr-only">Navigation Menu</span>
+              <i className="mdi mdi-menu text-[24px]"></i>
+            </button>
+          )}
         </div>
 
         {/* <!-- Navbar Manu --> */}
         <div
-          className="navigation lg_992:order-1 lg_992:flex hidden ms-auto"
+          className={
+            isOpenMobile
+              ? "navbarMenuMobile"
+              : "navigation lg_992:order-1 lg_992:flex hidden ms-auto"
+          }
           id="menu-collapse"
         >
+          <div
+            className={isOpenMobile && "navbarMobileClose"}
+            onClick={() => setIsOpenMobile(false)}
+          />
           <ul className="navbar-nav" id="navbar-navlist">
             <li className="nav-item">
               <Link1
@@ -72,6 +64,7 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("home")}
               </Link1>
@@ -84,6 +77,7 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("about_me")}
               </Link1>
@@ -96,6 +90,7 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("services")}
               </Link1>
@@ -108,6 +103,7 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("experience")}
               </Link1>
@@ -120,22 +116,11 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("projects")}
               </Link1>
             </li>
-            {/* <li className="nav-item">
-              <Link1
-                to="blog"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-              >
-                {t("blog")}
-              </Link1>
-            </li> */}
             <li className="nav-item">
               <Link1
                 to="contact"
@@ -144,6 +129,7 @@ export default function Navbar() {
                 smooth={true}
                 duration={500}
                 className="nav-link"
+                onClick={() => setIsOpenMobile(false)}
               >
                 {t("contact")}
               </Link1>
