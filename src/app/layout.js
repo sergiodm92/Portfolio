@@ -5,6 +5,8 @@ import { Poppins } from "next/font/google";
 import { I18nextProvider } from "react-i18next";
 import i18n from "./translate/i18n";
 import { useEffect } from "react";
+import { Toaster } from "react-hot-toast";
+
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -35,6 +37,23 @@ export default function RootLayout({ children }) {
           href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
         />
         <I18nextProvider i18n={i18n}>
+        <Toaster
+            toastOptions={{
+              style: {
+                background: "#0f172a",
+                color: "#fff",
+                border: "1px solid #ffa80f",
+                padding: "1rem",
+              },
+              error: {
+                icon: "⚠️",
+              },
+              success: {
+                icon: "👏",
+              },
+              duration: 3000,
+            }}
+          />
           {children}
         </I18nextProvider>
       </body>

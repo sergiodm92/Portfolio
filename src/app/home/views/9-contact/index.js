@@ -6,6 +6,7 @@ import * as Yup from "yup";
 import * as Unicons from "@iconscout/react-unicons";
 import emailjs from "emailjs-com";
 import { useTranslation } from "react-i18next";
+import { toast } from "react-hot-toast";
 
 const validationSchema = Yup.object({
   name: Yup.string().required("Name is required"),
@@ -18,6 +19,7 @@ const validationSchema = Yup.object({
 
 export const Contact = () => {
   const { t } = useTranslation();
+  
 
   const initialValues = {
     name: "",
@@ -26,7 +28,6 @@ export const Contact = () => {
     message: "",
   };
   const onSubmit = async (values, { resetForm }) => {
-    console.log(values);
     const formElement = document.getElementById("tuFormularioId");
     emailjs
       .sendForm(
@@ -36,11 +37,14 @@ export const Contact = () => {
         "jR1VwP82rm0z07cZP"
       )
       .then((res) => {
-        console.log(res);
         if (res.status === 200) {
-          alert("mensaje enviado correctamente");
+          toast.success("Mensaje enviado correctamente");
         }
+      })
+      .catch(() => {
+        toast.error("Ocurrió un error inesperado");
       });
+    
     resetForm();
   };
 
