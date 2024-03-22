@@ -5,9 +5,6 @@ import { Poppins } from "next/font/google";
 import { I18nextProvider } from "react-i18next";
 import i18n from "./translate/i18n";
 import { useEffect } from "react";
-import Navbar from "./common/navbar/Navbar";
-import Switcher from "./common/swich/Switcher";
-import { Footer } from "./common/footer/Footer";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -38,10 +35,7 @@ export default function RootLayout({ children }) {
           href="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.6.0/slick-theme.min.css"
         />
         <I18nextProvider i18n={i18n}>
-          <Navbar />
           {children}
-          <Switcher />
-          <Footer />
         </I18nextProvider>
       </body>
     </html>
