@@ -55,8 +55,7 @@ export const Hero = () => {
                 </span>
               </h4>
               <p className="text-slate-400 max-w-xl">{t("hero_subtitle")}</p>
-
-              <div className="mt-6">
+              <div className="flex mt-6" style={{gap:"1rem"}} >
                 <Link1
                   href=""
                   className="btn bg-amber-500 hover:bg-amber-600 border-amber-500 hover:border-amber-600 text-white rounded-md"
@@ -74,7 +73,6 @@ export const Hero = () => {
                 </Link>
               </div>
             </div>
-
             <div className="relative">
               <Image
                 height={0}
@@ -88,7 +86,6 @@ export const Hero = () => {
                 src="/images/avatar.png"
                 alt=""
               />
-
               <div className="absolute lg:bottom-20 md:bottom-10 bottom-2 ltr:md:-left-5 ltr:left-2 rtl:md:-right-5 rtl:right-2 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                 <span className="text-3xl font-medium mb-0">
                   <span className="counter-value font-bold" data-target="125">
@@ -106,7 +103,6 @@ export const Hero = () => {
                   {t("projects_completed")}
                 </h6>
               </div>
-
               <div className="absolute lg:top-80 md:top-56 top-48 ltr:md:-right-0 ltr:right-2 rtl:md:-left-0 rtl:left-2 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                 <h6 className="font-semibold">Full Stack</h6>
                 <h6 className="text-sm text-slate-400 mt-1">

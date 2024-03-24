@@ -3124,7 +3124,7 @@ ul li:first-child{
 @keyframes circle7124 {
   0% {
     top: 60px;
-    height: 5px;
+    height: 10px;
     border-radius: 50px 50px 25px 25px;
     transform: scaleX(1.7);
   }
@@ -3142,7 +3142,7 @@ ul li:first-child{
 
 .circleLoader:nth-child(2) {
   left: 45%;
-  animation-delay: .2s;
+  animation-delay: .15s;
 }
 
 .circleLoader:nth-child(3) {

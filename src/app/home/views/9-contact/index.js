@@ -7,6 +7,7 @@ import * as Unicons from "@iconscout/react-unicons";
 import emailjs from "emailjs-com";
 import { useTranslation } from "react-i18next";
 import { toast } from "react-hot-toast";
+import styles from './styles.module.css'
 
 const validationSchema = Yup.object({
   name: Yup.string().required("Name is required"),
@@ -51,29 +52,20 @@ export const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative  md: py-16   bg-gray-50 dark:bg-slate-800 xs:py-0"
+      className="relative bg-gray-50 dark:bg-slate-800"
     >
-      <div className="container mt-0 md: mt-12">
-        <div className="grid grid-cols-1 pb-8 text-center">
-          <h1 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
-            {/* {t("contact_me")} */}
-          </h1>
-
-          <p className="text-slate-400 max-w-xl mx-auto text-[15px]">
-            {/* {t("contact_me_description")} */}
-          </p>
-        </div>
-        <div className="grid grid-cols-1 pb-8 text-center">
-          <h1 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+      <div className={`container ${styles.container}`}>
+        <div className={`grid grid-cols-1 text-center ${styles.titleContainer}`}>
+          <span className="  md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
             {t("contact_me")}
-          </h1>
+          </span>
 
           <p className="text-slate-400 max-w-xl mx-auto text-[15px]">
             {t("contact_me_description")}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 md:grid-cols-2 mt-16 items-center gap-[30px] md: py-16">
+        <div className="grid grid-cols-1 lg:grid-cols-12 md:grid-cols-2 items-center gap-[30px]">
           <div className="lg:col-span-8">
             <div className="p-6 rounded-md shadow bg-white dark:bg-slate-900">
               <Formik
