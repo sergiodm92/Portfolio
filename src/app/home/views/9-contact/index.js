@@ -51,7 +51,7 @@ export const Contact = () => {
   return (
     <section
       id="contact"
-      className="relative  md: py-16 bg-gray-50 dark:bg-slate-800 xs:py-0"
+      className="relative  md: py-16   bg-gray-50 dark:bg-slate-800 xs:py-0"
     >
       <div className="container mt-0 md: mt-12">
         <div className="grid grid-cols-1 pb-8 text-center">
