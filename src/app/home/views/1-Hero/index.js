@@ -33,7 +33,7 @@ export const Hero = () => {
                     // Same substring at the start will only be typed out once, initially
                     "Sergio David",
                     1000, // wait 1s before replacing "Mice" with "Hamsters"
-                    "Full Stack Web Developer",
+                    "Full Stack",
                     1000,
                     "Back-End",
                     1000,
