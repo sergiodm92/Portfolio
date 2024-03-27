@@ -55,7 +55,7 @@ export default function Switcher() {
   }
   return (
     <>
-      <div style={{ position: "fixed", top: "5rem", right: "0" }}>
+      <div style={{ position: "fixed", top: "6rem", right: "0" }}>
         <div className="flex">
           <span className="relative inline-block rotate-90">
             <input
