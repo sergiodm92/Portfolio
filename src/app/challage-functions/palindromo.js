@@ -33,7 +33,7 @@ export const divide = (dividend, divisor) => {
   let a = Math.abs(dividend);
   const b = Math.abs(divisor);
 
-  // Initialize the result and variables for binary search
+  // Initialize the result and variables for binar search
   let result = 0;
   let remainder;
 
