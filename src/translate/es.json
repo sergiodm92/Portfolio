@@ -1,0 +1,94 @@
+{
+  "home": "Inicio",
+  "hi": "Hola! soy...",
+  "about_me": "Sobre mí",
+  "experience": "Experiencia",
+  "projects": "Proyectos",
+  "contact": "Contacto",
+  "services": "Servicios",
+  "blog": "Blog",
+  "work_experience": "Experiencias de trabajo",
+  "about_title": "Soy un desarrollador apasionado",
+  "technologies": "Tecnologías",
+  "web_developer": "Dev Web",
+  "download_cv": "Descargar CV",
+  "hero_subtitle": "Me gusta crear productos sólidos y escalables, con una gran experiencia de usuario.",
+  "hire_me": "Contrátame",
+  "years_experience": "2+ Años de Experiencia",
+  "projects_completed": "Proyectos Completados",
+  "see_work": "Ver mis trabajos",
+  "about_paraph": "Tengo experiencia en la creación de proyectos de forma independiente, desde el diseño inicial hasta la implementación final. Además, tengo experiencia colaborando en equipos multidisciplinarios mediante el uso de metodologías ágiles, desempeñando roles tanto en el desarrollo frontend como en el backend. También tuve la oportunidad de liderar un equipo en un proyecto frontend, donde mi función principal consistía en guiar y apoyar a los miembros del equipo, así como revisar el código.",
+  "about_paraph2": "Me capacito de manera constante, aprendiendo acerca de nuevas tecnologías y metodologías que me permitan crear código más limpio y escalable.",
+  "tech_title": "Tecnologías y habilidades",
+  "tech_paraph": "Me mantengo constantemente actualizado con las últimas tecnologías y actualizaciones.",
+  "works_and_projects": "Proyectos",
+  "works_and_projects_description": "Algunos de mis proyectos desarrollados de manera freelance para diferentes empresas, algunos privados otros públicos.",
+  "contact_me": "Contáctame",
+  "contact_me_description": "Puedes enviarme un mensaje a mi correo electrónico por aquí o escribirme a través de mis redes sociales.",
+  "Freelance": {
+    "title": "Servicios Freelance",
+    "description": "¡Hola! Soy un desarrollador Full Stack Freelance apasionado por la creación de soluciones digitales. Ofrezco servicios flexibles y personalizados para satisfacer tus necesidades de desarrollo web y más allá. Desde el desarrollo de aplicaciones web hasta la seguridad en línea, estoy aquí para ayudarte a alcanzar tus objetivos digitales de manera eficiente y profesional.",
+    "button": "Escríbeme"
+  },
+  "Services": {
+    "title": "Servicios Profesionales",
+    "subtitle": "Descubre cómo puedo ayudarte a alcanzar tus metas digitales"
+  },
+  "ServiceOne": {
+    "title": "Desarrollo de Aplicaciones Web",
+    "description": "Como desarrollador full stack, me especializo en crear aplicaciones web dinámicas y fáciles de usar, diseñadas para satisfacer tus necesidades específicas. Desde el concepto hasta la implementación, garantizo funcionalidad impecable y experiencias de usuario atractivas."
+  },
+  "ServiceTwo": {
+    "title": "Creación de Aplicaciones Responsivas",
+    "description": "Desarrollo aplicaciones responsivas que se adaptan perfectamente a diferentes dispositivos y tamaños de pantalla. Mi enfoque se centra en ofrecer un rendimiento consistente y accesibilidad, asegurando que tu aplicación llegue de manera efectiva a tu audiencia."
+  },
+  "ServiceThree": {
+    "title": "Seguridad Web",
+    "description": "Proteger tus activos en línea es primordial. Ofrezco soluciones de seguridad web integrales para proteger tus datos, aplicaciones y usuarios contra posibles amenazas y vulnerabilidades."
+  },
+  "ServiceFour": {
+    "title": "Soluciones e-commerce",
+    "description": "Potencia tu negocio en línea con mis soluciones e-commerce personalizadas. Desde experiencias de compra intuitivas hasta pasarelas de pago seguras, capacito a las empresas para prosperar en el mercado digital."
+  },
+  "ServiceFive": {
+    "title": "Análisis de sistemas",
+    "description": "Ofrezco experiencia en analizar, diseñar e implementar sistemas informáticos eficientes adaptados a los requisitos de tu negocio. Garantizo un rendimiento óptimo y escalabilidad para impulsar tu negocio hacia adelante."
+  },
+  "ServiceSix": {
+    "title": "Servicios de backend",
+    "description": "Mis servicios de backend son el soporte de tus aplicaciones, brindando funcionalidad sólida e integración perfecta. Me especializo en desarrollar soluciones de backend escalables y confiables para satisfacer las necesidades de tu negocio."
+  },
+  "Experiences": {
+    "title": "Experiencia laboral",
+    "subtitle": "Descubre mi trayectoria profesional",
+    "freelance": "Desarrollé diversos proyectos de forma independiente, como páginas de destino, software de gestión empresarial y tarjetas de invitación para bodas y cumpleaños.",
+    "bussinesShop": "Trabajé en varios proyectos dentro del entorno de Business Shop, creando servicios de backend, colaborando en el panel de administración y desarrollando diversas páginas de presentación para productos digitales y servicios.",
+    "branak": "Colaboré en el desarrollo y solución de problemas de una plataforma para la enseñanza de inglés conocida como Branak.",
+    "globalLogic": "Me desempeñé en labores de mantenimiento para diversos clientes, resolviendo problemas tanto en el backend como en el frontend.",
+    "prinder": "Colaboré en la resolución de diferentes issues dentro de la aplicación, refactoricé código y participé en el desarrollo de nuevas funcionalidades. Además, colaboré en tareas relacionadas con microservicios desarrollados en Nest.js."
+  },
+  "Message": "Mensaje",
+  "Name": "Nombre",
+  "Email": "Correo electrónico",
+  "Subject":"Asunto",
+  "SendMessage": "Enviar",
+  "Phone": "Teléfono",
+  "Location": "Localización",
+  "don-alberto-description": "Es una aplicación web que permite gestionar la compra de ganado vacuno y de cerdos, su faenado y la venta de carne y achuras. Puede guardar vendedores, frigoríficos, clientes; permite ver saldos pendientes, tanto de clientes como de vendedores; ver stock disponible y un balance mensual de ganancias.",
+  "norte-gestion-description": "Es una aplicación web que ofrece una solución integral para la gestión eficiente de servicios funerarios. Permite administrar la adquisición de ataúdes y otros productos relacionados, simplificando el proceso de compra. Además, facilita la creación de solicitudes de siniestro para cada servicio prestado, incluyendo información detallada como placas y datos relevantes. La aplicación ofrece la capacidad de enviar estas solicitudes para su verificación, asegurándose de que estén correctas antes de la entrega al cementerio correspondiente. Asimismo, proporciona una visión en tiempo real del stock disponible en cada sucursal, permitiendo un control preciso de los recursos.",
+  "invitation-description": "Invitaciones digitales para todo tipo de eventos. Se pueden enviar por WhatsApp y son personalizadas. Permiten confirmar asistencia, colocar una fecha límite para confirmar, ver quiénes confirmaron y quiénes no, y descargar el PDF de la lista de invitados confirmados.",
+  "business-shop-description": "Página web de presentación de BusinessShop, una empresa que brinda un sistema de pagos a través de criptoactivos, con su propia blockchain.",
+  "business-shop-admin-panel-description": "Plataforma de administración privada, para el manejo del ecosistema BusinessShop.",
+  "crypto-risk-landing-description": "Página de presentación de Crypto Risk, una plataforma DeFi de inversión en criptoactivos.",
+  "crypto-risk-dapp-description": "Plataforma DeFi, el usuario debe iniciar sesión con su wallet y puede acceder a los diferentes planes que brinda la plataforma y llevar un control de sus rendimientos.",
+  "crypto-risk-admin-panel-description": "Panel de administración privado, orientado para los admins de Crypto Risk y el control de su plataforma.",
+  "bspay-description": "Página web de presentación de BsPay, aplicación que facilita al usuario la compra y venta de activos digitales, incluidos los activos que pertenecen al ecosistema BSP.",
+  "bspbroker-description": "Página web de presentación de BsBroker, broker en el cual el usuario puede hacer trading en activos digitales, forex, índices, materias primas, futuros, entre otros.",
+  "monbasa-description": "Página web de presentación de MonBasa, una cantera mexicana líder en trituración y transporte de piedra.",
+  "blackfrida-description": "Página web de presentación de Blackfrida, una empresa innovadora de diseño en la Ciudad de México.",
+  "weather-app-description": "Aplicación realizada con fines educativos que muestra el clima de diferentes países y ciudades utilizando una API externa.",
+  "the-cat-description": "Aplicación realizada con fines educativos que utiliza una API externa y renderiza cards de gatos.",
+  "chat-app-description": "Aplicación realizada con fines educativos, sobre un chat en vivo para utilizar la tecnología de web socket.",
+  "to-do-list-description": "Aplicación realizada con fines educativos, que permite al usuario crear una cuenta y añadir tareas a una lista de tareas, además puede editarlas, marcarlas como terminadas y eliminarlas.",
+  "movie-app-description": "Aplicación realizada con fines educativos que utiliza una API externa y renderiza cards de películas."
+}
