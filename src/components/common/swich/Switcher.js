@@ -8,54 +8,64 @@ import i18n from "../../../translate/i18n";
 export default function Switcher() {
   const [scrollToTops, setScrollToTops] = useState(false);
   const [language, setLanguage] = useState("");
+
+  // Leer idioma inicial de localStorage
   useEffect(() => {
-    if (typeof window !== "undefined") {
-      window.addEventListener("scroll", () => {
-        setScrollToTops(window.scrollY >= 500);
-      });
-    }
-    window.scrollTo(0, 0);
+    const savedLanguage = localStorage.getItem("language") || i18n.language;
+    setLanguage(savedLanguage);
+    i18n.changeLanguage(savedLanguage);
   }, []);
+
+  // Manejar evento scroll
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrollToTops(window.scrollY >= 500);
+    };
+
+    if (typeof window !== "undefined") {
+      window.addEventListener("scroll", handleScroll);
+    }
+
+    // Limpiar evento al desmontar
+    return () => {
+      window.removeEventListener("scroll", handleScroll);
+    };
+  }, []);
+
   const scrollToTop = () => {
     scroll.scrollToTop({
       duration: 500,
       smooth: true,
     });
   };
-  useEffect(() => {
-    if (language) {
-      localStorage.setItem("language", language);
-    }
-  }, [language]);
+
   const changeLanguage = () => {
     const newLanguage = i18n.language === "es" ? "en" : "es";
     setLanguage(newLanguage);
+    localStorage.setItem("language", newLanguage);
     i18n.changeLanguage(newLanguage);
   };
 
-  function changeMode(mode, event) {
+  const changeMode = (mode, event) => {
     switch (mode) {
       case "mode":
-        if (document.documentElement.className.includes("dark")) {
-          document.documentElement.className = "light";
-        } else {
-          document.documentElement.className = "dark";
-        }
+        document.documentElement.classList.toggle("dark");
+        document.documentElement.classList.toggle("light");
         break;
       case "layout":
-        if (event.target?.innerText === "LTR") {
-          document.documentElement.dir = "ltr";
-        } else {
-          document.documentElement.dir = "rtl";
-        }
+        document.documentElement.dir =
+          event.target?.innerText === "LTR" ? "ltr" : "rtl";
         break;
       default:
         break;
     }
-  }
+  };
+
   return (
     <>
+      {/* Switcher */}
       <div style={{ position: "fixed", top: "6rem", right: "0" }}>
+        {/* Tema (Claro/Oscuro) */}
         <div className="flex">
           <span className="relative inline-block rotate-90">
             <input
@@ -80,6 +90,8 @@ export default function Switcher() {
             </label>
           </span>
         </div>
+
+        {/* Idioma */}
         <div className="flex mt-8">
           <span className="relative inline-block rotate-90">
             <input
@@ -106,14 +118,15 @@ export default function Switcher() {
         </div>
       </div>
 
+      {/* Botón "Back to Top" */}
       <Link
         href="#"
         onClick={scrollToTop}
         id="back-to-top"
         className={`${
-          !scrollToTops
-            ? "hidden"
-            : "back-to-top fixed  text-lg rounded-full z-10 bottom-5 right-5 h-9 w-9 text-center bg-amber-500 text-white leading-9 flex items-center justify-center"
+          scrollToTops
+            ? "fixed text-lg rounded-full z-10 bottom-5 right-5 h-9 w-9 text-center bg-amber-500 text-white leading-9 flex items-center justify-center"
+            : "hidden"
         }`}
       >
         <Unicons.UilArrowUp width={18} />

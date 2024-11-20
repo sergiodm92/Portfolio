@@ -25,9 +25,9 @@ export const Footer = () => {
                 <Link
                   href="https://wa.me/+543875185752"
                   target="_blank"
-                  className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"
+                  className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"
                 >
-                  <Unicons.UilWhatsapp width={16} />
+                  <Unicons.UilWhatsapp width={16} style={{ fill: "#F59E0B" }} />
                 </Link>
               </li>
               <li className="inline">
@@ -35,33 +35,33 @@ export const Footer = () => {
                 <Link
                   href="https://t.me/andres2113"
                   target="_blank"
-                  className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"
+                  className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"
                 >
-                  <Unicons.UilTelegram width={16} />
+                  <Unicons.UilTelegram width={16} style={{ fill: "#F59E0B" }}  />
                 </Link>
               </li>
-              {/* <li className="inline"> <Link href="https://www.behance.net/shreethemes" target="_blank" className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"><Unicons.UilBehance width={16}/></Link></li> */}
+              {/* <li className="inline"> <Link href="https://www.behance.net/shreethemes" target="_blank" className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"><Unicons.UilBehance width={16}/></Link></li> */}
               <li className="inline">
                 {" "}
                 <Link
                   href="https://linkedin.com/in/sergio-david-full-stack"
                   target="_blank"
-                  className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"
+                  className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"
                 >
-                  <Unicons.UilLinkedin width={16} />
+                  <Unicons.UilLinkedin width={16} style={{ fill: "#F59E0B" }}  />
                   <i className="uil uil-linkedin" title="Linkedin"></i>
                 </Link>
               </li>
-              {/* <li className="inline"> <Link href="https://www.facebook.com/shreethemes" target="_blank" className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"><Unicons.UilFacebookF width={16} /><i className="uil uil-facebook-f align-middle" title="facebook"></i></Link></li> */}
-              {/* <li className="inline"> <Link href="https://www.instagram.com/shreethemes/" target="_blank" className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"><Unicons.UilInstagram width={16}/></Link></li> */}
-              {/* <li className="inline"> <Link href="https://twitter.com/shreethemes" target="_blank" className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"><Unicons.UilTwitter width={16}/></Link></li> */}
+              {/* <li className="inline"> <Link href="https://www.facebook.com/shreethemes" target="_blank" className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"><Unicons.UilFacebookF width={16} /><i className="uil uil-facebook-f align-middle" title="facebook"></i></Link></li> */}
+              {/* <li className="inline"> <Link href="https://www.instagram.com/shreethemes/" target="_blank" className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"><Unicons.UilInstagram width={16}/></Link></li> */}
+              {/* <li className="inline"> <Link href="https://twitter.com/shreethemes" target="_blank" className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"><Unicons.UilTwitter width={16}/></Link></li> */}
               <li className="inline">
                 {" "}
                 <Link
                   href="mailto:crgiodm@gmail.com"
-                  className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-amber-500 dark:hover:border-amber-500 hover:bg-amber-500 dark:hover:bg-amber-500"
+                  className="btn btn-icon btn-sm border rounded-md  border-amber-500 dark:border-amber-500 hover:bg-gray-700 dark:hover:bg-gray-700"
                 >
-                  <Unicons.UilEnvelope width={16} />
+                  <Unicons.UilEnvelope width={16} style={{ fill: "#F59E0B" }} />
                 </Link>
               </li>
             </ul>

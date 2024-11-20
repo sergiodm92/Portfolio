@@ -12,7 +12,6 @@ export default function Index() {
       document.documentElement.setAttribute("dir", "ltr");
       document.documentElement.classList.add("dark");
     }
-
     const timer = setTimeout(() => {
       setIsLoading(false);
     }, 3000);

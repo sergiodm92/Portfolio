@@ -1,8 +1,15 @@
-"use client"
 import React from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { expertiseData } from "../../../../Data/data";
+import { 
+  expertiseDataGeneral, 
+  expertiseDataLenguages, 
+  expertiseDataBackEnd, 
+  expertiseDataDataBase, 
+  expertiseDataFrontEnd, 
+  expertiseDataMobile, 
+  expertiseDataCloud 
+} from "../../../../Data/data";
 import CountUp from "react-countup";
 import { useTranslation } from "react-i18next";
 import ReactIcon from "./components/React-icon";
@@ -78,7 +85,7 @@ export const AboutUs = () => {
         </div> */}
       </div>
       <div className="container md:mt-24 mt-16">
-        <div className="grid grid-cols-1 pb-8 text-center">
+        <div className="grid grid-cols-1 text-center">
           <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
             {t("tech_title")}
           </h3>
@@ -86,9 +93,44 @@ export const AboutUs = () => {
             {t("tech_paraph")}
           </p>
         </div>
+      </div>
 
-        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 mt-8 gap-[30px]">
-          {expertiseData.map((item, index) => {
+{/* 
+
+      <div className="container">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_general")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataGeneral.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div> */}
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_languages")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataLenguages.map((item, index) => {
             return (
               <div
                 className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
@@ -105,6 +147,140 @@ export const AboutUs = () => {
           })}
         </div>
       </div>
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_backend")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataBackEnd.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_database")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataDataBase.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_frontend")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataFrontEnd.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+      
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_cloud")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1  gap-[30px]">
+          {expertiseDataCloud.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+
+      <div className="container mt-16">
+        <div className="grid grid-cols-1 text-start">
+          <h3 className="mb-6 md:text-2xl text-xl md:leading-normal leading-normal font-semibold">
+            {t("tech_title_mobile")}
+          </h3>
+        </div>
+        <div className="grid lg:grid-cols-4 md:grid-cols-3 sm:grid-cols-2 grid-cols-1 gap-[30px]">
+          {expertiseDataMobile.map((item, index) => {
+            return (
+              <div
+                className="flex group shadow cursor-pointer shadow-gray-200 dark:shadow-gray-800 dark:hover:shadow-gray-700 items-center p-3 rounded-lg bg-white dark:bg-slate-900 "
+                key={index}
+              >
+                <div className="flex items-center justify-center h-[45px] min-w-[45px] -rotate-45 bg-amber-500/10 group-hover:bg-amber-500 text-amber-500 group-hover:text-white text-center rounded-xl me-5 transition-all duration-500">
+                  <div className="rotate-45">{item.Icon}</div>
+                </div>
+                <div className="flex-1">
+                  <h4 className="mb-0 text-[17px] font-medium">{item.title}</h4>
+                </div>
+              </div>
+            );
+          })}
+        </div>
+      </div>
+
+
+
     </section>
   );
 };

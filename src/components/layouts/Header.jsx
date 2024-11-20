@@ -4,7 +4,7 @@ import { Link as Link1 } from "react-scroll";
 import { useTranslation } from "react-i18next";
 
 export default function Header() {
-  let [stickyNavbar, setstickyNavbar] = useState(false);
+  const [stickyNavbar, setStickyNavbar] = useState(false);
   const [isOpenMobile, setIsOpenMobile] = useState(false);
   const { t } = useTranslation();
 
@@ -12,15 +12,21 @@ export default function Header() {
     if (typeof window !== "undefined") {
       window.addEventListener("scroll", windowScroll);
     }
-  });
+    return () => {
+      if (typeof window !== "undefined") {
+        window.removeEventListener("scroll", windowScroll);
+      }
+    };
+  }, []);
 
   function windowScroll() {
-    setstickyNavbar(
+    setStickyNavbar(
       document.body.scrollTop >= 50 || document.documentElement.scrollTop >= 50
     );
   }
+
   return (
-    <nav className={`${stickyNavbar ? "is-sticky" : ""} navbar`} id="navbar">
+    <nav className={`navbar ${stickyNavbar ? "is-sticky" : ""}`} id="navbar">
       <div className="container flex flex-wrap items-center justify-between">
         <Link1 href="/" className="navbar-brand md:me-8">
           <p className="inline-block">sergio_dm_code</p>
@@ -42,98 +48,43 @@ export default function Header() {
           )}
         </div>
 
-        {/* <!-- Navbar Manu --> */}
         <div
-          className={
+          className={`${
             isOpenMobile
               ? "navbarMenuMobile"
               : "navigation lg_992:order-1 lg_992:flex hidden ms-auto"
-          }
+          }`}
           id="menu-collapse"
         >
-          <div
-            className={isOpenMobile && "navbarMobileClose"}
-            onClick={() => setIsOpenMobile(false)}
-          />
+          {isOpenMobile && (
+            <div
+              className="navbarMobileClose"
+              onClick={() => setIsOpenMobile(false)}
+            />
+          )}
           <ul className="navbar-nav" id="navbar-navlist">
-            <li className="nav-item">
-              <Link1
-                to="home"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("home")}
-              </Link1>
-            </li>
-            <li className="nav-item">
-              <Link1
-                to="about"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("about_me")}
-              </Link1>
-            </li>
-            <li className="nav-item">
-              <Link1
-                to="service"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("services")}
-              </Link1>
-            </li>
-            <li className="nav-item">
-              <Link1
-                to="experience"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("experience")}
-              </Link1>
-            </li>
-            <li className="nav-item">
-              <Link1
-                to="project"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("projects")}
-              </Link1>
-            </li>
-            <li className="nav-item">
-              <Link1
-                to="contact"
-                activeClass="active"
-                spy={true}
-                smooth={true}
-                duration={500}
-                className="nav-link"
-                onClick={() => setIsOpenMobile(false)}
-              >
-                {t("contact")}
-              </Link1>
-            </li>
+            {[
+              { id: "home", label: t("home") },
+              { id: "about", label: t("about_me") },
+              { id: "service", label: t("services") },
+              { id: "experience", label: t("experience") },
+              { id: "project", label: t("projects") },
+              { id: "contact", label: t("contact") },
+            ].map((item) => (
+              <li key={item.id} className="nav-item">
+                <Link1
+                  to={item.id}
+                  activeClass="active"
+                  spy={true}
+                  smooth={true}
+                  duration={500}
+                  className="nav-link"
+                  onClick={() => setIsOpenMobile(false)}
+                >
+                  {item.label}
+                </Link1>
+              </li>
+            ))}
           </ul>
         </div>
       </div>

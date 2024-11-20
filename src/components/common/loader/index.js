@@ -1,13 +1,13 @@
 const Loader = () => {
     return (
         <div className="preloader">
-          <div class="wrapperLoader">
-            <div class="circleLoader"></div>
-            <div class="circleLoader"></div>
-            <div class="circleLoader"></div>
-            <div class="shadowLoader"></div>
-            <div class="shadowLoader"></div>
-            <div class="shadowLoader"></div>
+          <div className="wrapperLoader">
+            <div className="circleLoader"></div>
+            <div className="circleLoader"></div>
+            <div className="circleLoader"></div>
+            <div className="shadowLoader"></div>
+            <div className="shadowLoader"></div>
+            <div className="shadowLoader"></div>
           </div>
         </div>
     )
