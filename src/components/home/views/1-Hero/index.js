@@ -84,7 +84,7 @@ export const Hero = () => {
                   aspectRatio: "516/535",
                 }}
                 src="/images/avatar.png"
-                alt=""
+                alt="avatar image"
               />
               <div className="absolute lg:bottom-20 md:bottom-10 bottom-2 ltr:md:-left-5 ltr:left-2 rtl:md:-right-5 rtl:right-2 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                 <span className="text-3xl font-medium mb-0">
