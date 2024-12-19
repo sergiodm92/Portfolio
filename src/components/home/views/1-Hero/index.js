@@ -8,14 +8,17 @@ import { useTranslation } from "react-i18next";
 import Link from "next/link";
 
 export const Hero = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const { language, changeLanguage } = i18n;
 
-  const [language, setLanguage] = useState("es");
+
   useEffect(() => {
     if (localStorage.getItem("language") !== language) {
-      setLanguage(localStorage.getItem("language"));
+      changeLanguage(localStorage.getItem("language"));
     }
-  }, [language]);
+    
+  }, [i18n]);
+  
   return (
     <>
       <section

@@ -1,12 +1,10 @@
 "use client";
 import React, { useEffect, useState } from "react";
-import Link from "next/link";
-import { animateScroll as scroll } from "react-scroll";
 import * as Unicons from "@iconscout/react-unicons";
 import i18n from "../../../translate/i18n";
 
 export default function Switcher() {
-  const [scrollToTops, setScrollToTops] = useState(false);
+
   const [language, setLanguage] = useState("");
 
   // Leer idioma inicial de localStorage
@@ -15,29 +13,6 @@ export default function Switcher() {
     setLanguage(savedLanguage);
     i18n.changeLanguage(savedLanguage);
   }, []);
-
-  // Manejar evento scroll
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrollToTops(window.scrollY >= 500);
-    };
-
-    if (typeof window !== "undefined") {
-      window.addEventListener("scroll", handleScroll);
-    }
-
-    // Limpiar evento al desmontar
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
-  }, []);
-
-  const scrollToTop = () => {
-    scroll.scrollToTop({
-      duration: 500,
-      smooth: true,
-    });
-  };
 
   const changeLanguage = () => {
     const newLanguage = i18n.language === "es" ? "en" : "es";
@@ -118,19 +93,6 @@ export default function Switcher() {
         </div>
       </div>
 
-      {/* Botón "Back to Top" */}
-      <Link
-        href="#"
-        onClick={scrollToTop}
-        id="back-to-top"
-        className={`${
-          scrollToTops
-            ? "fixed text-lg rounded-full z-10 bottom-5 right-5 h-9 w-9 text-center bg-amber-500 text-white leading-9 flex items-center justify-center"
-            : "hidden"
-        }`}
-      >
-        <Unicons.UilArrowUp width={18} />
-      </Link>
     </>
   );
 }

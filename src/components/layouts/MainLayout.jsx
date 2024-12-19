@@ -1,3 +1,4 @@
+import ScrollToTop from "../common/scroll-to-top/ScrollToTop";
 import Switcher from "../common/swich/Switcher";
 import { Footer } from "./Footer";
 import Header from "./Header";
@@ -10,6 +11,7 @@ const MainLayout = ({ children }) => {
       {children}
       <Footer />
       <Switcher />
+      <ScrollToTop />
       <Toaster
         toastOptions={{
           style: {
