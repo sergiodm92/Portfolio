@@ -77,7 +77,7 @@ export const Experience = () => {
                     style={{ with: "100%", height: "auto" }}
                   />
                   <h5 className="my-2 font-semibold text-lg">Prinder</h5>
-                  <h6 className="text-sm mb-0">2024/7-now(2 months)</h6>
+                  <h6 className="text-sm mb-0">2024/09-2024/12</h6>
                 </div>
 
                 <div className="ltr:float-left rtl:float-right text-start md:ms-8 mt-6 md:mt-0">
