@@ -9,13 +9,13 @@ import {
   expertiseDataFrontEnd, 
   expertiseDataMobile, 
   expertiseDataCloud 
-} from "../../../../Data/data";
+} from "../../../../Data/skills-data";
 import CountUp from "react-countup";
 import { useTranslation } from "react-i18next";
 import ReactIcon from "./components/React-icon";
 import JavaScriptIcon from "./components/Javascript-icon";
 
-export const AboutUs = () => {
+export const About = () => {
   const { t } = useTranslation();
 
   return (
@@ -64,6 +64,9 @@ export const AboutUs = () => {
               </p>
               <p className="text-slate-400 max-w-xl text-[15px] mt-6">
                 {t("about_paraph2")}
+              </p>
+              <p className="text-slate-400 max-w-xl text-[15px] mt-6">
+                {t("about_paraph3")}
               </p>
 
               <div className="mt-6">

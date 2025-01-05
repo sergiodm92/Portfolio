@@ -66,7 +66,7 @@ export default function Header() {
             {[
               { id: "home", label: t("home") },
               { id: "about", label: t("about_me") },
-              { id: "service", label: t("services") },
+              // { id: "service", label: t("services") },
               { id: "experience", label: t("experience") },
               { id: "project", label: t("projects") },
               { id: "contact", label: t("contact") },

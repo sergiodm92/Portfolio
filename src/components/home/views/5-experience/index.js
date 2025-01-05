@@ -185,7 +185,7 @@ export const Experience = () => {
                   />
                   <h5 className="my-2 font-semibold text-lg">Freelance</h5>
                   <h6 className="text-sm mb-0">
-                    2021-now({calculateMonths(dateStartFreelance, now)})
+                    2021-2023(2 years and 3 months)
                   </h6>
                 </div>
 

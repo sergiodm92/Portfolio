@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import Slider from "react-slick";
 
-import { review } from "../../../../Data/data";
+import { review } from "../../../../Data/clients-data";
 
 export const Clients = () => {
   const settings = {

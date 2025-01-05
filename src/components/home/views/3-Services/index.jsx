@@ -1,7 +1,7 @@
 "use client";
 import React from "react";
 import Link from "next/link";
-import { servicesData } from "../../../../Data/data";
+import { servicesData } from "../../../../Data/services-data";
 import { useTranslation } from "react-i18next";
 
 export const Services = () => {
