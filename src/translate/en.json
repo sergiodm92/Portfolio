@@ -73,7 +73,8 @@
     "bussinesShop": "I worked on various projects within the Bussines Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
     "branak": "I collaborated on troubleshooting and development for an English teaching platform known as Branak.",
     "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems.",
-    "prinder": "I collaborated in resolving various issues within the app, refactored code, and contributed to the development of new features. Additionally, I assisted with tasks related to microservices developed in Nest.js."
+    "prinder": "I collaborated in resolving various issues within the app, refactored code, and contributed to the development of new features. Additionally, I assisted with tasks related to microservices developed in Nest.js.",
+    "orderNow": "Developed a restaurant management application OrderNow using Java with Spring Boot, implementing key features such as order management, menus, payments, and user management. Designed and optimized databases to store information on customers, products, orders, and transactions, and worked on integrating APIs for payment processing and notifications. Ensured the system's security and reliability by using Spring Security with token-based authentication. Additionally, collaborated with the development team using agile methodologies to ensure continuous delivery of value in the project."
 },
 
 "Message": "Message",

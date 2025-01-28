@@ -1,7 +1,7 @@
 import { AiFillCodeSandboxCircle } from "react-icons/ai";
 import { AiFillApi } from "react-icons/ai";
 import * as IconSi from "react-icons/si";
-import { DiMongodb, DiAws } from "react-icons/di";
+import { DiMongodb, DiJava, DiAws } from "react-icons/di";
 import { BsDisplay } from "react-icons/bs";
 import { TbBrandNextjs } from "react-icons/tb";
 import { BiServer } from "react-icons/bi";
@@ -59,8 +59,8 @@ export const expertiseDataLenguages = [
     Icon: <IconSi.SiPython style={{ scale: 2 }} />,
   },
   {
-    title: "HTML5",
-    Icon: <IconSi.SiHtml5 style={{ scale: 2 }} />,
+    title: "Java",
+    Icon: <DiJava style={{ scale: 2 }} />,
   },
 
 ]
@@ -74,6 +74,10 @@ export const expertiseDataBackEnd = [
   {
     title: "Express",
     Icon: <IconSi.SiExpress style={{ scale: 2 }} />,
+  },
+  {
+    title: "Spring Boot",
+    Icon: <IconSi.SiSpringboot style={{ scale: 2 }} />,
   },
 
   {
