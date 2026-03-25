@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 0, 0, 0;
+  --background-start-rgb: 214, 219, 220;
+  --background-end-rgb: 255, 255, 255;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --foreground-rgb: 255, 255, 255;
+    --background-start-rgb: 10, 15, 26;
+    --background-end-rgb: 10, 15, 26;
+  }
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: linear-gradient(
+      to bottom,
+      transparent,
+      rgb(var(--background-end-rgb))
+    )
+    rgb(var(--background-start-rgb));
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ========== Scroll Animations ========== */
+
+[data-animate] {
+  opacity: 0;
+  transition: opacity 600ms ease-out, transform 600ms ease-out;
+}
+
+[data-animate="fade-up"] {
+  transform: translateY(15px);
+}
+
+[data-animate="fade-up-pronounced"] {
+  transform: translateY(40px);
+  transition-duration: 700ms;
+}
+
+[data-animate="fade-in"] {
+  transition-duration: 500ms;
+}
+
+[data-animate="scale-in"] {
+  transform: scale(0.95);
+  transition-duration: 500ms;
+}
+
+[data-animate].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Stagger delays */
+[data-delay="0"] { transition-delay: 0ms; }
+[data-delay="1"] { transition-delay: 100ms; }
+[data-delay="2"] { transition-delay: 200ms; }
+[data-delay="3"] { transition-delay: 300ms; }
+[data-delay="4"] { transition-delay: 400ms; }
+[data-delay="5"] { transition-delay: 500ms; }
+[data-delay="6"] { transition-delay: 600ms; }
+[data-delay="7"] { transition-delay: 700ms; }
+
+/* Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  [data-animate] {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+/* ========== Glow Pulse ========== */
+
+@keyframes glow-pulse {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.25; }
+}
+
+.animate-glow-pulse {
+  animation: glow-pulse 3s ease-in-out infinite;
+}
+
+.project-card-glow {
+  transition: box-shadow 500ms ease;
+}
+.project-card-glow:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.25), 0 0 40px rgba(59, 130, 246, 0.1);
+}
+
+/* ========== Navbar Animated Underline ========== */
+
+.navbar .navigation .navbar-nav .nav-link {
+  position: relative;
+}
+
+.navbar .navigation .navbar-nav .nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background: rgb(59 130 246);
+  transition: width 300ms ease, left 300ms ease;
+}
+
+.navbar .navigation .navbar-nav .nav-link:hover::after,
+.navbar .navigation .navbar-nav .nav-link.active::after {
+  width: 100%;
+  left: 0;
+}

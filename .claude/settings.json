@@ -1,0 +1,27 @@
+{
+  "extraKnownMarketplaces": {
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true
+  },
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "agent",
+            "prompt": "Run `npm run build` in the project root. If the build succeeds, do nothing. If the build fails, analyze the error output, identify the root cause, fix the code, and re-run `npm run build` to confirm the fix works. Repeat until the build passes.",
+            "timeout": 300,
+            "statusMessage": "Verificando build..."
+          }
+        ]
+      }
+    ]
+  }
+}

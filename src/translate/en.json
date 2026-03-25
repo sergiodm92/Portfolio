@@ -1,5 +1,35 @@
 {
-  "home": "Home",
+  "skill_modal_subtitle": "Professional experience with this technology",
+"skill_react_involve_1": "Built reusable component libraries with React and TypeScript, improving visual consistency and reducing development time.",
+"skill_react_involve_2": "Integrated RESTful APIs and managed global state for medium-to-high complexity applications.",
+"skill_react_ordernow_1": "Developed the frontend with React for the restaurant admin panel and customer-facing interface.",
+"skill_react_vinciblock_1": "Built web applications with React in the frontend, integrated with smart contracts and blockchain APIs.",
+"skill_react_globallogic_1": "Frontend development with React.js for enterprise-scale applications, performance improvements and code reviews.",
+"skill_nextjs_vinciblock_1": "Developed web applications with Next.js for blockchain audit and digital asset traceability platform.",
+"skill_nextjs_freelance_1": "Built landing pages and management software using Next.js for local businesses.",
+"skill_ts_involve_1": "Used TypeScript across all React components ensuring type safety and reducing runtime errors.",
+"skill_ts_vinciblock_1": "Applied TypeScript in full stack development for blockchain audit platform ensuring code quality.",
+"skill_tailwind_involve_1": "Styled modern, responsive interfaces with Tailwind CSS utility classes.",
+"skill_tailwind_freelance_1": "Built responsive landing pages and web apps with Tailwind CSS.",
+"skill_node_vinciblock_1": "Built robust and documented backend APIs for web and mobile clients.",
+"skill_node_freelance_1": "Developed backend services with Node.js and Express for business management applications.",
+"skill_nest_vinciblock_1": "Built structured backend APIs with Nest.js for the blockchain audit platform.",
+"skill_python_freelance_1": "Developed backend services and APIs with Python for management and invitation platforms.",
+"skill_fastapi_freelance_1": "Built high-performance RESTful APIs with FastAPI for management software.",
+"skill_java_ordernow_1": "Backend development with Java and Spring Boot: RESTful APIs for order, user, and payment management.",
+"skill_java_ordernow_2": "Designed and implemented relational database for menu, table, and transaction management.",
+"skill_springboot_ordernow_1": "Built RESTful APIs with Spring Boot for the restaurant management system including orders, users, and payments.",
+"skill_postgres_ordernow_1": "Designed relational database with PostgreSQL for menus, tables, and financial transactions.",
+"skill_postgres_freelance_1": "Used PostgreSQL for data persistence in business management applications.",
+"skill_mongo_vinciblock_1": "Managed MongoDB databases for the blockchain audit and digital asset traceability platform.",
+"skill_firebase_freelance_1": "Used Firebase for authentication, real-time database, and hosting in freelance projects.",
+"skill_docker_involve_1": "Containerized development environments with Docker for consistent team workflows.",
+"skill_docker_ordernow_1": "Used Docker for local development and deployment of the restaurant management application.",
+"skill_git_involve_1": "Applied Git Flow, code reviews, and CI/CD with Bitbucket for agile task management.",
+"skill_git_vinciblock_1": "Technical code auditing and system architecture review using Git-based workflows.",
+"skill_git_globallogic_1": "Worked under Scrum with continuous delivery sprints and technical documentation using Git.",
+"skill_claude_involve_1": "Leveraged Claude AI for code generation, debugging, and accelerating development workflows.",
+"home": "Home",
   "hi": "Hey! I am",
   "about_me": "About me",
   "experience": "Experience",
@@ -14,20 +44,12 @@
   "download_cv": "Download CV",
   "hero_subtitle": "I like to craft a solid and scalable products, with great user experience.",
   "hire_me": "Hire me",
-  "years_experience": "3+ Years Experience",
+  "years_experience": "2+ Years Experience",
   "projects_completed": "Project Completed",
   "see_work": "See Work",
-  "about_paraph": "I have experience in building complete applications, covering everything from initial design to final implementation. I have collaborated with multidisciplinary teams using agile methodologies, taking on roles in both frontend and backend development.",
-  "about_paraph2":"In a notable project, I had the opportunity to lead a frontend development team, where my main responsibilities included guiding and supporting team members, reviewing code, and ensuring the technical quality of the project.",
-  "about_paraph3": "I am committed to continuous learning, exploring new technologies and methodologies that allow me to write clean, scalable code aligned with industry best practices. My goal is to join an innovative team where I can contribute my skills and continue to grow professionally.",
+  "about_paraph": "I have experience in independently developing projects from initial design to final implementation. Additionally, I have expertise in collaborating within multidisciplinary teams using agile methodologies, taking on roles in both frontend and backend development. I also had the opportunity to lead a team in a frontend project, where my main role involved guiding and supporting team members, as well as reviewing code.",
+  "about_paraph2": "I am constantly training, learning about new technologies and methodologies that allow me to create cleaner and more scalable code.",
   "tech_title": "Technologies & Skills",
-  "tech_title_general": "General",
-  "tech_title_languages": "Languages",
-  "tech_title_frontend": "Frontend",
-  "tech_title_backend": "Backend",
-  "tech_title_database": "Database",
-  "tech_title_mobile": "Mobile",
-  "tech_title_cloud": "Cloud",
   "tech_paraph": "I constantly stay up to date with the latest technologies and updates.",
   "works_and_projects": "Works and projects",
   "works_and_projects_description": "Some of my projects developed freelance for different companies, some private others public.",
@@ -47,34 +69,33 @@
     "description": "As a full stack developer, I specialize in crafting dynamic and user-friendly web applications tailored to meet your specific needs. From concept to deployment, I ensure seamless functionality and engaging user experiences."
   },
   "ServiceTwo": {
-    "title": "Create Responsive Apps",
-    "description": "I develop responsive applications that adapt seamlessly across various devices and screen sizes. My focus is on delivering consistent performance and accessibility, ensuring your app reaches your audience effectively."
+    "title": "Custom System Design",
+    "description": "I design and build tailor-made systems that fit your unique business needs. From architecture to implementation, I create scalable solutions that grow with your business and optimize your workflows."
   },
   "ServiceThree": {
     "title": "Web Security",
     "description": "Protecting online assets is paramount. I offer comprehensive web security solutions to safeguard your data, applications, and users against potential threats and vulnerabilities."
   },
   "ServiceFour": {
-    "title": "E-Commerce Solutions",
-    "description": "Elevate your online business with my tailored e-commerce solutions. From intuitive shopping experiences to secure payment gateways, I empower businesses to thrive in the digital marketplace."
+    "title": "AI Implementation",
+    "description": "I integrate artificial intelligence solutions into your applications and workflows. From AI-powered assistants to process automation, I leverage cutting-edge tools to boost productivity and create smarter user experiences."
   },
   "ServiceFive": {
-    "title": "System Analyst",
-    "description": "I offer expertise in analyzing, designing, and implementing efficient IT systems tailored to your business requirements. I ensure optimal performance and scalability to drive your business forward."
+    "title": "Marketing & Design",
+    "description": "I combine technical skills with creative vision to deliver compelling digital experiences. From branding and UI/UX design to landing pages that convert, I help your business stand out in the digital landscape."
   },
   "ServiceSix": {
-    "title": "Backend Services ",
-    "description": "My backend services form the backbone of your applications, providing robust functionality and seamless integration. I specialize in developing scalable and reliable backend solutions to support your business needs."
+    "title": "Data Analysis",
+    "description": "I transform raw data into actionable insights. From database design and optimization to building dashboards and reporting systems, I help businesses make data-driven decisions with clarity and confidence."
   },
   "Experiences": {
     "title": "Work Experience",
     "subtitle": "Explore My Professional Journey",
+    "involve": "Building modern, scalable web interfaces using React, TypeScript and React Hooks as part of an international remote team. Implementing reusable components, integrating RESTful APIs, and collaborating with agile methodologies (Scrum/Kanban).",
     "freelance": "I developed various projects independently, such as landing pages, business management software, and invitation cards for weddings and birthdays.",
     "bussinesShop": "I worked on various projects within the Bussines Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
     "branak": "I collaborated on troubleshooting and development for an English teaching platform known as Branak.",
-    "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems.",
-    "prinder": "I collaborated in resolving various issues within the app, refactored code, and contributed to the development of new features. Additionally, I assisted with tasks related to microservices developed in Nest.js.",
-    "orderNow": "Developed a restaurant management application OrderNow using Java with Spring Boot, implementing key features such as order management, menus, payments, and user management. Designed and optimized databases to store information on customers, products, orders, and transactions, and worked on integrating APIs for payment processing and notifications. Ensured the system's security and reliability by using Spring Security with token-based authentication. Additionally, collaborated with the development team using agile methodologies to ensure continuous delivery of value in the project."
+    "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems."
 },
 
 "Message": "Message",
@@ -85,6 +106,7 @@
 "Send": "Send",
 "Phone": "Phone",
 "Location": "Location",
+"nexeventa-description": "Web platform for event management and organization. It allows creating, managing, and promoting events efficiently with a modern and responsive interface.",
 "don-alberto-description": "It's a web application that allows managing the purchase of cattle and pigs, their slaughter, and the sale of meat and offal. It can save sellers, slaughterhouses, customers; allows viewing pending balances, both from customers and sellers; view available stock and a monthly profit balance.",
 "norte-gestion-description": "It's a web application that offers a comprehensive solution for efficient management of funeral services. It allows managing the acquisition of coffins and other related products, simplifying the purchasing process. Additionally, it facilitates the creation of claims for each provided service, including detailed information such as plates and relevant data. The application offers the ability to send these requests for verification, ensuring they are correct before delivery to the corresponding cemetery. Also, it provides a real-time view of available stock at each branch, allowing precise control of resources.",
 "invitation-description": "Digital invitations for all kinds of events. They can be sent via WhatsApp and are personalized. They allow confirming attendance, setting a deadline for confirmation, seeing who confirmed and who didn't, and downloading the PDF of the list of confirmed guests.",

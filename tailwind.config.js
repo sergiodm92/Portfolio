@@ -31,7 +31,8 @@ module.exports = {
       colors: {
         dark: "#3c4858",
         black: "#161c2d",
-        "dark-footer": "#192132",
+        "dark-footer": "#070b14",
+        "dark-body": "#0a0f1a",
       },
 
       boxShadow: {
