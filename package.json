@@ -9,9 +9,6 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "react": "^18",
-    "react-dom": "^18",
-    "next": "14.1.4",
     "@iconscout/react-unicons": "^2.0.2",
     "autoprefixer": "10.4.14",
     "emailjs": "^4.0.3",
@@ -19,9 +16,13 @@
     "formik": "^2.4.5",
     "fs": "^0.0.1-security",
     "i18next": "^23.6.0",
+    "next": "14.1.4",
+    "nodemailer": "^6.10.1",
     "postcss": "8.4.27",
+    "react": "^18",
     "react-18-image-lightbox": "^5.1.4",
     "react-countup": "^6.4.2",
+    "react-dom": "^18",
     "react-feather": "^2.0.10",
     "react-hot-toast": "^2.4.1",
     "react-i18next": "^13.3.1",

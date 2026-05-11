@@ -3,7 +3,6 @@ import Link from "next/link";
 import { Formik, Form, Field, ErrorMessage } from "formik";
 import * as Yup from "yup";
 import * as Unicons from "@iconscout/react-unicons";
-import emailjs from "emailjs-com";
 import { useTranslation } from "react-i18next";
 import { toast } from "react-hot-toast";
 import styles from './styles.module.css'
@@ -28,24 +27,18 @@ export const Contact = () => {
     message: "",
   };
   const onSubmit = async (values, { resetForm }) => {
-    const formElement = document.getElementById("tuFormularioId");
-    emailjs
-      .sendForm(
-        "service_3ns59e4",
-        "portafolios_sergiodm92",
-        formElement,
-        "jR1VwP82rm0z07cZP"
-      )
-      .then((res) => {
-        if (res.status === 200) {
-          toast.success("Mensaje enviado correctamente");
-        }
-      })
-      .catch(() => {
-        toast.error("Ocurrió un error inesperado");
+    try {
+      const res = await fetch("/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(values),
       });
-    
-    resetForm();
+      if (!res.ok) throw new Error("Send failed");
+      toast.success("Mensaje enviado correctamente");
+      resetForm();
+    } catch {
+      toast.error("Ocurrió un error inesperado");
+    }
   };
 
   return (
