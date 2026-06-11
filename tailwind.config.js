@@ -16,6 +16,8 @@ module.exports = {
     },
     fontFamily: {
       poppins: [`var(--font-poppins)`],
+      archivo: [`var(--font-archivo)`, "sans-serif"],
+      jmono: [`var(--font-jmono)`, "monospace"],
     },
     container: {
       center: true,

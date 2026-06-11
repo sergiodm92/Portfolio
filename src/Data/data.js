@@ -12,12 +12,12 @@ import { GrReactjs } from "react-icons/gr";
 export const expertiseData = [
   {
     title: "React",
-    Icon: <GrReactjs style={{ scale: 2 }} />,
+    Icon: <GrReactjs style={{ scale: 1.6 }} />,
     category: "frontend",
   },
   {
     title: "Next.js",
-    Icon: <TbBrandNextjs style={{ scale: 2 }} />,
+    Icon: <TbBrandNextjs style={{ scale: 1.6 }} />,
     category: "frontend",
   },
   {
@@ -28,6 +28,16 @@ export const expertiseData = [
   {
     title: "Tailwind CSS",
     Icon: <IconSi.SiTailwindcss style={{ scale: 1.8 }} />,
+    category: "frontend",
+  },
+     {
+    title: "React Native",
+    Icon: <IconSi.SiReact style={{ scale: 1.8 }} />,
+    category: "frontend",
+  },
+    {
+    title: "Expo",
+    Icon: <IconSi.SiExpo style={{ scale: 1.8 }} />,
     category: "frontend",
   },
   {

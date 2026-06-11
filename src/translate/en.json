@@ -44,7 +44,7 @@
   "download_cv": "Download CV",
   "hero_subtitle": "I like to craft a solid and scalable products, with great user experience.",
   "hire_me": "Hire me",
-  "years_experience": "4+ Years Experience",
+  "years_experience": "{{years}}+ Years Experience",
   "projects_completed": "Project Completed",
   "see_work": "See Work",
   "about_paraph": "I have experience in independently developing projects from initial design to final implementation. Additionally, I have expertise in collaborating within multidisciplinary teams using agile methodologies, taking on roles in both frontend and backend development. I also had the opportunity to lead a team in a frontend project, where my main role involved guiding and supporting team members, as well as reviewing code.",
@@ -91,6 +91,7 @@
   "Experiences": {
     "title": "Work Experience",
     "subtitle": "Explore My Professional Journey",
+    "total": "Total experience",
     "involve": "Building modern, scalable web interfaces using React, TypeScript and React Hooks as part of an international remote team. Implementing reusable components, integrating RESTful APIs, and collaborating with agile methodologies (Scrum/Kanban).",
     "freelance": "I developed various projects independently, such as landing pages, business management software, and invitation cards for weddings and birthdays.",
     "bussinesShop": "I worked on various projects within the Bussines Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
@@ -98,6 +99,109 @@
     "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems."
 },
 
+"Engineer": {
+  "nav": {
+    "about": "About",
+    "principles": "Principles",
+    "stack": "Stack",
+    "experience": "Experience",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "Full-Stack Software Engineer",
+    "headline1": "Software built to",
+    "headline2": "last and scale",
+    "subtitle": "I design and ship web systems with clean architecture, measurable performance and security in mind — from database schema to pixel.",
+    "ctaProjects": "View projects",
+    "ctaContact": "Get in touch",
+    "available": "Available for work",
+    "statsYears": "Years of experience",
+    "statsProjects": "Projects shipped",
+    "statsCompanies": "Companies & clients",
+    "terminalRole": "full-stack engineer · react · node · typescript",
+    "terminalUptime": "{{years}}+ years in production"
+  },
+  "duration": {
+    "month": "{{count}} month",
+    "months": "{{count}} months",
+    "year": "{{count}} year",
+    "years": "{{count}} years",
+    "connector": " and "
+  },
+  "a11y": {
+    "changeLanguage": "Change language",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "linkedin": "LinkedIn profile",
+    "backToTop": "Back to top"
+  },
+  "principles": {
+    "label": "Engineering principles",
+    "title": "How I build software",
+    "subtitle": "Four non-negotiables behind every codebase I touch.",
+    "cleanCode": {
+      "title": "Clean Code",
+      "desc": "Readable, intention-revealing code with consistent conventions. Code reviews, linting and small composable functions over clever one-liners."
+    },
+    "architecture": {
+      "title": "Architecture",
+      "desc": "Clear boundaries between layers, single sources of truth and dependency rules that keep features isolated and replaceable."
+    },
+    "scalability": {
+      "title": "Scalability",
+      "desc": "Systems designed to grow: stateless services, efficient queries, caching strategies and components that scale with the team, not against it."
+    },
+    "security": {
+      "title": "Security",
+      "desc": "Validation at every boundary, least-privilege access, sanitized inputs and dependencies kept up to date. Security as a habit, not an afterthought."
+    }
+  },
+  "stack": {
+    "label": "Stack",
+    "title": "Technologies I work with",
+    "subtitle": "Tools chosen for reliability and ecosystem maturity — not hype.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Databases",
+    "tools": "Tooling & AI"
+  },
+  "experience": {
+    "label": "Experience",
+    "title": "Where I've worked",
+    "present": "Present",
+    "total": "Total experience",
+    "badges": {
+      "fullTimeRemote": "Full-time · Remote"
+    }
+  },
+  "projects": {
+    "label": "Projects",
+    "title": "Selected work",
+    "subtitle": "Production systems shipped for real businesses — management software, e-commerce ecosystems and DeFi platforms.",
+    "visit": "Visit site",
+    "video": "Watch demo",
+    "more": "Show all projects",
+    "less": "Show less"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let's build something solid",
+    "subtitle": "Have a project in mind or a system that needs scaling? Write me — I answer within 24 hours.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "send": "Send message",
+    "sending": "Sending…",
+    "success": "Message sent. I'll get back to you soon.",
+    "error": "Something went wrong. Please try again or reach me on LinkedIn."
+  },
+  "footer": {
+    "built": "Designed & built by Sergio David",
+    "stack": "Next.js · Tailwind CSS · deployed on Vercel"
+  }
+},
 "Message": "Message",
 "Name": "Name",
 "Email": "Email",

@@ -44,7 +44,7 @@
   "download_cv": "Descargar CV",
   "hero_subtitle": "Me gusta crear productos sólidos y escalables, con una gran experiencia de usuario.",
   "hire_me": "Contrátame",
-  "years_experience": "4+ Años de Experiencia",
+  "years_experience": "{{years}}+ Años de Experiencia",
   "projects_completed": "Proyectos Completados",
   "see_work": "Ver mis trabajos",
   "about_paraph": "Tengo experiencia en la creación de proyectos de forma independiente, desde el diseño inicial hasta la implementación final. Además, tengo experiencia colaborando en equipos multidisciplinarios mediante el uso de metodologías ágiles, desempeñando roles tanto en el desarrollo frontend como en el backend. También tuve la oportunidad de liderar un equipo en un proyecto frontend, donde mi función principal consistía en guiar y apoyar a los miembros del equipo, así como revisar el código.",
@@ -91,11 +91,115 @@
   "Experiences": {
     "title": "Experiencia laboral",
     "subtitle": "Descubre mi trayectoria profesional",
+    "total": "Experiencia total",
     "involve": "Desarrollo de interfaces web modernas y escalables utilizando React, TypeScript y React Hooks como parte de un equipo remoto internacional. Implementación de componentes reutilizables, integración de APIs RESTful y colaboración con metodologías ágiles (Scrum/Kanban).",
     "freelance": "Desarrollé diversos proyectos de forma independiente, como páginas de destino, software de gestión empresarial y tarjetas de invitación para bodas y cumpleaños.",
     "bussinesShop": "Trabajé en varios proyectos dentro del entorno de Bussines Shop, creando servicios de backend, colaborando en el panel de administración y desarrollando diversas páginas de presentación para productos digitales y servicios.",
     "branak": "Colaboré en el desarrollo y solución de problemas de una plataforma para la enseñanza de inglés conocida como Branak.",
     "globalLogic": "Me desempeñé en labores de mantenimiento para diversos clientes, resolviendo problemas tanto en el backend como en el frontend."
+},
+"Engineer": {
+  "nav": {
+    "about": "Sobre mí",
+    "principles": "Principios",
+    "stack": "Stack",
+    "experience": "Experiencia",
+    "projects": "Proyectos",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "kicker": "Ingeniero de Software Full-Stack",
+    "headline1": "Software construido para",
+    "headline2": "durar y escalar",
+    "subtitle": "Diseño y construyo sistemas web con arquitectura limpia, rendimiento medible y seguridad en mente — desde el esquema de base de datos hasta el píxel.",
+    "ctaProjects": "Ver proyectos",
+    "ctaContact": "Contactarme",
+    "available": "Disponible para trabajar",
+    "statsYears": "Años de experiencia",
+    "statsProjects": "Proyectos entregados",
+    "statsCompanies": "Empresas y clientes",
+    "terminalRole": "ingeniero full-stack · react · node · typescript",
+    "terminalUptime": "{{years}}+ años en producción"
+  },
+  "duration": {
+    "month": "{{count}} mes",
+    "months": "{{count}} meses",
+    "year": "{{count}} año",
+    "years": "{{count}} años",
+    "connector": " y "
+  },
+  "a11y": {
+    "changeLanguage": "Cambiar idioma",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "linkedin": "Perfil de LinkedIn",
+    "backToTop": "Volver arriba"
+  },
+  "principles": {
+    "label": "Principios de ingeniería",
+    "title": "Cómo construyo software",
+    "subtitle": "Cuatro innegociables detrás de cada código que toco.",
+    "cleanCode": {
+      "title": "Código Limpio",
+      "desc": "Código legible que revela su intención, con convenciones consistentes. Code reviews, linting y funciones pequeñas y componibles por sobre soluciones rebuscadas."
+    },
+    "architecture": {
+      "title": "Arquitectura",
+      "desc": "Límites claros entre capas, fuentes únicas de verdad y reglas de dependencia que mantienen las funcionalidades aisladas y reemplazables."
+    },
+    "scalability": {
+      "title": "Escalabilidad",
+      "desc": "Sistemas diseñados para crecer: servicios sin estado, consultas eficientes, estrategias de caché y componentes que escalan con el equipo, no en su contra."
+    },
+    "security": {
+      "title": "Seguridad",
+      "desc": "Validación en cada frontera, acceso de mínimo privilegio, entradas sanitizadas y dependencias actualizadas. La seguridad como hábito, no como un parche."
+    }
+  },
+  "stack": {
+    "label": "Stack",
+    "title": "Tecnologías con las que trabajo",
+    "subtitle": "Herramientas elegidas por confiabilidad y madurez del ecosistema — no por moda.",
+    "frontend": "Frontend",
+    "backend": "Backend",
+    "database": "Bases de datos",
+    "tools": "Herramientas e IA"
+  },
+  "experience": {
+    "label": "Experiencia",
+    "title": "Dónde trabajé",
+    "present": "Actualidad",
+    "total": "Experiencia total",
+    "badges": {
+      "fullTimeRemote": "Tiempo completo · Remoto"
+    }
+  },
+  "projects": {
+    "label": "Proyectos",
+    "title": "Trabajo seleccionado",
+    "subtitle": "Sistemas en producción para negocios reales — software de gestión, ecosistemas e-commerce y plataformas DeFi.",
+    "visit": "Visitar sitio",
+    "video": "Ver demo",
+    "more": "Ver todos los proyectos",
+    "less": "Ver menos"
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "Construyamos algo sólido",
+    "subtitle": "¿Tenés un proyecto en mente o un sistema que necesita escalar? Escribime — respondo dentro de las 24 horas.",
+    "name": "Nombre",
+    "email": "Email",
+    "subject": "Asunto",
+    "message": "Mensaje",
+    "send": "Enviar mensaje",
+    "sending": "Enviando…",
+    "success": "Mensaje enviado. Te respondo pronto.",
+    "error": "Algo salió mal. Intentá de nuevo o escribime por LinkedIn."
+  },
+  "footer": {
+    "built": "Diseñado y construido por Sergio David",
+    "stack": "Next.js · Tailwind CSS · desplegado en Vercel"
+  }
 },
 "Message": "Mensaje",
 "Name": "Nombre",

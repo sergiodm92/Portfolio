@@ -5,6 +5,7 @@ import CountUp from "react-countup";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import Link from "next/link";
+import { getYearsOfExperience } from "@/Data/experience";
 
 export const Hero = () => {
   const { t } = useTranslation();
@@ -117,7 +118,7 @@ export const Hero = () => {
               <div data-animate="fade-up" data-delay="1" className="absolute lg:top-80 md:top-56 top-48 ltr:md:-right-0 ltr:right-2 rtl:md:-left-0 rtl:left-2 p-4 rounded-lg shadow-md dark:shadow-gray-800 bg-white dark:bg-slate-900 m-3 w-44 text-center">
                 <h6 className="font-semibold">Full Stack</h6>
                 <h6 className="text-sm text-slate-400 mt-1">
-                  {t("years_experience")}
+                  {t("years_experience", { years: getYearsOfExperience() })}
                 </h6>
               </div>
             </div>
