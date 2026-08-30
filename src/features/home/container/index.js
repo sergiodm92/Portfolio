@@ -8,6 +8,7 @@ import {
   Clients,
   Blogs,
   Contact,
+  Contributions,
 } from "../views";
 
 const HomeContainer = () => {
@@ -23,6 +24,7 @@ const HomeContainer = () => {
           <Banner />
           <Experience />
           <Projects />
+          <Contributions />
           {/* <Clients /> asd */}
           {/* <Blogs /> */}
           <Contact />

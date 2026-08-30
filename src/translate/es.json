@@ -54,6 +54,13 @@
   "works_and_projects": "Proyectos",
   "works_and_projects_description": "Algunos de mis Proyectos desarrollados de manera freelance para diferentes empresas, algunos privados otros públicos.",
   "projects_total": "{{total}} proyectos realizados",
+  "contributions_title": "Contribuciones en GitHub",
+  "contributions_description": "Mi actividad en proyectos open source y de clientes durante el último año.",
+  "contributions_total": "{{total}} contribuciones en el último año",
+  "contributions_loading": "Cargando contribuciones…",
+  "contributions_error": "Las contribuciones no están disponibles en este momento.",
+  "contributions_less": "Menos",
+  "contributions_more": "Más",
   "contact_me": "Contáctame",
   "contact_me_description": "Puedes enviarme un mensaje a mi correo electrónico por aquí o escribirme a travez de mis redes sociales.",
   "Freelance": {
