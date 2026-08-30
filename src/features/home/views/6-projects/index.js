@@ -22,13 +22,13 @@ export const Projects = () => {
   const handleCLick = (index) => {
     setActiveIndex(index);
     setProject(index);
-    setOpen(!isOpen);
+    setIsOpen(!isOpen);
   };
 
   const handleCLickModal = (index) => {
     setActiveIndex(index);
     setProject(index);
-    setOpen(!isOpen);
+    setIsOpen(!isOpen);
   };
 
   const handleCarousel = () => {
@@ -48,6 +48,9 @@ export const Projects = () => {
             <p className="text-slate-400 max-w-xl mx-auto text-[15px]">
               {t("works_and_projects_description")}
             </p>
+            <span className="mt-5 w-fit mx-auto inline-flex items-center rounded-full bg-amber-500/10 text-amber-500 px-4 py-1.5 text-sm font-semibold">
+              {t("projects_total", { total: projects.length })}
+            </span>
           </div>
           <div className="grid lg:grid-cols-4 md:grid-cols-4 grid-cols-1 mt-4 gap-[30px]">
             {projects.map((project, index) => {
@@ -71,7 +74,7 @@ export const Projects = () => {
           mainSrc={images[projectPos][photoIndex]}
           nextSrc={images[(photoIndex + 1) % images.length]}
           prevSrc={images[(photoIndex + images.length - 1) % images.length]}
-          onCloseRequest={() => setOpen(false)}
+          onCloseRequest={() => setIsOpen(false)}
           onMovePrevRequest={() =>
             setActiveIndex((photoIndex + images.length - 1) % images.length)
           }

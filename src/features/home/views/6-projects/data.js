@@ -1,11 +1,279 @@
 import { AiFillApi } from "react-icons/ai";
 import * as IconSi from "react-icons/si";
-import { DiMongodb } from "react-icons/di";
+import { DiJava, DiMongodb } from "react-icons/di";
 import { GrReactjs } from "react-icons/gr";
 
 const scale_1 = 1.2
 
 export const projects = [
+  {
+    title: "Pikapp",
+    subtitle: "Mobile App",
+    image: {
+      src: "/images/works/pikapp.png",
+      alt: "Pikapp mobile application",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "",
+    },
+    technologies: [
+      {
+        title: "React Native",
+        Icon: <IconSi.SiReact style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Laravel",
+        Icon: <IconSi.SiLaravel style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "PHP",
+        Icon: <IconSi.SiPhp style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Filament",
+        Icon: <AiFillApi style={{ scale: 2 }} />,
+      },
+    ],
+    info: {
+      text: "pikapp-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Involve",
+    subtitle: "Corporate site",
+    image: {
+      src: "/images/works/involve.png",
+      alt: "Involve software solutions website",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://involvepr.com/",
+    },
+    technologies: [
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "TypeScript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "involve-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "DR Full Code",
+    subtitle: "Landing page",
+    image: {
+      src: "/images/works/drfullcode.png",
+      alt: "DR Full Code software company website",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://www.drfullcode.tech/",
+    },
+    technologies: [
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "drfullcode-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "OrderNow",
+    subtitle: "Restaurant Platform",
+    image: {
+      src: "/images/works/ordernow.png",
+      alt: "OrderNow restaurant management platform",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://ordernow.drfullcode.tech/",
+    },
+    technologies: [
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Java",
+        Icon: <DiJava style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Spring Boot",
+        Icon: <IconSi.SiSpringboot style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "PostgreSQL",
+        Icon: <IconSi.SiPostgresql style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Docker",
+        Icon: <IconSi.SiDocker style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "ordernow-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Puello Herrera & Alies",
+    subtitle: "Landing & Dashboard",
+    image: {
+      src: "/images/works/phalegal.png",
+      alt: "Puello Herrera & Alies law firm website",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://phalegal.do/",
+    },
+    technologies: [
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "LinkedIn",
+        Icon: <IconSi.SiLinkedin style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Instagram",
+        Icon: <IconSi.SiInstagram style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "phalegal-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
+  {
+    title: "Ricsa",
+    subtitle: "Landing & Dashboard",
+    image: {
+      src: "/images/works/ricsa.png",
+      alt: "Ricsa financial company website",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://ricsa.com.ar/",
+    },
+    technologies: [
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "TypeScript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "ricsa-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
   {
     title: "NexEventa",
     subtitle: "Event Platform",
@@ -416,7 +684,6 @@ export const projects = [
       positionImage: "",
     },
   },
-  ,
   {
     title: "BSP Broker",
     subtitle: "Info page",
