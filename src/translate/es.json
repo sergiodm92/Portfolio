@@ -113,7 +113,18 @@
     "stack": "Stack",
     "experience": "Experiencia",
     "projects": "Proyectos",
+    "contributions": "Actividad",
     "contact": "Contacto"
+  },
+  "contributions": {
+    "label": "Actividad",
+    "title": "Historial de commits",
+    "subtitle": "Actividad de contribuciones en proyectos open source y de clientes durante el último año.",
+    "total": "contribuciones en el último año",
+    "loading": "Cargando actividad…",
+    "error": "La actividad no está disponible en este momento.",
+    "less": "Menos",
+    "more": "Más"
   },
   "hero": {
     "kicker": "Ingeniero de Software Full-Stack",

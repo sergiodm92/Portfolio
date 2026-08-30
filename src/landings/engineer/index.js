@@ -9,6 +9,7 @@ import Principles from "./sections/Principles";
 import Stack from "./sections/Stack";
 import Experience from "./sections/Experience";
 import Projects from "./sections/Projects";
+import Contributions from "./sections/Contributions";
 import Contact from "./sections/Contact";
 import Footer from "./sections/Footer";
 
@@ -62,6 +63,7 @@ const EngineerLanding = () => {
           <Stack />
           <Experience />
           <Projects />
+          <Contributions />
           <Contact />
         </main>
         <Footer />

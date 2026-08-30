@@ -8,7 +8,8 @@ const NAV_LINKS = [
   { num: "02", id: "stack", key: "Engineer.nav.stack" },
   { num: "03", id: "experience", key: "Engineer.nav.experience" },
   { num: "04", id: "projects", key: "Engineer.nav.projects" },
-  { num: "05", id: "contact", key: "Engineer.nav.contact" },
+  { num: "05", id: "contributions", key: "Engineer.nav.contributions" },
+  { num: "06", id: "contact", key: "Engineer.nav.contact" },
 ];
 
 const LINKEDIN_URL = "https://linkedin.com/in/sergio-david-full-stack";

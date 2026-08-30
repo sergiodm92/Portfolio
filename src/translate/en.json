@@ -114,7 +114,18 @@
     "stack": "Stack",
     "experience": "Experience",
     "projects": "Projects",
+    "contributions": "Activity",
     "contact": "Contact"
+  },
+  "contributions": {
+    "label": "Activity",
+    "title": "Commit history",
+    "subtitle": "Contribution activity across open source and client work over the last year.",
+    "total": "contributions in the last year",
+    "loading": "Loading activity…",
+    "error": "Activity is unavailable right now.",
+    "less": "Less",
+    "more": "More"
   },
   "hero": {
     "kicker": "Full-Stack Software Engineer",

@@ -79,7 +79,7 @@ export default function Contact() {
   return (
     <Section id="contact">
       <SectionHeading
-        index="05"
+        index="06"
         label={t("Engineer.contact.label")}
         title={t("Engineer.contact.title")}
         subtitle={t("Engineer.contact.subtitle")}

@@ -1,7 +1,8 @@
-import React, { useEffect, useMemo, useState } from "react";
+import React from "react";
 import { useTranslation } from "react-i18next";
+import { useContributions } from "@/common/hooks/useContributions";
 
-// Tailwind cannot see classes built at runtime, so every level is a literal.
+// Tailwind cannot see runtime-built class names, so every level is a literal.
 const LEVEL_CLASSES = [
   "bg-slate-200 dark:bg-slate-800",
   "bg-amber-500/25",
@@ -13,60 +14,8 @@ const LEVEL_CLASSES = [
 const WEEKDAY_LABEL_ROWS = [1, 3, 5];
 
 export const Contributions = () => {
-  const { t, i18n } = useTranslation();
-  const [data, setData] = useState(null);
-  const [status, setStatus] = useState("loading");
-
-  useEffect(() => {
-    let active = true;
-
-    fetch("/api/contributions")
-      .then((res) => {
-        if (!res.ok) throw new Error("request failed");
-        return res.json();
-      })
-      .then((payload) => {
-        if (!active) return;
-        setData(payload);
-        setStatus("ready");
-      })
-      .catch(() => {
-        if (active) setStatus("error");
-      });
-
-    return () => {
-      active = false;
-    };
-  }, []);
-
-  const locale = i18n.language?.startsWith("es") ? "es-ES" : "en-US";
-
-  // A month label belongs to the first week whose Sunday opens that month.
-  const monthLabels = useMemo(() => {
-    if (!data?.weeks) return [];
-
-    const formatter = new Intl.DateTimeFormat(locale, { month: "short" });
-    let lastMonth = null;
-
-    return data.weeks.map((week) => {
-      const firstDay = week[0];
-      if (!firstDay) return null;
-
-      const month = new Date(`${firstDay.date}T00:00:00`).getMonth();
-      if (month === lastMonth) return null;
-
-      lastMonth = month;
-      return formatter.format(new Date(`${firstDay.date}T00:00:00`));
-    });
-  }, [data, locale]);
-
-  const weekdayLabels = useMemo(() => {
-    const formatter = new Intl.DateTimeFormat(locale, { weekday: "short" });
-    // 2024-01-07 is a Sunday, so adding the row index walks the week.
-    return Array.from({ length: 7 }, (_, row) =>
-      formatter.format(new Date(2024, 0, 7 + row))
-    );
-  }, [locale]);
+  const { t } = useTranslation();
+  const { status, data, monthLabels, weekdayLabels } = useContributions();
 
   return (
     <section className="relative md:py-24 py-16" id="contributions">
@@ -101,7 +50,7 @@ export const Contributions = () => {
 
               <div className="overflow-x-auto">
                 <div className="inline-block min-w-full">
-                  <div className="flex gap-[3px] pl-8 mb-1">
+                  <div className="flex gap-[3px] pl-9 mb-1">
                     {monthLabels.map((label, index) => (
                       <span
                         key={`month-${index}`}
@@ -113,7 +62,7 @@ export const Contributions = () => {
                   </div>
 
                   <div className="flex gap-[3px]">
-                    <div className="flex flex-col gap-[3px] w-8 shrink-0">
+                    <div className="flex flex-col gap-[3px] w-9 shrink-0">
                       {weekdayLabels.map((label, row) => (
                         <span
                           key={`weekday-${row}`}
