@@ -1,7 +1,7 @@
 // Work experience data — single source of truth for dates, companies and roles.
 // Used by the Experience section (timeline) and the Hero (years of experience).
 
-export const careerStartDate = new Date("2021-07-01T00:00:00");
+export const careerStartDate = new Date("2022-07-01T00:00:00");
 
 export const calculateMonths = (startDate, endDate) => {
   let monthDifference = (endDate.getFullYear() - startDate.getFullYear()) * 12;
@@ -72,46 +72,18 @@ export const experienceData = [
     },
   },
   {
-    id: "freelance",
-    company: "Freelance",
-    role: "Full Stack Developer",
-    descriptionKey: "Experiences.freelance",
-    period: "2021-now",
-    startDate: new Date("2021-07-01T00:00:00"),
-    endDate: null,
-    side: "right",
-    logo: {
-      src: "/images/logos/freelance.jpg",
-      alt: "Freelance",
-    },
-  },
-  {
     id: "bussinesShop",
     company: "Bussines Shop",
     role: "Full Stack Developer",
     descriptionKey: "Experiences.bussinesShop",
-    period: "06/2023-01/2025",
+    period: "06/2023-07/2025",
     startDate: new Date("2023-05-01T00:00:00"),
-    endDate: new Date("2025-01-31T00:00:00"),
+    endDate: new Date("2025-07-31T00:00:00"),
     side: "right",
     logo: {
       src: "/images/logos/logo-bsp.png",
       alt: "Bussines Shop",
       large: true,
-    },
-  },
-  {
-    id: "branak",
-    company: "Branak",
-    role: "Jr. Front-End Developer",
-    descriptionKey: "Experiences.branak",
-    period: "2023-23 (2 months)",
-    startDate: null,
-    endDate: null,
-    side: "left",
-    logo: {
-      src: "/images/logos/branak.png",
-      alt: "Branak",
     },
   },
   {

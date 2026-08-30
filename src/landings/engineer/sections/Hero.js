@@ -132,7 +132,7 @@ export default function Hero() {
         </div>
         <div className="px-6 py-5">
           <p className="font-archivo font-bold text-2xl md:text-3xl text-[#e6edf3]">
-            15+
+            20+
           </p>
           <p className="mt-1 font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
             {t("Engineer.hero.statsProjects")}
@@ -140,7 +140,7 @@ export default function Hero() {
         </div>
         <div className="px-6 py-5">
           <p className="font-archivo font-bold text-2xl md:text-3xl text-[#e6edf3]">
-            5+
+            15+
           </p>
           <p className="mt-1 font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
             {t("Engineer.hero.statsCompanies")}
