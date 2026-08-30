@@ -6,90 +6,90 @@ import { GrReactjs } from "react-icons/gr";
 const scale_1 = 1.2
 
 export const projects = [
-  {
-    title: "Pikapp",
-    subtitle: "Mobile App",
-    image: {
-      src: "/images/works/pikapp.png",
-      alt: "Pikapp mobile application",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "",
-    },
-    technologies: [
-      {
-        title: "React Native",
-        Icon: <IconSi.SiReact style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Laravel",
-        Icon: <IconSi.SiLaravel style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "PHP",
-        Icon: <IconSi.SiPhp style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Filament",
-        Icon: <AiFillApi style={{ scale: 2 }} />,
-      },
-    ],
-    info: {
-      text: "pikapp-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
-  {
-    title: "Involve",
-    subtitle: "Corporate site",
-    image: {
-      src: "/images/works/involve.png",
-      alt: "Involve software solutions website",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://involvepr.com/",
-    },
-    technologies: [
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "TypeScript",
-        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Tailwind CSS",
-        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      },
-    ],
-    info: {
-      text: "involve-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
+  // {
+  //   title: "Pikapp",
+  //   subtitle: "Mobile App",
+  //   image: {
+  //     src: "/images/works/pikapp.png",
+  //     alt: "Pikapp mobile application",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "React Native",
+  //       Icon: <IconSi.SiReact style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Laravel",
+  //       Icon: <IconSi.SiLaravel style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "PHP",
+  //       Icon: <IconSi.SiPhp style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Filament",
+  //       Icon: <AiFillApi style={{ scale: 2 }} />,
+  //     },
+  //   ],
+  //   info: {
+  //     text: "pikapp-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
+  // {
+  //   title: "Involve",
+  //   subtitle: "Corporate site",
+  //   image: {
+  //     src: "/images/works/involve.png",
+  //     alt: "Involve software solutions website",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://involvepr.com/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "React",
+  //       Icon: <GrReactjs style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "TypeScript",
+  //       Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Tailwind CSS",
+  //       Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     },
+  //   ],
+  //   info: {
+  //     text: "involve-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
   {
     title: "DR Full Code",
     subtitle: "Landing page",
@@ -228,52 +228,52 @@ export const projects = [
       positionImage: "",
     },
   },
-  {
-    title: "Ricsa",
-    subtitle: "Landing & Dashboard",
-    image: {
-      src: "/images/works/ricsa.png",
-      alt: "Ricsa financial company website",
-    },
-    youtube: {
-      link: "",
-    },
-    website: {
-      link: "https://ricsa.com.ar/",
-    },
-    technologies: [
-      {
-        title: "React",
-        Icon: <GrReactjs style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "TypeScript",
-        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Next.js",
-        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "Tailwind CSS",
-        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "HTML5",
-        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-      },
-      {
-        title: "CSS3",
-        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-      },
-    ],
-    info: {
-      text: "ricsa-description",
-    },
-    carousel: {
-      positionImage: "",
-    },
-  },
+  // {
+  //   title: "Ricsa",
+  //   subtitle: "Landing & Dashboard",
+  //   image: {
+  //     src: "/images/works/ricsa.png",
+  //     alt: "Ricsa financial company website",
+  //   },
+  //   youtube: {
+  //     link: "",
+  //   },
+  //   website: {
+  //     link: "https://ricsa.com.ar/",
+  //   },
+  //   technologies: [
+  //     {
+  //       title: "React",
+  //       Icon: <GrReactjs style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "TypeScript",
+  //       Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Next.js",
+  //       Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "Tailwind CSS",
+  //       Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "HTML5",
+  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+  //     },
+  //     {
+  //       title: "CSS3",
+  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+  //     },
+  //   ],
+  //   info: {
+  //     text: "ricsa-description",
+  //   },
+  //   carousel: {
+  //     positionImage: "",
+  //   },
+  // },
   {
     title: "NexEventa",
     subtitle: "Event Platform",
