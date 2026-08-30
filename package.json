@@ -40,9 +40,6 @@
     "tiny-slider-react": "^0.5.7",
     "yup": "^1.3.2"
   },
-  "engines": {
-    "node": "24.x"
-  },
   "devDependencies": {
     "autoprefixer": "^10.0.1",
     "postcss": "^8",
