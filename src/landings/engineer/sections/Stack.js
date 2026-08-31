@@ -3,7 +3,7 @@ import { expertiseData } from "@/Data/data";
 import { Card, MonoLabel, Section, SectionHeading } from "../components/primitives";
 import { CardCarousel } from "../components/Carousel";
 
-const CATEGORY_ORDER = ["frontend", "backend", "database", "tools"];
+const CATEGORY_ORDER = ["languages", "frontend", "backend", "database", "tools"];
 
 export default function Stack() {
   const { t } = useTranslation();

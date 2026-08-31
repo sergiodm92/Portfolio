@@ -5,11 +5,41 @@ import * as IconSi from "react-icons/si";
 import * as Icon from "react-feather";
 import { DiMongodb } from "react-icons/di";
 import { BsDisplay } from "react-icons/bs";
-import { TbBrandNextjs } from "react-icons/tb";
+import { TbBrandNextjs, TbSql } from "react-icons/tb";
 import { BiServer } from "react-icons/bi";
 import { GrReactjs } from "react-icons/gr";
 
 export const expertiseData = [
+  {
+    title: "TypeScript",
+    Icon: <IconSi.SiTypescript style={{ scale: 1.6 }} />,
+    category: "languages",
+  },
+  {
+    title: "Python",
+    Icon: <IconSi.SiPython style={{ scale: 2 }} />,
+    category: "languages",
+  },
+  {
+    title: "Java",
+    Icon: <IconSi.SiOpenjdk style={{ scale: 2 }} />,
+    category: "languages",
+  },
+  {
+    title: "HTML",
+    Icon: <IconSi.SiHtml5 style={{ scale: 2 }} />,
+    category: "languages",
+  },
+  {
+    title: "CSS",
+    Icon: <IconSi.SiCss3 style={{ scale: 2 }} />,
+    category: "languages",
+  },
+  {
+    title: "SQL",
+    Icon: <TbSql style={{ scale: 1.8 }} />,
+    category: "languages",
+  },
   {
     title: "React",
     Icon: <GrReactjs style={{ scale: 1.6 }} />,
@@ -18,11 +48,6 @@ export const expertiseData = [
   {
     title: "Next.js",
     Icon: <TbBrandNextjs style={{ scale: 1.6 }} />,
-    category: "frontend",
-  },
-  {
-    title: "TypeScript",
-    Icon: <IconSi.SiTypescript style={{ scale: 1.6 }} />,
     category: "frontend",
   },
   {
@@ -51,18 +76,8 @@ export const expertiseData = [
     category: "backend",
   },
   {
-    title: "Python",
-    Icon: <IconSi.SiPython style={{ scale: 2 }} />,
-    category: "backend",
-  },
-  {
     title: "FastAPI",
     Icon: <IconSi.SiFastapi style={{ scale: 2 }} />,
-    category: "backend",
-  },
-  {
-    title: "Java",
-    Icon: <IconSi.SiOpenjdk style={{ scale: 2 }} />,
     category: "backend",
   },
   {
