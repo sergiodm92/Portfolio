@@ -5,6 +5,7 @@ import { I18nextProvider } from "react-i18next";
 import i18n from "../translate/i18n";
 import { Toaster } from "react-hot-toast";
 import { Poppins } from "next/font/google";
+import { GlobalLoader } from "@/common/global-loader/GlobalLoader";
 
 const poppins = Poppins({
   subsets: ["latin"],
@@ -17,6 +18,8 @@ export default function App({ Component, pageProps }) {
     <main
       className={`${poppins.variable} font-poppins text-base text-black dark:text-white dark:bg-slate-900 `}
     >
+      <GlobalLoader />
+
       <I18nextProvider i18n={i18n}>
         <Toaster
           toastOptions={{
