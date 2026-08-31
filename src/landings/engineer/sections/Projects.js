@@ -2,7 +2,7 @@ import { useState } from "react";
 import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { ExternalLink, Youtube } from "react-feather";
-import { projects } from "@/features/home/views/6-projects/data";
+import { projects } from "@/Data/projects";
 import {
   Section,
   SectionHeading,

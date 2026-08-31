@@ -44,52 +44,56 @@ export const projects = [
   //     positionImage: "",
   //   },
   // },
-  // {
-  //   title: "Involve",
-  //   subtitle: "Corporate site",
-  //   image: {
-  //     src: "/images/works/involve.png",
-  //     alt: "Involve software solutions website",
-  //   },
-  //   youtube: {
-  //     link: "",
-  //   },
-  //   website: {
-  //     link: "https://involvepr.com/",
-  //   },
-  //   technologies: [
-  //     {
-  //       title: "React",
-  //       Icon: <GrReactjs style={{ scale: scale_1 }} />,
-  //     },
-  //     {
-  //       title: "TypeScript",
-  //       Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
-  //     },
-  //     {
-  //       title: "Next.js",
-  //       Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
-  //     },
-  //     {
-  //       title: "Tailwind CSS",
-  //       Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
-  //     },
-  //     {
-  //       title: "HTML5",
-  //       Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
-  //     },
-  //     {
-  //       title: "CSS3",
-  //       Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
-  //     },
-  //   ],
-  //   info: {
-  //     text: "involve-description",
-  //   },
-  //   carousel: {
-  //     positionImage: "",
-  //   },
-  // },
+  {
+    title: "Involve",
+    subtitle: "Corporate site",
+    image: {
+      src: "/images/works/involvepr.png",
+      alt: "Involve software solutions website",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://involvepr.com/",
+    },
+    technologies: [
+      {
+        title: "React",
+        Icon: <GrReactjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "TypeScript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Next.js",
+        Icon: <IconSi.SiNextdotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "I18Next",
+        Icon: <IconSi.SiI18Next style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "HTML5",
+        Icon: <IconSi.SiHtml5 style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "CSS3",
+        Icon: <IconSi.SiCss3 style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "involve-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
   {
     title: "DR Full Code",
     subtitle: "Landing page",

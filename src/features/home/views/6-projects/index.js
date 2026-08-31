@@ -3,7 +3,7 @@ import Lightbox from "react-18-image-lightbox";
 import "../../../../../node_modules/react-18-image-lightbox/style.css";
 import { imagesWorksArray as images } from "../../../../Data/data";
 import { useTranslation } from "react-i18next";
-import { projects } from "./data";
+import { projects } from "@/Data/projects";
 import { CardProject } from "./components/card";
 import { Modal } from "./components/modal";
 import ModalVideo from "react-modal-video";
