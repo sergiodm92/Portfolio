@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" fill="none">
+  <title>DS — Sergio David</title>
+  <rect x="1.5" y="1.5" width="45" height="45" rx="10" fill="#0e141b" stroke="#1d2733" stroke-width="2"/>
+  <path d="M9 15h5.5a9 9 0 0 1 0 18H9z" stroke="#e6edf3" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M38 18.7c0-2.3-2.4-3.7-5.2-3.7-2.9 0-5.3 1.5-5.3 3.9 0 2.6 2.4 3.4 5.3 4.1 2.9.7 5.4 1.5 5.4 4.2 0 2.5-2.4 3.8-5.4 3.8-2.9 0-5.3-1.4-5.3-3.6" stroke="#34d399" stroke-width="3" stroke-linecap="round"/>
+</svg>

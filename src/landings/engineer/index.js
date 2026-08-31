@@ -38,6 +38,8 @@ const EngineerLanding = () => {
           name="description"
           content="Full-stack software engineer focused on clean architecture, scalability and security. React, Next.js, Node.js, TypeScript."
         />
+        {/* SVG icon where supported; public/favicon.ico stays the fallback. */}
+        <link rel="icon" href="/logo.svg" type="image/svg+xml" />
       </Head>
 
       {/* Blueprint grid backdrop */}

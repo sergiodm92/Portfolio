@@ -1,7 +1,8 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { Linkedin, Menu, X } from "react-feather";
+import { GitHub, Linkedin, Menu, X } from "react-feather";
 import i18n from "@/translate/i18n";
+import { Logo } from "../components/Logo";
 
 const NAV_LINKS = [
   { num: "01", id: "principles", key: "Engineer.nav.principles" },
@@ -12,6 +13,7 @@ const NAV_LINKS = [
   { num: "06", id: "contact", key: "Engineer.nav.contact" },
 ];
 
+const GITHUB_URL = "https://github.com/sergiodm92";
 const LINKEDIN_URL = "https://linkedin.com/in/sergio-david-full-stack";
 
 export default function Nav() {
@@ -36,15 +38,18 @@ export default function Nav() {
         <a
           href="#"
           onClick={scrollToTop}
-          className="font-jmono text-sm text-[#e6edf3] hover:text-emerald-400 transition-colors"
+          className="flex items-center gap-2.5 font-jmono text-sm text-[#e6edf3] hover:text-emerald-400 transition-colors"
         >
-          <span className="text-emerald-400">~/</span>
-          sergio.david
-          <span
-            className="text-emerald-400 animate-pulse motion-reduce:animate-none"
-            aria-hidden="true"
-          >
-            _
+          <Logo size={28} />
+          <span>
+            <span className="text-emerald-400">~/</span>
+            david.sergio
+            <span
+              className="text-emerald-400 animate-pulse motion-reduce:animate-none"
+              aria-hidden="true"
+            >
+              _
+            </span>
           </span>
         </a>
 
@@ -71,6 +76,16 @@ export default function Nav() {
           >
             {i18n.language === "es" ? "EN" : "ES"}
           </button>
+
+          <a
+            href={GITHUB_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label={t("Engineer.a11y.github")}
+            className="text-[#8b98a5] hover:text-emerald-400 transition-colors p-1.5"
+          >
+            <GitHub size={16} />
+          </a>
 
           <a
             href={LINKEDIN_URL}
