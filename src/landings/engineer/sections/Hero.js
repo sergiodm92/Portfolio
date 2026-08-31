@@ -7,6 +7,7 @@ import {
   StatusDot,
 } from "../components/primitives";
 import { getYearsOfExperience } from "@/Data/experience";
+import { Counter } from "../components/Counter";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -124,7 +125,7 @@ export default function Hero() {
       >
         <div className="px-6 py-5">
           <p className="font-archivo font-bold text-2xl md:text-3xl text-[#e6edf3]">
-            {years}+
+            <Counter value={years} suffix="+" />
           </p>
           <p className="mt-1 font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
             {t("Engineer.hero.statsYears")}
@@ -132,7 +133,7 @@ export default function Hero() {
         </div>
         <div className="px-6 py-5">
           <p className="font-archivo font-bold text-2xl md:text-3xl text-[#e6edf3]">
-            20+
+            <Counter value={20} suffix="+" />
           </p>
           <p className="mt-1 font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
             {t("Engineer.hero.statsProjects")}
@@ -140,7 +141,7 @@ export default function Hero() {
         </div>
         <div className="px-6 py-5">
           <p className="font-archivo font-bold text-2xl md:text-3xl text-[#e6edf3]">
-            15+
+            <Counter value={15} suffix="+" />
           </p>
           <p className="mt-1 font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
             {t("Engineer.hero.statsCompanies")}
