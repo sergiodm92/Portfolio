@@ -289,7 +289,7 @@ export const projects = [
       link: "",
     },
     website: {
-      link: "https://nexeventa.com/",
+      link: "https://www.nexeventa.com/",
     },
     technologies: [
       {
@@ -323,6 +323,18 @@ export const projects = [
       src: "/images/works/gestioncarnes.png",
       alt: "Don alberto gestión image",
     },
+    images: [
+      { src: "/images/works/gestioncarnes.png", alt: "Don Alberto Gestión — login" },
+      { src: "/images/works/gestion2.jpg", alt: "Don Alberto Gestión — screen 2" },
+      { src: "/images/works/gestion3.jpg", alt: "Don Alberto Gestión — screen 3" },
+      { src: "/images/works/gestion4.jpg", alt: "Don Alberto Gestión — screen 4" },
+      { src: "/images/works/gestion5.jpg", alt: "Don Alberto Gestión — screen 5" },
+      { src: "/images/works/gestion6.jpg", alt: "Don Alberto Gestión — screen 6" },
+      { src: "/images/works/gestion7.jpg", alt: "Don Alberto Gestión — screen 7" },
+      { src: "/images/works/gestion8.jpg", alt: "Don Alberto Gestión — screen 8" },
+      { src: "/images/works/gestion9.jpg", alt: "Don Alberto Gestión — screen 9" },
+      { src: "/images/works/gestion10.jpg", alt: "Don Alberto Gestión — screen 10" },
+    ],
     youtube: {
       link: "Xgg6sWChzWs",
     },
@@ -753,6 +765,11 @@ export const projects = [
       src: "/images/works/monbasa0.png",
       alt: "",
     },
+    images: [
+      { src: "/images/works/monbasa0.png", alt: "Cantera Monbasa — home" },
+      { src: "/images/works/monbasa.png", alt: "Cantera Monbasa — hero detail" },
+      { src: "/images/works/monbasa1.png", alt: "Cantera Monbasa — mobile view" },
+    ],
     youtube: {
       link: "",
     },
@@ -795,6 +812,11 @@ export const projects = [
       src: "/images/works/blackfrida3.png",
       alt: "",
     },
+    images: [
+      { src: "/images/works/blackfrida3.png", alt: "BlackFrida — home" },
+      { src: "/images/works/blackfrida.png", alt: "BlackFrida — about section" },
+      { src: "/images/works/blackfrida2.png", alt: "BlackFrida — services section" },
+    ],
     youtube: {
       link: "",
     },
@@ -1215,3 +1237,15 @@ export const projects = [
   //   },
   // },
 ];
+
+/**
+ * Normalizes a project's artwork into a gallery.
+ *
+ * Projects declare either a single `image` or an ordered `images` array; both
+ * shapes exist in the data, so every consumer reads through this helper instead
+ * of branching on the field.
+ */
+export const getProjectImages = (project) => {
+  if (project?.images?.length) return project.images;
+  return project?.image ? [project.image] : [];
+};

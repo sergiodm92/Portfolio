@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { expertiseData } from "@/Data/data";
 import { Card, MonoLabel, Section, SectionHeading } from "../components/primitives";
+import { CardCarousel } from "../components/Carousel";
 
 const CATEGORY_ORDER = ["frontend", "backend", "database", "tools"];
 
@@ -35,9 +36,21 @@ export default function Stack() {
             </span>
           </div>
 
-          <ul className="mt-4 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 list-none">
+          <CardCarousel
+            className="mt-4"
+            as="ul"
+            itemAs="li"
+            controls="none"
+            gridClassName="md:grid-cols-3 lg:grid-cols-4"
+            gapClassName="gap-3"
+            itemWidthClassName="w-[46%] sm:w-[31%]"
+            label={t(`Engineer.stack.${group.category}`)}
+          >
             {group.items.map((tech) => (
-              <Card as="li" key={tech.title} className="p-4 flex items-center gap-3">
+              <Card
+                key={tech.title}
+                className="flex h-full items-center gap-3 p-4"
+              >
                 <span
                   className="h-6 w-6 shrink-0 flex items-center justify-center text-emerald-400"
                   aria-hidden="true"
@@ -49,7 +62,7 @@ export default function Stack() {
                 </span>
               </Card>
             ))}
-          </ul>
+          </CardCarousel>
         </div>
       ))}
     </Section>

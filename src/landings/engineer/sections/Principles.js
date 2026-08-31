@@ -1,6 +1,7 @@
 import { useTranslation } from "react-i18next";
 import { Code, Layers, TrendingUp, Shield } from "react-feather";
 import { Section, SectionHeading, Card } from "../components/primitives";
+import { CardCarousel } from "../components/Carousel";
 
 const PRINCIPLES = [
   {
@@ -41,7 +42,11 @@ export default function Principles() {
         subtitle={t("Engineer.principles.subtitle")}
       />
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <CardCarousel
+        gridClassName="md:grid-cols-2 lg:grid-cols-4"
+        label={t("Engineer.principles.title")}
+        labels={{ goTo: t("Engineer.carousel.goTo") }}
+      >
         {PRINCIPLES.map(({ index, Icon, titleKey, descKey }, i) => (
           <div
             key={index}
@@ -70,7 +75,7 @@ export default function Principles() {
             </Card>
           </div>
         ))}
-      </div>
+      </CardCarousel>
     </Section>
   );
 }

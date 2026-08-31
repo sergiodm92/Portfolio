@@ -1,14 +1,14 @@
 import { useState } from "react";
-import Image from "next/image";
 import { useTranslation } from "react-i18next";
 import { ExternalLink, Youtube } from "react-feather";
-import { projects } from "@/Data/projects";
+import { projects, getProjectImages } from "@/Data/projects";
 import {
   Section,
   SectionHeading,
   Card,
   Button,
 } from "../components/primitives";
+import { CardCarousel, ImageCarousel } from "../components/Carousel";
 
 const INITIAL_COUNT = 6;
 
@@ -21,21 +21,30 @@ const ProjectCard = ({ project, animate, delay }) => {
     ? { "data-animate": "fade-up", "data-delay": String(delay % 3) }
     : {};
 
+  const images = getProjectImages(project);
+
   return (
     <Card
       as="article"
-      className="group flex flex-col overflow-hidden"
+      className="group flex h-full flex-col overflow-hidden"
       {...animateProps}
     >
-      <div className="relative aspect-[16/9] overflow-hidden border-b border-[#1d2733]">
-        <Image
-          src={project.image.src}
-          alt={project.image.alt || project.title}
-          fill
-          sizes="(max-width: 768px) 100vw, 50vw"
-          className="object-cover object-top transition-transform duration-500 group-hover:scale-[1.03]"
-        />
-      </div>
+      <ImageCarousel
+        images={images}
+        alt={project.title}
+        sizes="(max-width: 768px) 100vw, 50vw"
+        className="aspect-[16/9] border-b border-[#1d2733]"
+        imageClassName="transition-transform duration-500 group-hover:scale-[1.03]"
+        zoomable
+        labels={{
+          gallery: t("Engineer.carousel.gallery", { name: project.title }),
+          expand: t("Engineer.carousel.expand", { name: project.title }),
+          close: t("Engineer.carousel.close"),
+          previous: t("Engineer.carousel.previous"),
+          next: t("Engineer.carousel.next"),
+          goTo: t("Engineer.carousel.goTo"),
+        }}
+      />
 
       <div className="flex flex-1 flex-col gap-3 p-6">
         <div className="flex items-baseline justify-between gap-3">
@@ -111,7 +120,12 @@ export default function Projects() {
         subtitle={t("Engineer.projects.subtitle")}
       />
 
-      <div className="grid gap-5 md:grid-cols-2">
+      <CardCarousel
+        gridClassName="md:grid-cols-2"
+        gapClassName="gap-5"
+        label={t("Engineer.projects.title")}
+        labels={{ goTo: t("Engineer.carousel.goTo") }}
+      >
         {visibleProjects.map((project, i) => (
           <ProjectCard
             key={project.title}
@@ -120,7 +134,7 @@ export default function Projects() {
             delay={i}
           />
         ))}
-      </div>
+      </CardCarousel>
 
       {hasMore && (
         <div className="mt-10 flex justify-center" data-animate="fade-up">

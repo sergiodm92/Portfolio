@@ -30,6 +30,37 @@ body {
   .text-balance {
     text-wrap: balance;
   }
+
+  /* Carousel tracks scroll horizontally but must not paint a scrollbar. */
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ========== Carousel track ========== */
+
+/*
+ * `src/assets/css/tailwind.css` is a vendored, prebuilt template stylesheet that
+ * `_app.js` imports AFTER this file. Its base `.flex` and `.px-6` utilities are
+ * emitted later in the bundle with equal specificity and the same `!important`
+ * (see `important: true` in tailwind.config.js), so they beat any `md:` utility
+ * generated here. That makes the shelf-to-grid switch impossible to express with
+ * `md:grid` / `md:px-0` alone. Repeating the class raises specificity, so this
+ * rule wins no matter how the two stylesheets end up ordered.
+ *
+ * Column counts stay in Tailwind (`md:grid-cols-*`) — those have no conflicting
+ * base utility in the vendored sheet.
+ */
+@media (min-width: 768px) {
+  .carousel-track.carousel-track {
+    display: grid !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+  }
 }
 
 /* ========== Scroll Animations ========== */

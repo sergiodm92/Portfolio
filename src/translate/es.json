@@ -121,6 +121,9 @@
     "title": "Historial de commits",
     "subtitle": "Actividad de contribuciones en proyectos open source y de clientes durante el último año.",
     "total": "contribuciones en el último año",
+    "dayNone": "Sin contribuciones",
+    "dayCount_one": "{{count}} contribución",
+    "dayCount_other": "{{count}} contribuciones",
     "loading": "Cargando actividad…",
     "error": "La actividad no está disponible en este momento.",
     "less": "Menos",
@@ -151,6 +154,7 @@
     "changeLanguage": "Cambiar idioma",
     "openMenu": "Abrir menú",
     "closeMenu": "Cerrar menú",
+    "github": "Perfil de GitHub",
     "linkedin": "Perfil de LinkedIn",
     "backToTop": "Volver arriba"
   },
@@ -179,6 +183,7 @@
     "label": "Stack",
     "title": "Tecnologías con las que trabajo",
     "subtitle": "Herramientas elegidas por confiabilidad y madurez del ecosistema — no por moda.",
+    "languages": "Lenguajes",
     "frontend": "Frontend",
     "backend": "Backend",
     "database": "Bases de datos",
@@ -201,6 +206,14 @@
     "video": "Ver demo",
     "more": "Ver todos los proyectos",
     "less": "Ver menos"
+  },
+  "carousel": {
+    "gallery": "Capturas de {{name}}",
+    "previous": "Imagen anterior",
+    "next": "Imagen siguiente",
+    "goTo": "Ir a la diapositiva",
+    "expand": "Ver {{name}} en tamaño completo",
+    "close": "Cerrar galería"
   },
   "contact": {
     "label": "Contacto",

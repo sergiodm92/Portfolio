@@ -122,6 +122,9 @@
     "title": "Commit history",
     "subtitle": "Contribution activity across open source and client work over the last year.",
     "total": "contributions in the last year",
+    "dayNone": "No contributions",
+    "dayCount_one": "{{count}} contribution",
+    "dayCount_other": "{{count}} contributions",
     "loading": "Loading activity…",
     "error": "Activity is unavailable right now.",
     "less": "Less",
@@ -152,6 +155,7 @@
     "changeLanguage": "Change language",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
+    "github": "GitHub profile",
     "linkedin": "LinkedIn profile",
     "backToTop": "Back to top"
   },
@@ -180,6 +184,7 @@
     "label": "Stack",
     "title": "Technologies I work with",
     "subtitle": "Tools chosen for reliability and ecosystem maturity — not hype.",
+    "languages": "Languages",
     "frontend": "Frontend",
     "backend": "Backend",
     "database": "Databases",
@@ -202,6 +207,14 @@
     "video": "Watch demo",
     "more": "Show all projects",
     "less": "Show less"
+  },
+  "carousel": {
+    "gallery": "{{name}} screenshots",
+    "previous": "Previous image",
+    "next": "Next image",
+    "goTo": "Go to slide",
+    "expand": "View {{name}} full size",
+    "close": "Close gallery"
   },
   "contact": {
     "label": "Contact",
