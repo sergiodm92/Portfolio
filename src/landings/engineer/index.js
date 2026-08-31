@@ -3,6 +3,7 @@ import Head from "next/head";
 import { archivo, jetbrainsMono } from "./fonts";
 import { useScrollAnimation } from "@/common/hooks/useScrollAnimation";
 import i18n from "@/translate/i18n";
+import { BinaryField } from "./components/BinaryField";
 import Nav from "./sections/Nav";
 import Hero from "./sections/Hero";
 import Principles from "./sections/Principles";
@@ -56,6 +57,9 @@ const EngineerLanding = () => {
             "radial-gradient(ellipse 80% 60% at 50% 0%, black 40%, transparent 100%)",
         }}
       />
+
+      {/* Binary field — same layer as the grid, only visible while scrolling */}
+      <BinaryField />
 
       <div className="relative z-1">
         <Nav />
