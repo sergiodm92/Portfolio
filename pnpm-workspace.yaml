@@ -1,3 +1,11 @@
+# Single-package repo. The `packages` field is required because pnpm 9 — which
+# Vercel selects by project creation date — reads any pnpm-workspace.yaml as a
+# monorepo declaration and fails with "packages field missing or empty".
+packages:
+  - "."
+
+# pnpm 11 flipped strictDepBuilds to true, so ignored build scripts became a
+# hard install error. core-js only prints a funding notice on postinstall.
 allowBuilds:
   core-js: false
   core-js-pure: false
