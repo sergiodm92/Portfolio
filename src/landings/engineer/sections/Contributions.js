@@ -8,8 +8,8 @@ import { Section, SectionHeading, Card } from "../components/primitives";
 const LEVEL_CLASSES = [
   "bg-[#121a23]",
   "bg-emerald-400/25",
-  "bg-emerald-400/45",
-  "bg-emerald-400/70",
+  "bg-emerald-400/50",
+  "bg-emerald-400/75",
   "bg-emerald-400",
 ];
 
