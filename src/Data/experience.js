@@ -73,7 +73,7 @@ export const experienceData = [
   },
   {
     id: "bussinesShop",
-    company: "Bussines Shop",
+    company: "Business Shop",
     role: "Full Stack Developer",
     descriptionKey: "Experiences.bussinesShop",
     period: "06/2023-07/2025",
@@ -82,13 +82,13 @@ export const experienceData = [
     side: "right",
     logo: {
       src: "/images/logos/logo-bsp.png",
-      alt: "Bussines Shop",
+      alt: "Business Shop",
       large: true,
     },
   },
   {
     id: "globalLogic",
-    company: "Global Logic",
+    company: "GlobalLogic",
     role: "Jr. Full Stack developer",
     descriptionKey: "Experiences.globalLogic",
     period: "2022-23 (8 months)",
@@ -97,7 +97,7 @@ export const experienceData = [
     side: "right",
     logo: {
       src: "/images/logos/globallogic.png",
-      alt: "Global Logic",
+      alt: "GlobalLogic",
     },
   },
 ];

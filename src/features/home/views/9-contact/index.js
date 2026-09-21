@@ -171,10 +171,10 @@ export const Contact = () => {
                     Email
                   </h5>
                   <Link
-                    href="mailto:contact@example.com"
+                    href="mailto:sergiodmfullstack@gmail.com"
                     className="text-slate-400 text-[15px]"
                   >
-                    crgiodm@gmail.com
+                    sergiodmfullstack@gmail.com
                   </Link>
                 </div>
               </div>

@@ -102,7 +102,7 @@
     "total": "Total experience",
     "involve": "Building modern, scalable web interfaces using React, TypeScript and React Hooks as part of an international remote team. Implementing reusable components, integrating RESTful APIs, and collaborating with agile methodologies (Scrum/Kanban).",
     "freelance": "I developed various projects independently, such as landing pages, business management software, and invitation cards for weddings and birthdays.",
-    "bussinesShop": "I worked on various projects within the Bussines Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
+    "bussinesShop": "I worked on various projects within the Business Shop ecosystem, creating backend services, collaborating on the administration panel, and developing various presentation pages for digital products and services.",
     "branak": "I collaborated on troubleshooting and development for an English teaching platform known as Branak.",
     "globalLogic": "I worked on maintenance tasks for various clients, solving issues in both backend and frontend systems."
 },
@@ -227,7 +227,9 @@
     "send": "Send message",
     "sending": "Sending…",
     "success": "Message sent. I'll get back to you soon.",
-    "error": "Something went wrong. Please try again or reach me on LinkedIn."
+    "error": "Something went wrong. Please try again or reach me on LinkedIn.",
+    "resume": "Resume",
+    "resumeAction": "Download PDF"
   },
   "footer": {
     "built": "Designed & built by Sergio David",

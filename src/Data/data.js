@@ -193,7 +193,7 @@ export const project = [
 export const blogData = [
   {
     image: "/images/pages/bsp.png",
-    title: "Bussiness Shop",
+    title: "Business Shop",
     desc: "The phrasal sequence of the is now so that many campaign and benefit",
     link: "https://www.businessshop.ai/",
   },

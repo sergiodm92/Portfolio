@@ -1,8 +1,8 @@
 import { useEffect } from "react";
-import Head from "next/head";
 import { archivo, jetbrainsMono } from "./fonts";
 import { useScrollAnimation } from "@/common/hooks/useScrollAnimation";
 import i18n from "@/translate/i18n";
+import Seo from "./components/Seo";
 import { BinaryField } from "./components/BinaryField";
 import Nav from "./sections/Nav";
 import Hero from "./sections/Hero";
@@ -33,15 +33,7 @@ const EngineerLanding = () => {
     <div
       className={`${archivo.variable} ${jetbrainsMono.variable} relative min-h-screen bg-[#0a0e13] font-archivo text-[#e6edf3] antialiased selection:bg-emerald-400/30`}
     >
-      <Head>
-        <title>Sergio David — Software Engineer</title>
-        <meta
-          name="description"
-          content="Full-stack software engineer focused on clean architecture, scalability and security. React, Next.js, Node.js, TypeScript."
-        />
-        {/* SVG icon where supported; public/favicon.ico stays the fallback. */}
-        <link rel="icon" href="/logo.svg" type="image/svg+xml" />
-      </Head>
+      <Seo />
 
       {/* Blueprint grid backdrop */}
       <div

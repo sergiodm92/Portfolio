@@ -1,16 +1,14 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import toast from "react-hot-toast";
-import { Mail, Linkedin, Send } from "react-feather";
+import { Mail, Linkedin, Send, Download } from "react-feather";
 import {
   Section,
   SectionHeading,
   Card,
   Button,
 } from "../components/primitives";
-
-const EMAIL = "crgiodm@gmail.com";
-const LINKEDIN_URL = "https://linkedin.com/in/sergio-david-full-stack";
+import { EMAIL, LINKEDIN_URL } from "../seo";
 
 const EMAIL_REGEX = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -29,7 +27,10 @@ const INITIAL_FIELDS = {
 };
 
 export default function Contact() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  // Two files live in public/pdfs; serve the one that matches the UI language.
+  const resumeHref =
+    i18n.language === "es" ? "/pdfs/cv.pdf" : "/pdfs/cvenglish.pdf";
   const [fields, setFields] = useState(INITIAL_FIELDS);
   const [sending, setSending] = useState(false);
 
@@ -115,6 +116,24 @@ export default function Contact() {
               </span>
               <span className="text-sm text-[#e6edf3]">
                 /in/sergio-david-full-stack
+              </span>
+            </span>
+          </Card>
+
+          {/* A recruiter who wants to forward you needs a file to attach. */}
+          <Card
+            as="a"
+            href={resumeHref}
+            download
+            className="p-4 flex items-center gap-3"
+          >
+            <Download size={16} className="text-emerald-400 shrink-0" />
+            <span className="flex flex-col">
+              <span className="font-jmono text-[11px] uppercase tracking-widest text-[#5c6873]">
+                {t("Engineer.contact.resume")}
+              </span>
+              <span className="text-sm text-[#e6edf3]">
+                {t("Engineer.contact.resumeAction")}
               </span>
             </span>
           </Card>

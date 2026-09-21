@@ -44,7 +44,7 @@ const Footer = () => {
               <li className="inline">
                 {" "}
                 <Link
-                  href="https://linkedin.com/in/sergio-david-full-stack"
+                  href="https://www.linkedin.com/in/sergio-david-full-stack"
                   target="_blank"
                   className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-blue-500 dark:hover:border-blue-500 hover:bg-blue-500 dark:hover:bg-blue-500"
                 >
@@ -58,7 +58,7 @@ const Footer = () => {
               <li className="inline">
                 {" "}
                 <Link
-                  href="mailto:crgiodm@gmail.com"
+                  href="mailto:sergiodmfullstack@gmail.com"
                   className="btn btn-icon btn-sm border border-gray-800 rounded-md hover:border-blue-500 dark:hover:border-blue-500 hover:bg-blue-500 dark:hover:bg-blue-500"
                 >
                   <Unicons.UilEnvelope width={16} />

@@ -26,7 +26,7 @@ export default function Footer() {
 
           <div className="flex items-center gap-3">
             <a
-              href="https://linkedin.com/in/sergio-david-full-stack"
+              href="https://www.linkedin.com/in/sergio-david-full-stack"
               target="_blank"
               rel="noopener noreferrer"
               aria-label={t("Engineer.a11y.linkedin")}

@@ -14,7 +14,7 @@ const NAV_LINKS = [
 ];
 
 const GITHUB_URL = "https://github.com/sergiodm92";
-const LINKEDIN_URL = "https://linkedin.com/in/sergio-david-full-stack";
+const LINKEDIN_URL = "https://www.linkedin.com/in/sergio-david-full-stack";
 
 export default function Nav() {
   const { t } = useTranslation();
