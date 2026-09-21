@@ -26,7 +26,19 @@ export const MonoLabel = ({ children, className = "" }) => (
 );
 
 export const Section = ({ id, children, className = "" }) => (
-  <section id={id} className={`relative py-20 md:py-28 ${className}`}>
+  // tabIndex={-1}: not in the normal Tab order (sequential navigation is
+  // untouched), but a valid target for .focus() — the hero terminal's `cd`
+  // command uses this so a keyboard/screen-reader user who "navigates"
+  // somewhere actually lands there, not just watches the viewport scroll.
+  <section
+    id={id}
+    tabIndex={-1}
+    // Plain `focus:` (not `focus-visible:`): this target is only ever
+    // reached programmatically, never by Tab order, so there's no "was it a
+    // mouse click" heuristic to defer to — it should always be visible when
+    // it lands.
+    className={`relative py-20 md:py-28 focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-emerald-400 ${className}`}
+  >
     <div className="mx-auto w-full max-w-6xl px-6">{children}</div>
   </section>
 );

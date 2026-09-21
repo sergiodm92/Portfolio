@@ -8,7 +8,10 @@ export default function Footer() {
   const { t } = useTranslation();
 
   return (
-    <footer className="border-t border-[#1d2733] bg-[#0a0e13]">
+    <footer
+      tabIndex={-1}
+      className="border-t border-[#1d2733] bg-[#0a0e13] focus:outline focus:outline-2 focus:outline-offset-2 focus:outline-emerald-400"
+    >
       <div className="mx-auto max-w-6xl px-6 py-10">
         <p className="mb-6 font-jmono text-xs text-[#5c6873]">
           <span className="text-emerald-400">$</span> exit 0

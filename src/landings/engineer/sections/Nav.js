@@ -3,18 +3,8 @@ import { useTranslation } from "react-i18next";
 import { GitHub, Linkedin, Menu, X } from "react-feather";
 import i18n from "@/translate/i18n";
 import { Logo } from "../components/Logo";
-
-const NAV_LINKS = [
-  { num: "01", id: "principles", key: "Engineer.nav.principles" },
-  { num: "02", id: "stack", key: "Engineer.nav.stack" },
-  { num: "03", id: "experience", key: "Engineer.nav.experience" },
-  { num: "04", id: "projects", key: "Engineer.nav.projects" },
-  { num: "05", id: "contributions", key: "Engineer.nav.contributions" },
-  { num: "06", id: "contact", key: "Engineer.nav.contact" },
-];
-
-const GITHUB_URL = "https://github.com/sergiodm92";
-const LINKEDIN_URL = "https://www.linkedin.com/in/sergio-david-full-stack";
+import { NAV_LINKS } from "../nav-links";
+import { GITHUB_URL, LINKEDIN_URL } from "../seo";
 
 export default function Nav() {
   const { t } = useTranslation();
@@ -44,10 +34,7 @@ export default function Nav() {
           <span>
             <span className="text-emerald-400">~/</span>
             david.sergio
-            <span
-              className="text-emerald-400 animate-pulse motion-reduce:animate-none"
-              aria-hidden="true"
-            >
+            <span className="term-cursor text-emerald-400" aria-hidden="true">
               _
             </span>
           </span>

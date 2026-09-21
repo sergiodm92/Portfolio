@@ -143,6 +143,42 @@
     "terminalRole": "ingeniero full-stack · react · node · typescript",
     "terminalUptime": "{{years}}+ años en producción"
   },
+  "terminal": {
+    "inputLabel": "Entrada de terminal — escribí un comando y presioná Enter",
+    "regionLabel": "Terminal interactiva de Sergio",
+    "help": {
+      "help": "lista los comandos disponibles",
+      "ls": "lista las secciones",
+      "cd": "hace scroll a una sección",
+      "cat": "imprime el stack",
+      "git": "muestra el historial laboral como commits",
+      "open": "abre un perfil en una pestaña nueva",
+      "curl": "descarga el currículum",
+      "lang": "cambia el idioma del sitio",
+      "clear": "limpia la terminal",
+      "exit": "cierra la sesión",
+      "sudo": "ya vas a ver",
+      "whoami": "imprime el usuario",
+      "role": "imprime el rol",
+      "uptime": "imprime los años en producción",
+      "status": "imprime la disponibilidad"
+    },
+    "output": {
+      "noSuchSection": "no existe esa sección",
+      "noSuchFile": "no existe el archivo o directorio",
+      "unknownSubcommand": "subcomando desconocido",
+      "openUsage": "uso: open github|linkedin",
+      "opening": "abriendo",
+      "couldNotResolve": "no se pudo resolver",
+      "downloading": "descargando",
+      "locale": "idioma → {{lang}}",
+      "exitSaving": "Guardando sesión...",
+      "exitDone": "[Proceso completado]",
+      "sudoDenied": "sudo: hire sergio",
+      "sudoPassword": "[sudo] contraseña para recruiter:",
+      "sudoGranted": "Permiso concedido. Abriendo contacto…"
+    }
+  },
   "duration": {
     "month": "{{count}} mes",
     "months": "{{count}} meses",

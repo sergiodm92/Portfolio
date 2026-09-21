@@ -144,6 +144,42 @@
     "terminalRole": "full-stack engineer · react · node · typescript",
     "terminalUptime": "{{years}}+ years in production"
   },
+  "terminal": {
+    "inputLabel": "Terminal input — type a command and press Enter",
+    "regionLabel": "Sergio's interactive terminal",
+    "help": {
+      "help": "list available commands",
+      "ls": "list sections",
+      "cd": "scroll to a section",
+      "cat": "print the stack",
+      "git": "show work history as commits",
+      "open": "open a profile in a new tab",
+      "curl": "download the resume",
+      "lang": "switch site language",
+      "clear": "clear the terminal",
+      "exit": "close the session",
+      "sudo": "you'll see",
+      "whoami": "print the user",
+      "role": "print the role",
+      "uptime": "print years in production",
+      "status": "print availability"
+    },
+    "output": {
+      "noSuchSection": "no such section",
+      "noSuchFile": "no such file or directory",
+      "unknownSubcommand": "unknown subcommand",
+      "openUsage": "usage: open github|linkedin",
+      "opening": "opening",
+      "couldNotResolve": "could not resolve",
+      "downloading": "downloading",
+      "locale": "locale → {{lang}}",
+      "exitSaving": "Saving session...",
+      "exitDone": "[Process completed]",
+      "sudoDenied": "sudo: hire sergio",
+      "sudoPassword": "[sudo] password for recruiter:",
+      "sudoGranted": "Permission granted. Opening contact…"
+    }
+  },
   "duration": {
     "month": "{{count}} month",
     "months": "{{count}} months",

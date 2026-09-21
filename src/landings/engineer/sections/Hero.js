@@ -8,6 +8,7 @@ import {
 } from "../components/primitives";
 import { getYearsOfExperience } from "@/Data/experience";
 import { Counter } from "../components/Counter";
+import Terminal from "../components/Terminal";
 
 export default function Hero() {
   const { t } = useTranslation();
@@ -35,7 +36,7 @@ export default function Hero() {
             <span className="text-emerald-400">
               {t("Engineer.hero.headline2")}
             </span>
-            <span className="text-[#5c6873]" aria-hidden="true">
+            <span className="term-cursor text-[#5c6873]" aria-hidden="true">
               _
             </span>
           </h1>
@@ -54,8 +55,12 @@ export default function Hero() {
           </div>
         </div>
 
-        {/* Right column — terminal window */}
-        <div data-animate="fade-up" data-delay="1">
+        {/* Right column — terminal window.
+            min-w-0: grid items default to min-width: auto (content-based),
+            same as flex items — without this, a long unbroken string typed
+            into the live terminal grows this track (and the whole page)
+            to fit it, regardless of the terminal's own overflow-x-hidden. */}
+        <div data-animate="fade-up" data-delay="1" className="min-w-0">
           <Card className="overflow-hidden">
             <div className="flex items-center gap-1.5 px-4 py-3 border-b border-[#1d2733] bg-[#121a23]">
               <span
@@ -75,44 +80,7 @@ export default function Hero() {
               </span>
             </div>
 
-            <div className="p-5 font-jmono text-[13px] leading-7">
-              <p className="text-[#8b98a5]">
-                <span className="text-emerald-400">$</span> whoami
-              </p>
-              <p className="text-[#e6edf3]">sergio.david</p>
-
-              <p className="mt-2 text-[#8b98a5]">
-                <span className="text-emerald-400">$</span> role
-              </p>
-              <p className="text-[#8b98a5]">
-                {t("Engineer.hero.terminalRole")}
-              </p>
-
-              <p className="mt-2 text-[#8b98a5]">
-                <span className="text-emerald-400">$</span> uptime --career
-              </p>
-              <p className="text-emerald-400">
-                {t("Engineer.hero.terminalUptime", { years })}
-              </p>
-
-              <p className="mt-2 text-[#8b98a5]">
-                <span className="text-emerald-400">$</span> status
-              </p>
-              <p className="flex items-center gap-2 text-[#8b98a5]">
-                <StatusDot />
-                <span className="text-emerald-400">
-                  {t("Engineer.hero.available").toLowerCase()}
-                </span>
-              </p>
-
-              <p className="mt-2">
-                <span className="text-emerald-400">$</span>{" "}
-                <span
-                  className="inline-block h-4 w-2 align-middle bg-emerald-400 animate-pulse motion-reduce:animate-none"
-                  aria-hidden="true"
-                />
-              </p>
-            </div>
+            <Terminal years={years} />
           </Card>
         </div>
       </div>

@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { archivo, jetbrainsMono } from "./fonts";
 import { useScrollAnimation } from "@/common/hooks/useScrollAnimation";
 import i18n from "@/translate/i18n";
@@ -20,7 +20,32 @@ import Footer from "./sections/Footer";
  * (@/Data/*) and i18n (Engineer.* namespace).
  */
 const EngineerLanding = () => {
-  useScrollAnimation(true);
+  // GlobalLoader marks <html data-booted> and fires "app:booted" once its own
+  // floor+fonts.ready promise resolves. Gating the reveal system on that,
+  // instead of on hydration, is what lets the hero terminal's boot (and every
+  // other fade-up) happen once the loader is actually gone rather than behind
+  // it — see the comment in GlobalLoader.js's dismiss effect.
+  const [booted, setBooted] = useState(false);
+
+  useEffect(() => {
+    if (document.documentElement.hasAttribute("data-booted")) {
+      setBooted(true);
+      return undefined;
+    }
+    const onBoot = () => setBooted(true);
+    window.addEventListener("app:booted", onBoot, { once: true });
+    // Safety net: the loader's own promise already bounds this to a few
+    // hundred ms in the overwhelming case, but if `fonts.ready` hangs (rare
+    // browser bug) the reveal system should recover instead of leaving the
+    // whole page permanently invisible.
+    const fallback = setTimeout(onBoot, 4000);
+    return () => {
+      window.removeEventListener("app:booted", onBoot);
+      clearTimeout(fallback);
+    };
+  }, []);
+
+  useScrollAnimation(booted);
 
   useEffect(() => {
     const stored = localStorage.getItem("language");

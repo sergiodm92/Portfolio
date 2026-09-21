@@ -146,6 +146,40 @@ body {
   }
 }
 
+/* ========== Terminal Cursor ========== */
+
+/*
+ * Shared blinking block cursor for the hero terminal, the h1's trailing "_"
+ * and the nav wordmark's "_" — one rhythm across all three instead of each
+ * running its own Tailwind `animate-pulse`.
+ *
+ * `tailwind.config.js` sets `important: true`, so ANY Tailwind utility on an
+ * element using this class (`animate-pulse`, `opacity-*`) would carry
+ * `!important` and silently beat this keyframe — the same trap
+ * BinaryField.js documents for `opacity`. Elements with `.term-cursor` must
+ * not also carry a Tailwind animation/opacity utility.
+ */
+@keyframes term-blink {
+  0%, 50% { opacity: 1; }
+  50.01%, 100% { opacity: 0; }
+}
+
+.term-cursor {
+  animation: term-blink 1.06s step-end infinite;
+}
+
+/* Held solid, not blinking, while the terminal is mid-character. */
+.term-cursor.is-typing {
+  animation: none;
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .term-cursor {
+    animation: none;
+  }
+}
+
 /* ========== Glow Pulse ========== */
 
 @keyframes glow-pulse {

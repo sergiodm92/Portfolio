@@ -78,6 +78,13 @@ export const GlobalLoader = () => {
 
   useEffect(() => {
     if (!dismissed) return undefined;
+    // Hand-off: EngineerLanding (index.js) gates its `[data-animate]` reveal —
+    // and the hero terminal's boot — behind this signal, instead of firing on
+    // hydration. Before this existed, the hero's fade-up and the stats
+    // Counter both started (and finished, for the Counter) while still
+    // covered by this overlay.
+    document.documentElement.setAttribute("data-booted", "");
+    window.dispatchEvent(new Event("app:booted"));
     // Unmounted only after the fade has finished, so the overlay is never a
     // transparent sheet swallowing clicks.
     const id = setTimeout(() => setRemoved(true), FADE);
