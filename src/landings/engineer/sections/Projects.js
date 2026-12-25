@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
-import { ExternalLink, Youtube } from "react-feather";
+import { ExternalLink, GitHub, Package, Youtube } from "react-feather";
 import { projects, getProjectImages } from "@/Data/projects";
 import {
   Section,
@@ -71,7 +71,9 @@ const ProjectCard = ({ project, animate, delay }) => {
           ))}
         </div>
 
-        {(project.website.link || project.youtube.link) && (
+        {(project.website.link ||
+          project.youtube.link ||
+          project.repository?.link) && (
           <div className="flex items-center gap-5 pt-1">
             {project.website.link && (
               <a
@@ -82,6 +84,28 @@ const ProjectCard = ({ project, animate, delay }) => {
               >
                 <ExternalLink size={14} aria-hidden="true" />
                 {t("Engineer.projects.visit")}
+              </a>
+            )}
+            {project.repository?.link && (
+              <a
+                href={project.repository.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-jmono text-xs text-emerald-400 hover:text-emerald-300"
+              >
+                <GitHub size={14} aria-hidden="true" />
+                GitHub
+              </a>
+            )}
+            {project.npm?.link && (
+              <a
+                href={project.npm.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 font-jmono text-xs text-emerald-400 hover:text-emerald-300"
+              >
+                <Package size={14} aria-hidden="true" />
+                npm
               </a>
             )}
             {project.youtube.link && (

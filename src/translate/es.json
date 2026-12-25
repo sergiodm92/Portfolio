@@ -279,6 +279,7 @@
 "Phone": "Teléfono",
 "Location": "Localización",
 "pikapp-description":"Aplicación móvil desarrollada con React Native, actualmente en desarrollo. El backend está construido con Laravel y PHP, usando Filament para el panel de administración.",
+"nestjs-telemetry-description":"Librería open source publicada en npm: un dashboard de depuración y observabilidad en tiempo real para NestJS. Se suma a cualquier app con una sola línea y registra peticiones HTTP, excepciones, consultas a la base de datos, logs, tareas programadas, caché, eventos y correos, con enmascarado de datos sensibles y paquetes para TypeORM y Prisma.",
 "involve-description":"Sitio corporativo de Involve, una software factory con oficinas en Puerto Rico, Miami y Argentina. Presenta sus servicios de desarrollo a medida, inteligencia artificial, staff augmentation y consultoría, junto con su suite de productos y los casos de clientes, en inglés y español.",
 "ordernow-description":"Plataforma de gestión para restaurantes de Argentina. Cubre todo el flujo del servicio: menú digital por QR para los clientes, paneles dedicados para cocina y barra, gestión de mesas y salón, seguimiento de delivery y un dashboard de ventas en tiempo real, sobre una API en Java y Spring Boot con PostgreSQL.",
 "drfullcode-description":"Landing page de DR Full Code, una empresa de desarrollo de software de Salta, Argentina, especializada en sistemas de gestión a medida, automatización con IA e integraciones para PyMEs.",

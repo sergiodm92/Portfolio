@@ -6,6 +6,58 @@ import { GrReactjs } from "react-icons/gr";
 const scale_1 = 1.2
 
 export const projects = [
+  {
+    title: "NestJS Telemetry",
+    subtitle: "Open Source",
+    image: {
+      src: "/images/works/nestjs-telemetry.png",
+      alt: "NestJS Telemetry dashboard showing requests, exceptions, logs and cache entries",
+    },
+    youtube: {
+      link: "",
+    },
+    website: {
+      link: "https://sergiodm92.github.io/nestjs-telemetry/",
+    },
+    repository: {
+      link: "https://github.com/sergiodm92/nestjs-telemetry",
+    },
+    npm: {
+      link: "https://www.npmjs.com/package/@nestjs-telemetry/core",
+    },
+    technologies: [
+      {
+        title: "TypeScript",
+        Icon: <IconSi.SiTypescript style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Nest.js",
+        Icon: <IconSi.SiNestjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Node.js",
+        Icon: <IconSi.SiNodedotjs style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "SQLite",
+        Icon: <IconSi.SiSqlite style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "Tailwind CSS",
+        Icon: <IconSi.SiTailwindcss style={{ scale: scale_1 }} />,
+      },
+      {
+        title: "npm",
+        Icon: <IconSi.SiNpm style={{ scale: scale_1 }} />,
+      },
+    ],
+    info: {
+      text: "nestjs-telemetry-description",
+    },
+    carousel: {
+      positionImage: "",
+    },
+  },
   // {
   //   title: "Pikapp",
   //   subtitle: "Mobile App",

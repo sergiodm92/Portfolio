@@ -37,6 +37,8 @@ export const projectsJsonLd = {
     };
 
     if (project.website?.link) item.url = project.website.link;
+    const sameAs = [project.repository?.link, project.npm?.link].filter(Boolean);
+    if (sameAs.length) item.sameAs = sameAs;
     if (project.image?.src) item.image = `${SITE_URL}${project.image.src}`;
 
     const tech = (project.technologies || [])
